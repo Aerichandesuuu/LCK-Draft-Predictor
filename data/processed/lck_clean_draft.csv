@@ -1,0 +1,1671 @@
+gameid,side,bot,jng,mid,sup,top,ban1,ban2,ban3,ban4,ban5,result
+LOLTMNT01_195821,Blue,Kalista,Nidalee,Yone,Rell,Gragas,Jayce,Gnar,Varus,Akali,LeBlanc,1
+LOLTMNT01_195821,Red,Miss Fortune,Lee Sin,Ahri,Leona,Jax,Skarner,Azir,K'Sante,Renekton,Poppy,0
+LOLTMNT01_195885,Blue,Ashe,Nidalee,Corki,Leona,Ambessa,Yone,Zyra,K'Sante,Rell,Azir,0
+LOLTMNT01_195885,Red,Varus,Sejuani,Jayce,Poppy,Camille,Skarner,Kalista,Vi,Ezreal,Rumble,1
+LOLTMNT01_195897,Blue,Caitlyn,Vi,Aurora,Neeko,Gragas,Yone,Gnar,Rumble,Braum,Rakan,0
+LOLTMNT01_195897,Red,Ezreal,Xin Zhao,Galio,Elise,Anivia,Skarner,Kalista,K'Sante,Jax,Karma,1
+LOLTMNT01_196721,Blue,Corki,Vi,Taliyah,Rakan,Rumble,Yone,Azir,Galio,Ahri,Aurora,1
+LOLTMNT01_196721,Red,Ashe,Pantheon,Twisted Fate,Renata Glasc,Ambessa,Kalista,Skarner,K'Sante,Varus,Ezreal,0
+LOLTMNT01_196743,Blue,Caitlyn,Sejuani,Hwei,Elise,K'Sante,Azir,Galio,Varus,Nautilus,Aurora,0
+LOLTMNT01_196743,Red,Jhin,Viego,Syndra,Karma,Jayce,Skarner,Ezreal,Wukong,Nocturne,Xin Zhao,1
+LOLTMNT01_197638,Blue,Ashe,Vi,Ahri,Elise,Jayce,Nidalee,Rumble,Ambessa,Poppy,Zilean,1
+LOLTMNT01_197638,Red,Varus,Pantheon,Swain,Karma,K'Sante,Skarner,Kalista,Azir,Aurora,Kai'Sa,0
+LOLTMNT01_197663,Blue,Kai'Sa,Nidalee,Tryndamere,Poppy,Gnar,Aurora,Azir,Lee Sin,Leona,Jax,1
+LOLTMNT01_197663,Red,Ziggs,Maokai,Corki,Alistar,Renekton,Skarner,Ambessa,Kalista,Yone,Sett,0
+LOLTMNT01_197690,Blue,Miss Fortune,Lee Sin,Aurora,Rell,Ambessa,Rumble,Jax,Lillia,Kindred,Sejuani,0
+LOLTMNT01_197690,Red,Ezreal,Wukong,LeBlanc,Braum,Camille,Skarner,Kalista,Rakan,Azir,Brand,1
+LOLTMNT01_198268,Blue,Kai'Sa,Vi,Viktor,Poppy,Jayce,Nidalee,Ashe,Ambessa,Zyra,Lillia,1
+LOLTMNT01_198268,Red,Varus,Maokai,Yone,Elise,K'Sante,Skarner,Kalista,Aurora,Ezreal,Rakan,0
+LOLTMNT01_198283,Blue,Xayah,Jax,Sylas,Rakan,Aurora,Galio,Ambessa,Corki,Zyra,Nidalee,1
+LOLTMNT01_198283,Red,Ezreal,Xin Zhao,Azir,Leona,Sion,Skarner,Ashe,Kalista,Wukong,Nocturne,0
+LOLTMNT01_198303,Blue,Zeri,Wukong,Galio,Lulu,Rumble,Nidalee,Ashe,Ambessa,Nautilus,Rell,1
+LOLTMNT01_198303,Red,Jinx,Lee Sin,Hwei,Thresh,Udyr,Skarner,Kalista,Corki,Miss Fortune,Jhin,0
+LOLTMNT01_198801,Blue,Xayah,Sejuani,Aurora,Elise,Ambessa,Zyra,Vi,K'Sante,Lillia,Azir,1
+LOLTMNT01_198801,Red,Kai'Sa,Wukong,Viktor,Poppy,Jayce,Skarner,Kalista,Rumble,Caitlyn,Ezreal,0
+LOLTMNT01_198810,Blue,Miss Fortune,Vi,Azir,Rell,Jax,Yone,Rumble,Gnar,Gangplank,Leona,0
+LOLTMNT01_198810,Red,Ezreal,Xin Zhao,Galio,Shen,Camille,Skarner,Kalista,K'Sante,Renata Glasc,Zeri,1
+LOLTMNT01_202875,Blue,Kai'Sa,Zyra,Corki,Poppy,K'Sante,Varus,Ambessa,Vi,Leona,Braum,1
+LOLTMNT01_202875,Red,Ezreal,Nidalee,Hwei,Rell,Jayce,Skarner,Kalista,Elise,Miss Fortune,Sylas,0
+LOLTMNT01_202877,Blue,Ziggs,Wukong,Galio,Leona,Ambessa,Varus,Rumble,Elise,Viego,Renekton,0
+LOLTMNT01_202877,Red,Ashe,Xin Zhao,Aurora,Braum,Camille,Skarner,Kalista,Vi,Rakan,Lulu,1
+LOLTMNT01_203863,Blue,Kai'Sa,Vi,Taliyah,Nautilus,Ambessa,K'Sante,Aurora,Zyra,Azir,Yone,1
+LOLTMNT01_203863,Red,Ezreal,Wukong,Ahri,Poppy,Rumble,Skarner,Kalista,Elise,Shen,Galio,0
+LOLTMNT01_203871,Blue,Corki,Xin Zhao,Azir,Rell,Jayce,Elise,Aurora,Galio,Akali,Ziggs,0
+LOLTMNT01_203871,Red,Caitlyn,Sejuani,Hwei,Shen,Camille,Skarner,K'Sante,Kalista,Xayah,Alistar,1
+LOLTMNT01_204096,Blue,Miss Fortune,Xin Zhao,Azir,Poppy,Jayce,Ambessa,Rumble,Elise,Nautilus,Kai'Sa,1
+LOLTMNT01_204096,Red,Ezreal,Vi,Aurora,Blitzcrank,K'Sante,Skarner,Kalista,Renata Glasc,Varus,Xayah,0
+LOLTMNT01_204112,Blue,Ashe,Nidalee,Corki,Pantheon,Gnar,Varus,Xin Zhao,Zyra,Leona,Lillia,1
+LOLTMNT01_204112,Red,Kai'Sa,Sejuani,Jayce,Elise,K'Sante,Skarner,Kalista,Vi,Ezreal,Caitlyn,0
+LOLTMNT01_204114,Blue,Miss Fortune,Vi,Yone,Rakan,Rumble,Xin Zhao,Poppy,Ezreal,Anivia,Akali,0
+LOLTMNT01_204114,Red,Varus,Wukong,Galio,Nautilus,Aurora,Skarner,Kalista,Ambessa,Taliyah,Rell,1
+LOLTMNT01_204273,Blue,Varus,Xin Zhao,Akali,Elise,K'Sante,Ambessa,Rumble,Shen,Kai'Sa,Ziggs,0
+LOLTMNT01_204273,Red,Ezreal,Vi,Yone,Nautilus,Aurora,Skarner,Kalista,Zyra,Xayah,Azir,1
+LOLTMNT01_204280,Blue,Jinx,Maokai,Tristana,Blitzcrank,Rumble,Poppy,Zyra,Xayah,Miss Fortune,Lucian,1
+LOLTMNT01_204280,Red,Zeri,Wukong,Sylas,Lulu,Galio,Skarner,Sejuani,Kalista,Lee Sin,Viego,0
+LOLTMNT01_204281,Blue,Senna,Sejuani,Orianna,Ornn,Camille,Shen,Nocturne,Azir,Xayah,Caitlyn,0
+LOLTMNT01_204281,Red,Aphelios,Poppy,Taliyah,Rell,Gnar,Skarner,Kalista,Zyra,Lucian,Miss Fortune,1
+LOLTMNT01_205030,Blue,Ashe,Viego,Yone,Elise,Anivia,Viktor,Varus,Ambessa,Nautilus,Leona,0
+LOLTMNT01_205030,Red,Kai'Sa,Lee Sin,Corki,Pyke,Rumble,Skarner,Kalista,Sejuani,Xayah,Caitlyn,1
+LOLTMNT01_205157,Blue,Kai'Sa,Nidalee,Jayce,Leona,Jax,Sejuani,Rumble,Shen,Miss Fortune,Rell,1
+LOLTMNT01_205157,Red,Ashe,Lillia,Corki,Braum,Ambessa,Skarner,Kalista,Zyra,Poppy,Renekton,0
+LOLTMNT01_228752,Blue,Xayah,Naafiri,Ahri,Rakan,Jayce,Yone,Azir,Taliyah,Alistar,Varus,0
+LOLTMNT01_228752,Red,Miss Fortune,Xin Zhao,Ryze,Poppy,Rumble,Gwen,Vi,Kalista,Kai'Sa,Ezreal,1
+LOLTMNT01_228803,Blue,Zeri,Xin Zhao,Ryze,Alistar,Gwen,Naafiri,Kalista,Taliyah,Ahri,Viktor,1
+LOLTMNT01_228803,Red,Varus,Skarner,Yone,Renata Glasc,Rumble,Vi,Sejuani,Azir,Ezreal,Nautilus,0
+LOLTMNT01_228821,Blue,Ezreal,Naafiri,Taliyah,Rell,Sion,Sejuani,Pantheon,Nocturne,Nautilus,Aatrox,0
+LOLTMNT01_228821,Red,Kai'Sa,Poppy,Azir,Leona,Nidalee,Vi,Kalista,Jayce,Rakan,Braum,1
+LOLTMNT01_229352,Blue,Ezreal,Skarner,Aurora,Bard,Ambessa,Yone,Azir,Sylas,Renekton,Alistar,0
+LOLTMNT01_229352,Red,Varus,Lillia,Taliyah,Rell,Aatrox,Gwen,Vi,Kalista,Braum,Gnar,1
+LOLTMNT01_229915,Blue,Zeri,Xin Zhao,Ahri,Lulu,Jayce,Viktor,Kalista,Miss Fortune,Alistar,Ashe,0
+LOLTMNT01_229915,Red,Xayah,Pantheon,Sylas,Blitzcrank,Rumble,Vi,Varus,Skarner,Rakan,Kai'Sa,1
+LOLTMNT01_229932,Blue,Xayah,Poppy,Azir,Rakan,Jayce,Varus,Xin Zhao,Taliyah,Kalista,Ezreal,1
+LOLTMNT01_229932,Red,Jhin,Naafiri,Ahri,Nautilus,Rumble,Vi,Gwen,Sejuani,Miss Fortune,Alistar,0
+LOLTMNT01_230375,Blue,Jhin,Naafiri,Taliyah,Nautilus,Gwen,Varus,Rumble,Poppy,Elise,Rakan,1
+LOLTMNT01_230375,Red,Ezreal,Sejuani,Azir,Braum,Ambessa,Vi,Kalista,Jayce,Kai'Sa,Alistar,0
+LOLTMNT01_230468,Blue,Lucian,Xin Zhao,Akali,Braum,Jax,Kalista,Sejuani,Ezreal,Alistar,Ashe,0
+LOLTMNT01_230468,Red,Kai'Sa,Nidalee,Yone,Neeko,Renekton,Vi,Gwen,Varus,Lulu,Miss Fortune,1
+LOLTMNT01_231505,Blue,Kalista,Lillia,Corki,Neeko,Rumble,Jayce,Poppy,Gwen,Varus,Aurora,0
+LOLTMNT01_231505,Red,Ezreal,Sejuani,Yone,Elise,Anivia,Vi,Xin Zhao,Azir,Skarner,Viego,1
+LOLTMNT01_231666,Blue,Miss Fortune,Viego,Ahri,Rell,Gwen,Kalista,Viktor,Sion,Alistar,Ziggs,1
+LOLTMNT01_231666,Red,Xayah,Sejuani,Yone,Rakan,Jayce,Ezreal,Vi,Xin Zhao,Poppy,Pantheon,0
+LOLTMNT01_231710,Blue,Lucian,Lillia,Viktor,Braum,Renekton,Ezreal,Ambessa,Sion,Alistar,Kai'Sa,1
+LOLTMNT01_231710,Red,Ashe,Pantheon,Sylas,Poppy,Aatrox,Kalista,Vi,Xin Zhao,Caitlyn,Senna,0
+LOLTMNT01_232089,Blue,Kai'Sa,Pantheon,Ahri,Rakan,Jayce,Naafiri,Skarner,Gwen,Poppy,Alistar,0
+LOLTMNT01_232089,Red,Ashe,Xin Zhao,Taliyah,Leona,Nidalee,Vi,Azir,Sion,Varus,Jhin,1
+LOLTMNT01_232113,Blue,Jhin,Naafiri,Azir,Neeko,Ornn,Ezreal,Xin Zhao,Jayce,Alistar,Nautilus,1
+LOLTMNT01_232113,Red,Varus,Skarner,Taliyah,Leona,Rumble,Kalista,Vi,Gwen,Galio,Bard,0
+LOLTMNT01_232663,Blue,Kai'Sa,Xin Zhao,Taliyah,Neeko,Ambessa,Varus,Naafiri,Kalista,Sejuani,Skarner,1
+LOLTMNT01_232663,Red,Ezreal,Poppy,Azir,Karma,Jayce,Vi,Gwen,Rumble,Miss Fortune,Nautilus,0
+LOLTMNT01_232817,Blue,Varus,Lillia,Ryze,Braum,Yorick,Viktor,Xin Zhao,Nocturne,Hwei,Rell,0
+LOLTMNT01_232817,Red,Miss Fortune,Nidalee,Galio,Alistar,Renekton,Gwen,Vi,Kalista,Nautilus,Jax,1
+LOLTMNT01_233515,Blue,Kalista,Lillia,Ryze,Ashe,Renekton,Varus,Sejuani,Rumble,Viktor,Jax,1
+LOLTMNT01_233515,Red,Draven,Skarner,Ahri,Renata Glasc,K'Sante,Vi,Naafiri,Gwen,Pantheon,Gnar,0
+LOLTMNT01_233535,Blue,Miss Fortune,Naafiri,Orianna,Rakan,Gragas,Sejuani,Varus,Viego,Xayah,Jhin,0
+LOLTMNT01_233535,Red,Lucian,Pantheon,Viktor,Alistar,Jax,Vi,Gwen,Rumble,Aatrox,Sion,1
+LOLTMNT01_233579,Blue,Ezreal,Skarner,Azir,Leona,Jayce,Varus,Taliyah,Xin Zhao,Rell,Nautilus,0
+LOLTMNT01_233579,Red,Jhin,Naafiri,Ahri,Poppy,Rumble,Vi,Gwen,Kalista,Alistar,Rakan,1
+LOLTMNT01_234523,Blue,Jhin,Sejuani,Yone,Rakan,Rumble,Xin Zhao,Azir,Kalista,Jayce,Alistar,1
+LOLTMNT01_234523,Red,Varus,Skarner,Viktor,Poppy,Aurora,Vi,Gwen,Taliyah,Kai'Sa,Miss Fortune,0
+LOLTMNT01_234559,Blue,Xayah,Pantheon,Sylas,Elise,Gwen,Taliyah,Xin Zhao,Alistar,Miss Fortune,Ashe,1
+LOLTMNT01_234559,Red,Ezreal,Naafiri,Ahri,Rell,Ambessa,Kalista,Vi,Azir,Caitlyn,Lucian,0
+LOLTMNT01_234587,Blue,Miss Fortune,Wukong,Taliyah,Nautilus,Yorick,Nocturne,Kalista,Lillia,Caitlyn,Jinx,1
+LOLTMNT01_234587,Red,Lucian,Viego,Galio,Alistar,Sion,Vi,Xin Zhao,Azir,Renekton,Aatrox,0
+LOLTMNT01_235231,Blue,Ezreal,Poppy,Azir,Rell,Ambessa,Yone,Xin Zhao,Jayce,Kalista,Alistar,1
+LOLTMNT01_235231,Red,Varus,Naafiri,Ahri,Nautilus,Rumble,Vi,Gwen,Taliyah,Miss Fortune,Rakan,0
+LOLTMNT01_235270,Blue,Kalista,Sejuani,Yone,Gragas,Jax,Taliyah,Xin Zhao,Lillia,Alistar,Rakan,1
+LOLTMNT01_235270,Red,Corki,Nidalee,Pantheon,Braum,Renekton,Vi,Gwen,Jayce,Renata Glasc,Neeko,0
+LOLTMNT01_235289,Blue,Miss Fortune,Viego,Viktor,Leona,Sion,Sylas,Xin Zhao,Jayce,Kai'Sa,Skarner,0
+LOLTMNT01_235289,Red,Jhin,Wukong,Taliyah,Alistar,Gnar,Vi,Lillia,Gwen,Aatrox,Camille,1
+LOLTMNT01_237491,Blue,Kai'Sa,Sejuani,Yone,Nautilus,Rumble,Ambessa,Jayce,Galio,Kalista,Braum,0
+LOLTMNT01_237491,Red,Xayah,Xin Zhao,Ryze,Alistar,Aurora,Vi,Gwen,Azir,Varus,Elise,1
+LOLTMNT01_237499,Blue,Varus,Poppy,Taliyah,Elise,Jayce,Lillia,Naafiri,Sion,Skarner,Nocturne,1
+LOLTMNT01_237499,Red,Kalista,Wukong,Ahri,Neeko,Yorick,Vi,Azir,Gwen,Sylas,Ezreal,0
+LOLTMNT01_237541,Blue,Kai'Sa,Sejuani,Taliyah,Alistar,Jayce,Yone,Rumble,Azir,Sylas,Ahri,0
+LOLTMNT01_237541,Red,Varus,Xin Zhao,Ryze,Rakan,Gwen,Vi,Poppy,Naafiri,Kalista,Ezreal,1
+LOLTMNT01_237861,Blue,Ezreal,Lillia,Yone,Rell,Rumble,Varus,Sejuani,Aurora,Neeko,Alistar,0
+LOLTMNT01_237861,Red,Ashe,Skarner,Viktor,Braum,Ryze,Vi,Gwen,Kalista,Miss Fortune,Kai'Sa,1
+LOLTMNT01_237894,Blue,Varus,Wukong,Ahri,Braum,Sion,Jayce,Poppy,Pantheon,Viktor,Corki,1
+LOLTMNT01_237894,Red,Miss Fortune,Lillia,Ryze,Rell,Renekton,Vi,Gwen,Naafiri,Rakan,Neeko,0
+LOLTMNT01_237909,Blue,Caitlyn,Poppy,Viktor,Elise,Jayce,Yone,Sylas,Ashe,Kai'Sa,Ezreal,1
+LOLTMNT01_237909,Red,Jinx,Sejuani,Orianna,Rakan,Ambessa,Vi,Gwen,Naafiri,Xayah,Zeri,0
+LOLTMNT01_238025,Blue,Ezreal,Skarner,Syndra,Bard,Gwen,Nocturne,Azir,Renekton,Rell,Leona,0
+LOLTMNT01_238025,Red,Miss Fortune,Lillia,Sylas,Lulu,Ambessa,Vi,Braum,Naafiri,Corki,Rakan,1
+LOLTMNT01_238088,Blue,Kalista,Skarner,Viktor,Neeko,Jax,Yone,Rumble,Ambessa,Gnar,Nidalee,0
+LOLTMNT01_238088,Red,Ashe,Poppy,Sylas,Renata Glasc,Kennen,Vi,Naafiri,Azir,Nocturne,Lillia,1
+LOLTMNT01_238405,Blue,Xayah,Xin Zhao,Taliyah,Rakan,Jayce,Varus,Neeko,Rumble,Elise,Miss Fortune,1
+LOLTMNT01_238405,Red,Jhin,Naafiri,Azir,Poppy,Sion,Kalista,Vi,Gwen,Ezreal,Alistar,0
+LOLTMNT01_238430,Blue,Jhin,Xin Zhao,Azir,Nautilus,Rumble,Varus,Jayce,Naafiri,Neeko,Renata Glasc,0
+LOLTMNT01_238430,Red,Kalista,Nocturne,Taliyah,Alistar,Aurora,Vi,Gwen,Yone,Rakan,Poppy,1
+LOLTMNT01_238751,Blue,Xayah,Xin Zhao,Azir,Rakan,Rumble,Taliyah,Sejuani,Varus,Miss Fortune,Ezreal,1
+LOLTMNT01_238751,Red,Tristana,Naafiri,Orianna,Alistar,Gwen,Vi,Kalista,Jayce,Jhin,Poppy,0
+LOLTMNT01_238758,Blue,Varus,Viego,Ryze,Rell,Jax,Kalista,Sion,Sejuani,Elise,Neeko,0
+LOLTMNT01_238758,Red,Jhin,Pantheon,Viktor,Leona,Gnar,Taliyah,Vi,Jayce,Nautilus,Ambessa,1
+LOLTMNT01_239267,Blue,Varus,Sejuani,Taliyah,Pantheon,Jayce,Poppy,Xin Zhao,Yone,Alistar,Nautilus,1
+LOLTMNT01_239267,Red,Caitlyn,Skarner,Ryze,Elise,Gwen,Vi,Azir,Kalista,Rakan,Braum,0
+LOLTMNT01_239278,Blue,Zeri,Xin Zhao,Ahri,Alistar,Ambessa,Poppy,Naafiri,Kalista,Blitzcrank,Braum,0
+LOLTMNT01_239278,Red,Xayah,Maokai,Yone,Rakan,Nidalee,Vi,Rumble,Azir,Jax,Kai'Sa,1
+LOLTMNT01_239481,Blue,Jhin,Naafiri,Taliyah,Rell,Rumble,Varus,Ambessa,Kalista,Ezreal,Kai'Sa,1
+LOLTMNT01_239481,Red,Miss Fortune,Xin Zhao,Azir,Alistar,Ornn,Vi,Gwen,Jayce,Nautilus,Braum,0
+LOLTMNT01_239496,Blue,Kai'Sa,Skarner,Corki,Leona,Gwen,Varus,Ambessa,Kalista,Ezreal,Lulu,1
+LOLTMNT01_239496,Red,Ashe,Sejuani,Ryze,Renata Glasc,Jayce,Vi,Viktor,Lillia,Rakan,Nautilus,0
+LOLTMNT01_239535,Blue,Jhin,Naafiri,Aurora,Nautilus,Gwen,Varus,Poppy,Alistar,Rakan,Ezreal,1
+LOLTMNT01_239535,Red,Kai'Sa,Xin Zhao,Azir,Leona,Rumble,Vi,Kalista,Taliyah,Rell,Braum,0
+LOLTMNT01_239787,Blue,Kai'Sa,Pantheon,Azir,Neeko,Jayce,Varus,Yone,Rumble,Nautilus,Ezreal,0
+LOLTMNT01_239787,Red,Ashe,Xin Zhao,Taliyah,Braum,Sion,Vi,Gwen,Kalista,Rakan,Alistar,1
+LOLTMNT01_240045,Blue,Lucian,Skarner,Ahri,Milio,Jayce,Nocturne,Lillia,Yorick,Poppy,Alistar,0
+LOLTMNT01_240045,Red,Ezreal,Viego,Taliyah,Rell,Sion,Vi,Kalista,Varus,Rakan,Ashe,1
+LOLTMNT01_240296,Blue,Jhin,Viego,Azir,Rell,Galio,Varus,Taliyah,Gwen,Rakan,Alistar,0
+LOLTMNT01_240296,Red,Lucian,Xin Zhao,Ahri,Braum,Rumble,Yone,Vi,Kalista,Poppy,Naafiri,1
+LOLTMNT01_240300,Blue,Kalista,Sejuani,Hwei,Elise,Aatrox,Varus,Alistar,Gwen,Aurora,Jayce,0
+LOLTMNT01_240300,Red,Ashe,Vi,Viktor,Renata Glasc,Renekton,Yone,Taliyah,Neeko,Sylas,Yorick,1
+LOLTMNT01_240332,Blue,Xayah,Wukong,Ahri,Rell,Rumble,Yone,Naafiri,Varus,Ezreal,Poppy,1
+LOLTMNT01_240332,Red,Zeri,Nocturne,Aurora,Rakan,Yorick,Vi,Gwen,Kalista,Alistar,Lulu,0
+LOLTMNT01_240336,Blue,Miss Fortune,Naafiri,Viktor,Poppy,Aatrox,Kalista,Orianna,Varus,Jhin,Caitlyn,1
+LOLTMNT01_240336,Red,Ezreal,Lillia,Hwei,Alistar,Renekton,Vi,Yone,Gwen,Ornn,Nautilus,0
+LOLTMNT01_249121,Blue,Kalista,Sejuani,Azir,Renata Glasc,Jax,Yone,Neeko,Sion,Elise,Karma,0
+LOLTMNT01_249121,Red,Xayah,Pantheon,Ahri,Rakan,Yorick,Vi,Poppy,Taliyah,Renekton,Xin Zhao,1
+LOLTMNT01_249126,Blue,Smolder,Kindred,Viktor,Nautilus,Ornn,Yone,Neeko,Nocturne,Orianna,Gnar,0
+LOLTMNT01_249126,Red,Senna,Xin Zhao,Cassiopeia,Alistar,Sion,Vi,Taliyah,Poppy,Wukong,Skarner,1
+LOLTMNT01_249476,Blue,Jhin,Sejuani,Yone,Rell,Gwen,Ryze,Azir,Sion,Xayah,Kalista,0
+LOLTMNT01_249476,Red,Varus,Trundle,Taliyah,Alistar,Rumble,Vi,Pantheon,Poppy,Senna,Elise,1
+LOLTMNT01_250089,Blue,Varus,Jarvan IV,Ryze,Braum,Rumble,Pantheon,Neeko,Taliyah,Senna,Alistar,1
+LOLTMNT01_250089,Red,Lucian,Trundle,Galio,Milio,Gwen,Vi,Yone,Azir,Rakan,Kalista,0
+LOLTMNT01_250305,Blue,Caitlyn,Wukong,Viktor,Morgana,Camille,Pantheon,Kalista,Nidalee,Neeko,Braum,0
+LOLTMNT01_250305,Red,Senna,Xin Zhao,Ryze,Tahm Kench,Sion,Vi,Poppy,Azir,Shen,Kai'Sa,1
+LOLTMNT01_250311,Blue,Ezreal,Pantheon,Annie,Elise,Kennen,Kalista,Yorick,Nidalee,Neeko,Lucian,0
+LOLTMNT01_250311,Red,Xayah,Nocturne,Ahri,Rakan,Renekton,Vi,Jayce,Azir,Gnar,Kai'Sa,1
+LOLTMNT01_251602,Blue,Jhin,Xin Zhao,Taliyah,Nautilus,Gwen,Yone,Neeko,Ahri,Senna,Alistar,0
+LOLTMNT01_251602,Red,Varus,Poppy,Azir,Rell,Rumble,Vi,Pantheon,Kalista,Braum,Rakan,1
+LOLTMNT01_251863,Blue,Xayah,Pantheon,Aurora,Braum,Ambessa,Poppy,Jayce,Senna,Caitlyn,Ashe,0
+LOLTMNT01_251863,Red,Ziggs,Trundle,Twisted Fate,Rell,Camille,Yone,Vi,Nidalee,Nautilus,Miss Fortune,1
+LOLTMNT01_252424,Blue,Ezreal,Trundle,Ryze,Karma,Sion,Yone,Neeko,Wukong,Nocturne,Aatrox,0
+LOLTMNT01_252424,Red,Kalista,Jarvan IV,Ahri,Renata Glasc,Camille,Vi,Nidalee,Viktor,Xayah,Lucian,1
+LOLTMNT01_252430,Blue,Kai'Sa,Skarner,Aurora,Neeko,K'Sante,Yone,Jayce,Alistar,Rakan,Braum,1
+LOLTMNT01_252430,Red,Corki,Sejuani,Sylas,Leona,Jax,Vi,Nidalee,Viktor,Renekton,Galio,0
+LOLTMNT01_252434,Blue,Jinx,Maokai,Yone,Lulu,Yorick,Galio,Nidalee,Renekton,Zed,Naafiri,0
+LOLTMNT01_252434,Red,Senna,Lee Sin,Twisted Fate,Alistar,Cho'Gath,Vi,Jayce,Viktor,Braum,Rakan,1
+LOLTMNT01_252445,Blue,Xayah,Lillia,Jayce,Rakan,Gnar,Galio,Renekton,Ornn,Annie,Orianna,0
+LOLTMNT01_252445,Red,Lucian,Wukong,Zoe,Braum,Aatrox,Vi,Viktor,Nidalee,Pantheon,Akali,1
+LOLTMNT01_252598,Blue,Corki,Xin Zhao,Viktor,Elise,Sion,Taliyah,Trundle,Rumble,Kai'Sa,Varus,0
+LOLTMNT01_252598,Red,Kalista,Wukong,Ryze,Neeko,Ornn,Vi,Azir,Gwen,Xayah,Alistar,1
+LOLTMNT01_252614,Blue,Jhin,Nocturne,Akali,Rakan,Gwen,Taliyah,Trundle,Yone,Tahm Kench,Poppy,1
+LOLTMNT01_252614,Red,Varus,Jarvan IV,Ahri,Alistar,Rumble,Vi,Azir,Pantheon,Annie,Sylas,0
+LOLTMNT01_252626,Blue,Ezreal,Sejuani,Taliyah,Leona,Yorick,Poppy,Pantheon,Senna,Braum,Caitlyn,0
+LOLTMNT01_252626,Red,Lucian,Skarner,Azir,Bard,Renekton,Yone,Vi,Trundle,Rell,Nautilus,1
+LOLTMNT01_252766,Blue,Miss Fortune,Vi,Ahri,Rell,Jayce,Pantheon,Rumble,Azir,Nocturne,Xin Zhao,0
+LOLTMNT01_252766,Red,Kalista,Wukong,Sylas,Neeko,Gwen,Yone,Poppy,Taliyah,Varus,Xayah,1
+LOLTMNT01_252771,Blue,Xayah,Lee Sin,Annie,Rakan,K'Sante,Yone,Taliyah,Ornn,Twisted Fate,Trundle,1
+LOLTMNT01_252771,Red,Lucian,Nidalee,Galio,Braum,Gnar,Yorick,Azir,Rumble,Nocturne,Zed,0
+LOLTMNT01_253007,Blue,Jhin,Xin Zhao,Viktor,Nautilus,Sion,Azir,Ornn,Trundle,Camille,Renata Glasc,0
+LOLTMNT01_253007,Red,Varus,Pantheon,Ryze,Poppy,Ambessa,Yone,Taliyah,Rumble,Xayah,Ezreal,1
+LOLTMNT01_264713,Blue,Miss Fortune,Lee Sin,Ryze,Nautilus,Ambessa,Yone,Varus,Renekton,Jhin,Kai'Sa,0
+LOLTMNT01_264713,Red,Lucian,Trundle,Cassiopeia,Alistar,Rumble,Azir,Pantheon,Vi,Sylas,Nocturne,1
+LOLTMNT01_264750,Blue,Senna,Wukong,Annie,Alistar,Aurora,Yone,Jayce,Taliyah,Galio,Kai'Sa,1
+LOLTMNT01_264750,Red,Jhin,Xin Zhao,Ryze,Neeko,Gwen,Pantheon,Varus,Azir,Lucian,Rakan,0
+LOLTMNT01_264776,Blue,Lucian,Sejuani,Taliyah,Braum,Ambessa,Rumble,Vi,Rakan,Skarner,Renekton,0
+LOLTMNT01_264776,Red,Corki,Jarvan IV,Azir,Rell,K'Sante,Varus,Pantheon,Yone,Trundle,Poppy,1
+LOLTMNT01_265680,Blue,Sivir,Poppy,Taliyah,Karma,Gwen,Varus,Yone,Trundle,Nautilus,Kai'Sa,1
+LOLTMNT01_265680,Red,Ezreal,Wukong,Ahri,Neeko,Aurora,Pantheon,Vi,Xin Zhao,Rakan,Alistar,0
+LOLTMNT01_265707,Blue,Corki,Xin Zhao,Annie,Rell,Cho'Gath,Alistar,Trundle,Vi,Xayah,Lucian,1
+LOLTMNT01_265707,Red,Senna,Zed,Syndra,Braum,Sion,Varus,Azir,Pantheon,Ambessa,Kai'Sa,0
+LOLTMNT01_266226,Blue,Zeri,Nocturne,Orianna,Lulu,Gwen,Lucian,Neeko,Xin Zhao,Xayah,Tahm Kench,0
+LOLTMNT01_266226,Red,Kai'Sa,Vi,Taliyah,Alistar,Rumble,Pantheon,Varus,Poppy,Bard,Rakan,1
+LOLTMNT01_266234,Blue,Jinx,Trundle,Aurora,Nautilus,Aatrox,Neeko,Yone,Varus,Rakan,Ezreal,0
+LOLTMNT01_266234,Red,Sivir,Wukong,Annie,Rell,Yorick,Pantheon,Azir,Lucian,Senna,Bard,1
+LOLTMNT01_266276,Blue,Corki,Wukong,Taliyah,Rakan,Gwen,Varus,Poppy,Vi,Alistar,Sivir,1
+LOLTMNT01_266276,Red,Senna,Xin Zhao,Azir,Leona,Rumble,Trundle,Aurora,Pantheon,Lucian,Neeko,0
+LOLTMNT01_266288,Blue,Varus,Sejuani,Yone,Shen,Camille,Nocturne,Renekton,Jarvan IV,Nautilus,Sion,0
+LOLTMNT01_266288,Red,Ziggs,Zed,Aurora,Alistar,Yorick,Pantheon,Vi,Trundle,Elise,Ambessa,1
+LOLTMNT01_266736,Blue,Corki,Vi,Annie,Neeko,Rumble,Taliyah,Aurora,Galio,Kai'Sa,Alistar,0
+LOLTMNT01_266736,Red,Jhin,Wukong,Orianna,Bard,Gwen,Pantheon,Varus,Azir,Rakan,Poppy,1
+LOLTMNT01_266753,Blue,Xayah,Sejuani,Azir,Rakan,Jayce,Taliyah,Xin Zhao,Senna,Aurora,Hwei,1
+LOLTMNT01_266753,Red,Lucian,Skarner,Twisted Fate,Braum,K'Sante,Pantheon,Varus,Jarvan IV,Trundle,Nocturne,0
+LOLTMNT01_266767,Blue,Senna,Trundle,Viktor,Alistar,Renekton,Nocturne,Jarvan IV,Pantheon,Caitlyn,Poppy,0
+LOLTMNT01_266767,Red,Aphelios,Xin Zhao,Ryze,Thresh,Gragas,Taliyah,Maokai,Varus,Galio,Aurora,1
+LOLTMNT01_266798,Blue,Corki,Xin Zhao,Annie,Alistar,Sion,Neeko,Gwen,Varus,Orianna,Rumble,0
+LOLTMNT01_266798,Red,Miss Fortune,Wukong,Aurora,Poppy,Ambessa,Pantheon,Azir,Taliyah,Sivir,Senna,1
+LOLTMNT01_266815,Blue,Ezreal,Vi,Ahri,Braum,Aatrox,Neeko,Varus,Gwen,Xayah,Tahm Kench,1
+LOLTMNT01_266815,Red,Lucian,Trundle,Azir,Leona,Rumble,Pantheon,Rell,Taliyah,Rakan,Kai'Sa,0
+LOLTMNT01_266848,Blue,Sivir,Jarvan IV,Ryze,Rakan,K'Sante,Nocturne,Yone,Varus,Zed,Lee Sin,0
+LOLTMNT01_266848,Red,Kai'Sa,Nidalee,Cassiopeia,Rell,Renekton,Pantheon,Gwen,Taliyah,Jayce,Xayah,1
+LOLTMNT01_268648,Blue,Senna,Trundle,Twisted Fate,Alistar,Jayce,Rumble,Wukong,Poppy,Zed,Renekton,1
+LOLTMNT01_268648,Red,Lucian,Jarvan IV,Taliyah,Braum,Ambessa,Pantheon,Gwen,Vi,Orianna,Azir,0
+LOLTMNT01_268653,Blue,Varus,Xin Zhao,Ahri,Rakan,Gwen,Poppy,Vi,Aurora,Sivir,Rell,0
+LOLTMNT01_268653,Red,Jhin,Wukong,Orianna,Maokai,Rumble,Pantheon,Azir,Annie,Galio,Nautilus,1
+LOLTMNT01_268996,Blue,Zeri,Nocturne,Orianna,Lulu,Rumble,Aurora,Wukong,Gwen,Xayah,Alistar,0
+LOLTMNT01_268996,Red,Lucian,Xin Zhao,Taliyah,Nautilus,Ornn,Pantheon,Vi,Varus,Neeko,Rakan,1
+LOLTMNT01_269192,Blue,Varus,Wukong,Annie,Poppy,Rumble,Taliyah,Aurora,Ryze,Orianna,Alistar,1
+LOLTMNT01_269192,Red,Jhin,Trundle,Malzahar,Rell,Gwen,Vi,Pantheon,Azir,Rakan,Bard,0
+LOLTMNT01_269211,Blue,Sivir,Jarvan IV,Taliyah,Alistar,Jayce,Ambessa,Yone,Vi,Xayah,Ezreal,0
+LOLTMNT01_269211,Red,Corki,Xin Zhao,Azir,Rakan,K'Sante,Pantheon,Ryze,Sion,Yorick,Senna,1
+LOLTMNT01_269548,Blue,Ezreal,Viego,Ryze,Neeko,K'Sante,Alistar,Varus,Gwen,Leona,Karma,1
+LOLTMNT01_269548,Red,Corki,Skarner,Cassiopeia,Bard,Aatrox,Pantheon,Wukong,Jayce,Jarvan IV,Lee Sin,0
+LOLTMNT01_270006,Blue,Sivir,Trundle,Azir,Rell,Sion,Wukong,Varus,Jayce,Neeko,Alistar,1
+LOLTMNT01_270006,Red,Kai'Sa,Vi,Aurora,Rakan,Ambessa,Pantheon,Gwen,Ahri,Poppy,Xayah,0
+LOLTMNT01_270043,Blue,Varus,Jarvan IV,Ryze,Poppy,Gwen,Yone,Taliyah,Maokai,Jhin,Alistar,1
+LOLTMNT01_270043,Red,Sivir,Wukong,Ahri,Nautilus,Rumble,Pantheon,Vi,Azir,Xin Zhao,Renata Glasc,0
+LOLTMNT01_270056,Blue,Senna,Viego,Galio,Tahm Kench,K'Sante,Xin Zhao,Vi,Trundle,Caitlyn,Thresh,0
+LOLTMNT01_270056,Red,Jhin,Nocturne,Orianna,Bard,Ambessa,Pantheon,Sejuani,Azir,Camille,Alistar,1
+LOLTMNT01_271620,Blue,Miss Fortune,Wukong,Taliyah,Rell,Gwen,Vi,Varus,Trundle,Alistar,Corki,1
+LOLTMNT01_271620,Red,Ezreal,Xin Zhao,Twisted Fate,Braum,Aurora,Pantheon,Poppy,Annie,Lucian,Kai'Sa,0
+LOLTMNT01_271687,Blue,Corki,Wukong,Cassiopeia,Nautilus,Rumble,Varus,Annie,Taliyah,Poppy,Bard,0
+LOLTMNT01_271687,Red,Sivir,Xin Zhao,Ryze,Neeko,Ornn,Pantheon,Gwen,Azir,Rakan,Alistar,1
+LOLTMNT01_271704,Blue,Varus,Skarner,Viktor,Poppy,Jax,Annie,Taliyah,Aurora,Bard,Jhin,0
+LOLTMNT01_271704,Red,Xayah,Nocturne,Galio,Rakan,Gwen,Pantheon,Azir,Trundle,Alistar,Jarvan IV,1
+LOLTMNT01_272131,Blue,Sivir,Skarner,Azir,Karma,Ambessa,Poppy,Nocturne,Trundle,Jhin,Rakan,1
+LOLTMNT01_272131,Red,Corki,Sejuani,Yone,Neeko,Rumble,Pantheon,Varus,Vi,Senna,Alistar,0
+LOLTMNT01_272144,Blue,Varus,Jarvan IV,Cassiopeia,Alistar,Sion,Senna,Nocturne,Vi,Lee Sin,Zed,0
+LOLTMNT01_272144,Red,Jhin,Viego,Sylas,Nautilus,Cho'Gath,Pantheon,Annie,Trundle,Orianna,Ryze,1
+LOLTMNT01_272461,Blue,Sivir,Wukong,Azir,Braum,Rumble,Yone,Taliyah,Aurora,Corki,Poppy,1
+LOLTMNT01_272461,Red,Lucian,Vi,Ahri,Rell,Gwen,Pantheon,Varus,Xin Zhao,Rakan,Alistar,0
+LOLTMNT01_272463,Blue,Corki,Xin Zhao,Akali,Poppy,Ornn,Varus,Ambessa,Taliyah,Neeko,Rakan,0
+LOLTMNT01_272463,Red,Kai'Sa,Nocturne,Orianna,Alistar,Renekton,Pantheon,Sion,Trundle,Aatrox,K'Sante,1
+LOLTMNT01_272688,Blue,Kai'Sa,Wukong,Galio,Rell,Gwen,Taliyah,Neeko,Trundle,Poppy,Alistar,1
+LOLTMNT01_272688,Red,Sivir,Xin Zhao,Annie,Nautilus,Aurora,Pantheon,Azir,Varus,Lucian,Rakan,0
+LOLTMNT01_272695,Blue,Ziggs,Trundle,Taliyah,Leona,Yorick,Neeko,Renekton,Jayce,Rakan,Alistar,0
+LOLTMNT01_272695,Red,Senna,Vi,Ryze,Bard,Ambessa,Varus,Pantheon,Azir,Poppy,Lucian,1
+LOLTMNT01_272717,Blue,Lucian,Trundle,Viktor,Braum,Rumble,Twisted Fate,Gwen,Wukong,Alistar,Nautilus,0
+LOLTMNT01_272717,Red,Senna,Zed,Ryze,Galio,Aurora,Pantheon,Orianna,Annie,Ambessa,Cassiopeia,1
+LOLTMNT01_272834,Blue,Senna,Maokai,Azir,Alistar,Aatrox,Rumble,Ryze,Nocturne,Aphelios,Corki,0
+LOLTMNT01_272834,Red,Sivir,Trundle,Taliyah,Neeko,K'Sante,Pantheon,Varus,Aurora,Jayce,Xin Zhao,1
+LOLTMNT01_272915,Blue,Senna,Xin Zhao,Azir,Nautilus,Sion,Gwen,Taliyah,Vi,Jhin,Sivir,0
+LOLTMNT01_272915,Red,Kai'Sa,Maokai,Yone,Neeko,Cho'Gath,Pantheon,Orianna,Lucian,Rakan,Alistar,1
+LOLTMNT01_272927,Blue,Zeri,Skarner,Azir,Shen,Ambessa,Taliyah,Poppy,Varus,Braum,Bard,0
+LOLTMNT01_272927,Red,Sivir,Pantheon,Aurora,Rell,Yorick,Maokai,Nocturne,Trundle,Alistar,Kai'Sa,1
+LOLTMNT01_273014,Blue,Corki,Xin Zhao,Ryze,Rell,Gwen,Taliyah,Vi,Rakan,Alistar,Sivir,0
+LOLTMNT01_273014,Red,Lucian,Wukong,Orianna,Braum,Aurora,Azir,Pantheon,Varus,Nautilus,Leona,1
+LOLTMNT01_273023,Blue,Sivir,Trundle,Azir,Leona,Sylas,Taliyah,Vi,Ornn,Alistar,Rakan,0
+LOLTMNT01_273023,Red,Kai'Sa,Sejuani,Yone,Bard,Rumble,Pantheon,Varus,Poppy,K'Sante,Nautilus,1
+LOLTMNT01_273235,Blue,Varus,Vi,Taliyah,Karma,Sion,Trundle,Orianna,Aurora,Neeko,Alistar,1
+LOLTMNT01_273235,Red,Sivir,Poppy,Azir,Rell,Cho'Gath,Pantheon,Twisted Fate,Gwen,Nautilus,Ambessa,0
+LOLTMNT01_273344,Blue,Jhin,Jarvan IV,Galio,Bard,Gwen,Yone,Taliyah,Aurora,Alistar,Sivir,1
+LOLTMNT01_273344,Red,Lucian,Wukong,Orianna,Rakan,Ambessa,Pantheon,Varus,Azir,Neeko,Poppy,0
+LOLTMNT01_273361,Blue,Varus,Nocturne,Orianna,Rell,Aatrox,Taliyah,Aurora,Wukong,Akali,Galio,1
+LOLTMNT01_273361,Red,Jhin,Trundle,Ahri,Alistar,Rumble,Pantheon,Azir,Gwen,Ambessa,Neeko,0
+LOLTMNT01_273365,Blue,Senna,Xin Zhao,Viktor,Nautilus,Renekton,Taliyah,Aurora,Wukong,Sivir,Kai'Sa,1
+LOLTMNT01_273365,Red,Corki,Vi,Ryze,Neeko,K'Sante,Azir,Gwen,Pantheon,Karma,Rakan,0
+LOLTMNT01_273370,Blue,Sivir,Naafiri,Galio,Leona,Gwen,Taliyah,Wukong,Sion,Miss Fortune,Rakan,0
+LOLTMNT01_273370,Red,Zeri,Jarvan IV,Aurora,Lulu,Ambessa,Azir,Pantheon,Lucian,Poppy,Karma,1
+LOLTMNT01_273420,Blue,Corki,Trundle,Ryze,Rell,Rumble,Gwen,Yone,Taliyah,Ornn,Alistar,0
+LOLTMNT01_273420,Red,Varus,Wukong,Cassiopeia,Poppy,Aurora,Pantheon,Orianna,Azir,Sivir,Lucian,1
+LOLTMNT01_273430,Blue,Ezreal,Wukong,Galio,Leona,Rumble,Taliyah,Vi,Trundle,Sivir,Lucian,0
+LOLTMNT01_273430,Red,Corki,Xin Zhao,Annie,Neeko,Gwen,Varus,Pantheon,Azir,Alistar,Rakan,1
+LOLTMNT01_280651,Blue,Corki,Wukong,Ryze,Alistar,Aatrox,Yone,Taliyah,Cassiopeia,Poppy,Jhin,1
+LOLTMNT01_280651,Red,Lucian,Trundle,Aurora,Braum,Ambessa,Yunara,Azir,Shen,Renekton,Rakan,0
+LOLTMNT01_280659,Blue,Sivir,Olaf,Taliyah,Rell,Renekton,Gwen,Poppy,Vi,Lulu,Bard,1
+LOLTMNT01_280659,Red,Caitlyn,Xin Zhao,Ahri,Elise,Sion,Yone,Yunara,Azir,Sejuani,Rakan,0
+LOLTMNT01_280682,Blue,Zeri,Vi,Galio,Taric,Gnar,Poppy,Yorick,Smolder,Zed,Tahm Kench,1
+LOLTMNT01_280682,Red,Jhin,Sylas,Cassiopeia,Leona,K'Sante,Yunara,Azir,Shen,Kalista,Varus,0
+LOLTMNT01_280941,Blue,Kai'Sa,Pantheon,Morgana,Neeko,Aatrox,Gwen,Ornn,Orianna,Varus,Lucian,1
+LOLTMNT01_280941,Red,Xayah,Jarvan IV,Annie,Lulu,Renekton,Yunara,Rumble,Wukong,Sion,Ryze,0
+LOLTMNT01_280961,Blue,Yunara,Sejuani,Viego,Rell,Gwen,Akali,Nocturne,Draven,Zeri,Varus,1
+LOLTMNT01_280961,Red,Vayne,Wukong,Galio,Rakan,Rumble,Orianna,Poppy,Yone,Twisted Fate,Jayce,0
+LOLTMNT01_281294,Blue,Kai'Sa,Jarvan IV,Annie,Nautilus,Rumble,Taliyah,Aurora,Wukong,Corki,Leona,0
+LOLTMNT01_281294,Red,Miss Fortune,Pantheon,Orianna,Neeko,Ornn,Azir,Yone,Yunara,Sivir,Braum,1
+LOLTMNT01_281315,Blue,Viktor,Nocturne,Yone,Blitzcrank,Jayce,Yorick,Poppy,Akali,Leona,K'Sante,0
+LOLTMNT01_281315,Red,Ziggs,Maokai,Tristana,Rakan,Jax,Yunara,Azir,Sylas,Mel,Bard,1
+LOLTMNT01_281588,Blue,Corki,Trundle,Azir,Nautilus,Aurora,Rumble,Pantheon,Neeko,Rakan,Braum,1
+LOLTMNT01_281588,Red,Sivir,Xin Zhao,Taliyah,Alistar,Ambessa,Yunara,Wukong,Vi,Poppy,Bard,0
+LOLTMNT01_281603,Blue,Kalista,Vi,Ahri,Renata Glasc,K'Sante,Ornn,Gwen,Poppy,Sylas,Orianna,0
+LOLTMNT01_281603,Red,Lucian,Naafiri,Ryze,Braum,Sion,Yunara,Rumble,Wukong,Rakan,Bard,1
+LOLTMNT01_281636,Blue,Ezreal,Skarner,Twisted Fate,Leona,Jayce,Orianna,Jax,Yone,Ornn,Gragas,1
+LOLTMNT01_281636,Red,Jhin,Zed,Mel,Bard,Camille,Nocturne,Thresh,Yorick,Zeri,Karma,0
+LOLTMNT01_281893,Blue,Yunara,Nocturne,Orianna,Alistar,Galio,Xin Zhao,Trundle,Kai'Sa,Neeko,Xayah,0
+LOLTMNT01_281893,Red,Corki,Wukong,Annie,Rakan,Rumble,Pantheon,Azir,Taliyah,Ornn,Aurora,1
+LOLTMNT01_281906,Blue,Sivir,Jarvan IV,Ryze,Bard,Yorick,Kai'Sa,Vi,Neeko,Lucian,Kalista,0
+LOLTMNT01_281906,Red,Zeri,Xin Zhao,Taliyah,Rell,Ambessa,Pantheon,Azir,Trundle,Renekton,Aatrox,1
+LOLTMNT01_281961,Blue,Ezreal,Lee Sin,Twisted Fate,Leona,Sion,Yone,Jayce,Ziggs,Nautilus,Tristana,1
+LOLTMNT01_281961,Red,Senna,Maokai,Smolder,Tahm Kench,Aatrox,Azir,Pantheon,Trundle,Skarner,Sylas,0
+LOLTMNT01_282298,Blue,Kai'Sa,Vi,Ahri,Neeko,Gnar,Sion,Renekton,Trundle,Poppy,Maokai,1
+LOLTMNT01_282298,Red,Lucian,Naafiri,Aurora,Braum,Gwen,Pantheon,Azir,Yone,Jayce,Jax,0
+LOLTMNT01_282847,Blue,Lucian,Wukong,Ryze,Braum,Aurora,Yone,Taliyah,Pantheon,Jhin,Poppy,1
+LOLTMNT01_282847,Red,Corki,Xin Zhao,Orianna,Alistar,Rumble,Yunara,Azir,Annie,Rakan,Neeko,0
+LOLTMNT01_282855,Blue,Jhin,Naafiri,Taliyah,Nautilus,Renekton,Neeko,Poppy,Trundle,Kai'Sa,Sivir,1
+LOLTMNT01_282855,Red,Varus,Vi,Ahri,Rell,Sion,Yunara,Yone,Pantheon,Xayah,Kalista,0
+LOLTMNT01_282880,Blue,Zeri,Pantheon,LeBlanc,Lulu,Jax,Yone,Sejuani,Tristana,Viktor,Cassiopeia,1
+LOLTMNT01_282880,Red,Sivir,Jarvan IV,Akali,Neeko,K'Sante,Yunara,Azir,Twisted Fate,Gnar,Yorick,0
+LOLTMNT01_283478,Blue,Kai'Sa,Zed,Annie,Poppy,Aatrox,Yone,Pantheon,Viktor,Xayah,Jinx,1
+LOLTMNT01_283478,Red,Miss Fortune,Trundle,Galio,Maokai,Ambessa,Yunara,Azir,Neeko,Jax,Jarvan IV,0
+LOLTMNT01_284752,Blue,Sivir,Xin Zhao,Annie,Alistar,Yorick,Taliyah,Trundle,Braum,Poppy,Rell,0
+LOLTMNT01_284752,Red,Zeri,Lee Sin,Ryze,Rakan,Aurora,Azir,Yunara,Wukong,Jayce,Kai'Sa,1
+LOLTMNT01_285206,Blue,Corki,Pantheon,Akali,Neeko,Ambessa,Taliyah,Trundle,Wukong,Alistar,Jhin,0
+LOLTMNT01_285206,Red,Ezreal,Jarvan IV,Orianna,Karma,Rumble,Azir,Galio,Yunara,Ornn,Aurora,1
+LOLTMNT01_285222,Blue,Ziggs,Sejuani,Yone,Nautilus,K'Sante,Trundle,Sion,Kai'Sa,Poppy,Gnar,0
+LOLTMNT01_285222,Red,Jhin,Lillia,Twisted Fate,Leona,Olaf,Wukong,Yunara,Azir,Shen,Jax,1
+LOLTMNT01_286625,Blue,Jhin,Pantheon,Galio,Neeko,Aatrox,Aurora,Yunara,Ornn,Karma,Sivir,0
+LOLTMNT01_286625,Red,Ezreal,Jarvan IV,Orianna,Bard,Ambessa,Azir,Wukong,Rumble,Renekton,Corki,1
+LOLTMNT01_286643,Blue,Corki,Wukong,Ryze,Rell,Jax,Aurora,Trundle,Vi,Taliyah,Annie,1
+LOLTMNT01_286643,Red,Yunara,Qiyana,Twisted Fate,Alistar,K'Sante,Azir,Rumble,Braum,Poppy,Rakan,0
+LOLTMNT01_286647,Blue,Lucian,Sejuani,Yone,Braum,Aurora,Poppy,Nocturne,Ornn,Rakan,Annie,0
+LOLTMNT01_286647,Red,Sivir,Xin Zhao,Akali,Leona,Rumble,Azir,Sion,Taliyah,Trundle,Vi,1
+LOLTMNT01_286664,Blue,Xayah,Trundle,Viktor,Blitzcrank,Renekton,Zeri,Zed,Morgana,Jayce,Jinx,1
+LOLTMNT01_286664,Red,Smolder,Ivern,Tryndamere,Poppy,Gwen,Azir,Kalista,Annie,Rakan,Renata Glasc,0
+LOLTMNT01_286890,Blue,Xayah,Wukong,Aurora,Rakan,K'Sante,Neeko,Annie,Yunara,Poppy,Viktor,1
+LOLTMNT01_286890,Red,Sivir,Trundle,Morgana,Alistar,Sion,Azir,Orianna,Yone,Kai'Sa,Jhin,0
+LOLTMNT01_286895,Blue,Miss Fortune,Skarner,Annie,Rell,Aatrox,Yone,Orianna,Jarvan IV,Vi,Ezreal,0
+LOLTMNT01_286895,Red,Jhin,Sylas,Tristana,Neeko,Renekton,Azir,Yunara,Kai'Sa,Lulu,Karma,1
+LOLTMNT01_287140,Blue,Aphelios,Vi,Taliyah,Thresh,Sion,Rakan,Zed,Gwen,Lee Sin,Naafiri,0
+LOLTMNT01_287140,Red,Ziggs,Maokai,Tristana,Nautilus,Gnar,Azir,Trundle,Nocturne,Poppy,Varus,1
+LOLTMNT01_287346,Blue,Corki,Pantheon,Ryze,Leona,Ambessa,Neeko,Wukong,Yunara,Rakan,Rell,0
+LOLTMNT01_287346,Red,Lucian,Xin Zhao,Taliyah,Braum,Rumble,Azir,Orianna,Ornn,Poppy,Alistar,1
+LOLTMNT01_287373,Blue,Varus,Naafiri,Orianna,Tahm Kench,Yorick,Yone,Ziggs,Jarvan IV,Galio,Ahri,0
+LOLTMNT01_287373,Red,Ezreal,Vi,Syndra,Nautilus,Gwen,Yunara,Kai'Sa,Azir,Renata Glasc,Bard,1
+LOLTMNT01_287805,Blue,Smolder,Pantheon,Orianna,Bard,Aurora,Neeko,Ryze,Taliyah,Poppy,Rakan,0
+LOLTMNT01_287805,Red,Yunara,Jarvan IV,Annie,Alistar,Sion,Azir,Wukong,Rumble,Corki,Jhin,1
+LOLTMNT01_288374,Blue,Lucian,Xin Zhao,Ryze,Braum,Gwen,Neeko,Taliyah,Ornn,Corki,Xayah,1
+LOLTMNT01_288374,Red,Jhin,Trundle,Cassiopeia,Rakan,Ambessa,Azir,Wukong,Rumble,Vi,Qiyana,0
+LOLTMNT01_288399,Blue,Xayah,Skarner,Taliyah,Leona,K'Sante,Poppy,Neeko,Ornn,Kai'Sa,Yorick,0
+LOLTMNT01_288399,Red,Sivir,Vi,Galio,Rell,Camille,Wukong,Azir,Rumble,Renata Glasc,Lulu,1
+LOLTMNT01_288435,Blue,Ziggs,Nocturne,Zoe,Nautilus,Renekton,Neeko,Jax,Jayce,Ornn,Gragas,1
+LOLTMNT01_288435,Red,Corki,Qiyana,Viktor,Blitzcrank,Poppy,Azir,Wukong,Rumble,Ivern,Maokai,0
+LOLTMNT01_288450,Blue,Kalista,Lee Sin,Twisted Fate,Renata Glasc,Rumble,Tristana,Karma,Neeko,Syndra,Mel,0
+LOLTMNT01_288450,Red,Ezreal,Wukong,Lissandra,Maokai,Yorick,Azir,Ornn,Ahri,Pyke,Lulu,1
+LOLTMNT01_288565,Blue,Lucian,Poppy,Orianna,Braum,Aurora,Bard,Rumble,Wukong,Sivir,Corki,1
+LOLTMNT01_288565,Red,Kai'Sa,Jarvan IV,Galio,Neeko,Sion,Azir,Yunara,Pantheon,Alistar,Rakan,0
+LOLTMNT01_288570,Blue,Xayah,Pantheon,Annie,Renata Glasc,Gwen,Taliyah,Rumble,Yunara,Corki,Alistar,0
+LOLTMNT01_288570,Red,Ziggs,Vi,Ryze,Rell,Ambessa,Bard,Azir,Wukong,Sivir,Rakan,1
+LOLTMNT01_289038,Blue,Yunara,Qiyana,Cassiopeia,Rakan,Gragas,Taliyah,Rumble,Yone,Corki,Twisted Fate,0
+LOLTMNT01_289038,Red,Smolder,Xin Zhao,Sylas,Alistar,Jax,Bard,Azir,Wukong,Viktor,Trundle,1
+LOLTMNT01_289566,Blue,Lucian,Pantheon,Viktor,Braum,K'Sante,Aurora,Orianna,Gwen,Leona,Alistar,0
+LOLTMNT01_289566,Red,Ziggs,Xin Zhao,Veigar,Rell,Sion,Azir,Wukong,Taliyah,Aatrox,Ahri,1
+LOLTMNT01_289676,Blue,Ziggs,Nocturne,Ryze,Poppy,Ambessa,Jarvan IV,Yunara,Wukong,Neeko,Alistar,0
+LOLTMNT01_289676,Red,Corki,Trundle,Cassiopeia,Nautilus,Renekton,Azir,Bard,Orianna,Lucian,Sivir,1
+LOLTMNT01_289688,Blue,Sivir,Jarvan IV,Taliyah,Alistar,Sion,Aurora,Yunara,Annie,Braum,Sylas,1
+LOLTMNT01_289688,Red,Lucian,Xin Zhao,Ahri,Janna,Rumble,Azir,Orianna,Wukong,Ornn,Viktor,0
+LOLTMNT01_289699,Blue,Kai'Sa,Wukong,Viktor,Neeko,Aatrox,Bard,Qiyana,Aurora,Rakan,Gragas,0
+LOLTMNT01_289699,Red,Xayah,Pantheon,Orianna,Lulu,Kennen,Azir,Yunara,Annie,Lissandra,Akali,1
+LOLTMNT01_289712,Blue,Miss Fortune,Sylas,Annie,Leona,Gangplank,Qiyana,Yunara,Tristana,Rell,Rakan,1
+LOLTMNT01_289712,Red,Jhin,Naafiri,Morgana,Rammus,Jax,Azir,Aurora,Bard,Gragas,Lee Sin,0
+LOLTMNT01_289914,Blue,Jhin,Trundle,Annie,Leona,Rumble,Poppy,Neeko,Vi,Ambessa,Braum,0
+LOLTMNT01_289914,Red,Sivir,Pantheon,Orianna,Rell,Gwen,Azir,Wukong,Yunara,Zeri,Lulu,1
+LOLTMNT01_289916,Blue,Smolder,Nocturne,Ryze,Nautilus,K'Sante,Poppy,Ziggs,Vi,Galio,Yone,0
+LOLTMNT01_289916,Red,Yunara,Sejuani,Twisted Fate,Camille,Ambessa,Azir,Wukong,Renekton,Sylas,Skarner,1
+LOLTMNT01_290095,Blue,Corki,Qiyana,Annie,Neeko,Rumble,Aurora,Orianna,Ornn,Lulu,Karma,0
+LOLTMNT01_290095,Red,Yunara,Jarvan IV,Ryze,Bard,Ambessa,Azir,Wukong,Pantheon,Poppy,Xin Zhao,1
+LOLTMNT01_290114,Blue,Xayah,Naafiri,Azir,Rakan,Renekton,Aurora,Orianna,Gwen,Ornn,Sivir,1
+LOLTMNT01_290114,Red,Miss Fortune,Wukong,Taliyah,Alistar,Jayce,Kai'Sa,Poppy,Trundle,Leona,Renata Glasc,0
+LOLTMNT01_290125,Blue,Ezreal,Sylas,Tristana,Nautilus,Jax,Aurora,Orianna,Gwen,Poppy,Ivern,0
+LOLTMNT01_290125,Red,Sivir,Lee Sin,Zoe,Leona,Gnar,Kai'Sa,Trundle,Vi,Zeri,Twisted Fate,1
+LOLTMNT01_290456,Blue,Corki,Jarvan IV,Aurora,Alistar,Rek'Sai,Annie,Rumble,Yunara,Sivir,Lucian,1
+LOLTMNT01_290456,Red,Kai'Sa,Xin Zhao,Taliyah,Rakan,Sion,Azir,Poppy,Wukong,Ambessa,Gwen,0
+LOLTMNT01_290576,Blue,Yunara,Vi,Galio,Braum,Camille,Bard,Neeko,Jarvan IV,Alistar,Renekton,1
+LOLTMNT01_290576,Red,Corki,Xin Zhao,Orianna,Poppy,Ambessa,Azir,Wukong,Pantheon,Rakan,Aurora,0
+LOLTMNT01_290579,Blue,Miss Fortune,Jarvan IV,Ryze,Alistar,Aatrox,Aurora,Pantheon,Neeko,Rakan,Kai'Sa,1
+LOLTMNT01_290579,Red,Jhin,Qiyana,Annie,Leona,Sion,Azir,Wukong,Bard,Gwen,Sivir,0
+LOLTMNT01_290897,Blue,Yunara,Poppy,Annie,Nautilus,Ambessa,Pantheon,Galio,Neeko,Gwen,Alistar,0
+LOLTMNT01_290897,Red,Corki,Jarvan IV,Orianna,Rell,Rumble,Azir,Wukong,Ryze,Ornn,Lulu,1
+LOLTMNT01_290898,Blue,Zeri,Trundle,Akali,Neeko,Sion,Pantheon,Vi,Alistar,Xayah,Gwen,0
+LOLTMNT01_290898,Red,Sivir,Xin Zhao,Taliyah,Rakan,Aatrox,Azir,Wukong,Ryze,Kai'Sa,Jhin,1
+LOLTMNT01_290949,Blue,Corki,Poppy,Orianna,Rell,Aurora,Galio,Yunara,Pantheon,Kai'Sa,Sivir,0
+LOLTMNT01_290949,Red,Ezreal,Vi,Ryze,Neeko,Sion,Azir,Wukong,Jarvan IV,Alistar,Ambessa,1
+LOLTMNT01_290950,Blue,Yunara,Trundle,Akali,Leona,Rumble,Galio,Annie,Pantheon,Sivir,Xayah,0
+LOLTMNT01_290950,Red,Kai'Sa,Xin Zhao,Taliyah,Rakan,Gwen,Azir,Wukong,Jarvan IV,Alistar,Lulu,1
+LOLTMNT01_290952,Blue,Smolder,Jarvan IV,Sylas,Braum,Ambessa,Annie,Renekton,Pantheon,Sivir,Skarner,1
+LOLTMNT01_290952,Red,Ziggs,Lee Sin,Galio,Alistar,K'Sante,Azir,Wukong,Lucian,Lulu,Renata Glasc,0
+LOLTMNT01_290953,Blue,Xayah,Pantheon,Cassiopeia,Blitzcrank,Yorick,Yone,Sivir,Maokai,Jhin,Jax,1
+LOLTMNT01_290953,Red,Lucian,Skarner,Viktor,Pyke,Ornn,Azir,Wukong,Annie,Aatrox,Kalista,0
+LOLTMNT01_291045,Blue,Xayah,Pantheon,Ahri,Neeko,Gwen,Bard,Trundle,Rakan,Lulu,Nautilus,0
+LOLTMNT01_291045,Red,Sivir,Wukong,Taliyah,Karma,Jax,Azir,Aurora,Kai'Sa,Zeri,Smolder,1
+LOLTMNT01_291064,Blue,Varus,Sylas,Twisted Fate,Renata Glasc,Rek'Sai,Rumble,Maokai,Ziggs,Viktor,Nidalee,0
+LOLTMNT01_291064,Red,Kalista,Skarner,Cassiopeia,Blitzcrank,K'Sante,Azir,Bard,Aurora,Ornn,Renekton,1
+LOLTMNT01_291071,Blue,Ziggs,Lillia,Yone,Maokai,Jayce,Kai'Sa,Smolder,Aurora,Zeri,Lissandra,0
+LOLTMNT01_291071,Red,Lucian,Nocturne,Vex,Rakan,Ornn,Azir,Bard,Trundle,Zoe,Viktor,1
+LOLTMNT01_291427,Blue,Ziggs,Vi,Ahri,Leona,Renekton,Pantheon,Galio,Aurora,Kai'Sa,Gwen,0
+LOLTMNT01_291427,Red,Jhin,Maokai,Yone,Alistar,Ornn,Azir,Wukong,Ryze,Smolder,Twisted Fate,1
+LOLTMNT01_326821,Blue,Yunara,Xin Zhao,Taliyah,Bard,Gnar,Rumble,Jayce,Orianna,Varus,Corki,1
+LOLTMNT01_326821,Red,Ezreal,Pantheon,Ryze,Braum,Renekton,Malphite,Vi,Azir,Lulu,Neeko,0
+LOLTMNT01_326837,Blue,Kai'Sa,Vi,Orianna,Neeko,Ambessa,Malphite,Varus,Corki,Aphelios,Elise,0
+LOLTMNT01_326837,Red,Sivir,Jarvan IV,Azir,Karma,Gwen,Jayce,Rumble,Nocturne,Aurora,Kennen,1
+LOLTMNT01_326904,Blue,Jhin,Aatrox,Syndra,Nautilus,K'Sante,Rumble,Jayce,Varus,Miss Fortune,Caitlyn,1
+LOLTMNT01_326904,Red,Tristana,Nocturne,Zoe,Rell,Sion,Lucian,LeBlanc,Corki,Kennen,Lee Sin,0
+LOLTMNT01_327784,Blue,Aphelios,Trundle,Sylas,Thresh,Aurora,Malphite,Akali,Corki,Ziggs,Lucian,1
+LOLTMNT01_327784,Red,Zeri,Wukong,Ahri,Alistar,Zaahen,Jayce,Varus,Rumble,Kennen,Jax,0
+LOLTMNT01_327799,Blue,Kalista,Sejuani,Akali,Renata Glasc,Yorick,Rumble,Corki,Jayce,Galio,Twisted Fate,0
+LOLTMNT01_327799,Red,Xayah,Malphite,Viktor,Rakan,Jax,Poppy,Varus,Zoe,Lucian,Lulu,1
+LOLTMNT01_331103,Blue,Lucian,Vi,Azir,Nami,Renekton,Neeko,Varus,K'Sante,Gnar,Nautilus,1
+LOLTMNT01_331103,Red,Yunara,Jarvan IV,Orianna,Lulu,Sion,Rumble,Jayce,Pantheon,Bard,Ezreal,0
+LOLTMNT01_331607,Blue,Corki,Vi,Taliyah,Nautilus,Ambessa,Rumble,Orianna,Jayce,Renekton,Gwen,0
+LOLTMNT01_331607,Red,Yunara,Pantheon,Ryze,Neeko,Aatrox,Malphite,Azir,Varus,Aphelios,Braum,1
+LOLTMNT01_331640,Blue,Jinx,Malphite,Yone,Lulu,K'Sante,Aurora,Jarvan IV,Sylas,Zoe,Jax,0
+LOLTMNT01_331640,Red,Aphelios,Dr. Mundo,Ahri,Blitzcrank,Zaahen,Rumble,Jayce,Varus,Akali,Kennen,1
+LOLTMNT01_331650,Blue,Lucian,Jax,Akali,Braum,Rek'Sai,Rumble,Jayce,Varus,Bard,Elise,1
+LOLTMNT01_331650,Red,Caitlyn,Jarvan IV,Galio,Tahm Kench,Gragas,Nocturne,Aurora,Leona,Trundle,Gwen,0
+LOLTMNT01_332133,Blue,Corki,Xin Zhao,Ryze,Bard,Kennen,Rumble,Jayce,K'Sante,Nautilus,Alistar,1
+LOLTMNT01_332133,Red,Sivir,Wukong,Taliyah,Rakan,Ambessa,Neeko,Pantheon,Varus,Ezreal,Gwen,0
+LOLTMNT01_332152,Blue,Ezreal,Aatrox,Aurora,Rell,Gnar,Rumble,Jayce,Varus,Sylas,Zoe,0
+LOLTMNT01_332152,Red,Kai'Sa,Lee Sin,Syndra,Neeko,K'Sante,Pantheon,Nocturne,Karma,Alistar,Leona,1
+LOLTMNT01_332170,Blue,Ziggs,Sejuani,Yone,Pantheon,Rek'Sai,Rumble,Varus,Akali,LeBlanc,Gwen,0
+LOLTMNT01_332170,Red,Jhin,Lillia,Jayce,Leona,Jax,Nocturne,Sylas,Malphite,Alistar,Zaahen,1
+LOLTMNT01_332667,Blue,Kalista,Xin Zhao,Orianna,Renata Glasc,Gnar,Jayce,Rumble,Varus,Braum,Ziggs,1
+LOLTMNT01_332667,Red,Ezreal,Wukong,Azir,Karma,Renekton,Malphite,Nocturne,Jarvan IV,Aphelios,Rakan,0
+LOLTMNT01_332727,Blue,Miss Fortune,Nocturne,Syndra,Rakan,Sion,Rumble,Jayce,Varus,Leona,Rell,0
+LOLTMNT01_332727,Red,Kai'Sa,Trundle,Aurora,Shen,Olaf,Alistar,Gwen,Zoe,Xayah,Zeri,1
+LOLTMNT01_333373,Blue,Varus,Nocturne,Galio,Rell,Kennen,Malphite,K'Sante,Lulu,Twisted Fate,Gwen,1
+LOLTMNT01_333373,Red,Lucian,Pantheon,Ahri,Nami,Yorick,Jayce,Bard,Aurora,Blitzcrank,Ashe,0
+LOLTMNT01_334295,Blue,Ezreal,Xin Zhao,Orianna,Karma,Rumble,Jayce,Bard,Nocturne,Sivir,Kai'Sa,0
+LOLTMNT01_334295,Red,Jhin,Jarvan IV,Azir,Neeko,Ambessa,Malphite,Varus,Vi,Yunara,Nami,1
+LOLTMNT01_334313,Blue,Kai'Sa,Vi,Ryze,Nautilus,Sion,Malphite,Varus,Gwen,Rek'Sai,Nami,1
+LOLTMNT01_334313,Red,Corki,Wukong,Anivia,Alistar,Zaahen,Jayce,Bard,Aphelios,Yunara,Ashe,0
+LOLTMNT01_335069,Blue,Aphelios,Pantheon,Cassiopeia,Thresh,Ornn,Malphite,Ambessa,Poppy,Ashe,Kalista,1
+LOLTMNT01_335069,Red,Sivir,Trundle,Ryze,Alistar,Rumble,Varus,Jayce,Wukong,Ezreal,Lulu,0
+LOLTMNT01_336016,Blue,Yunara,Vi,Yone,Neeko,Aurora,Jayce,Varus,Rumble,Nami,Bard,1
+LOLTMNT01_336016,Red,Corki,Xin Zhao,Azir,Rakan,K'Sante,Ambessa,Orianna,Malphite,Taliyah,Akali,0
+LOLTMNT01_336021,Blue,Jhin,Aatrox,Galio,Bard,Gnar,Rumble,Varus,Jayce,Sivir,Kalista,1
+LOLTMNT01_336021,Red,Miss Fortune,Jarvan IV,Orianna,Rell,Renekton,Ambessa,Sion,Ryze,Ezreal,Lucian,0
+LOLTMNT01_337768,Blue,Lucian,Vi,Akali,Nami,K'Sante,Varus,Neeko,Orianna,Poppy,Bard,0
+LOLTMNT01_337768,Red,Xayah,Wukong,Ahri,Rakan,Rumble,Pantheon,Nocturne,Azir,Renata Glasc,Lulu,1
+LOLTMNT01_337856,Blue,Corki,Jarvan IV,Syndra,Alistar,K'Sante,Varus,Rumble,Neeko,Kai'Sa,Kalista,1
+LOLTMNT01_337856,Red,Ezreal,Vi,Taliyah,Leona,Sion,Bard,Xin Zhao,Ryze,Nami,Ahri,0
+LOLTMNT01_337859,Blue,Sivir,Xin Zhao,Aurora,Karma,Gnar,Ryze,Rumble,Jayce,Rell,Rakan,1
+LOLTMNT01_337859,Red,Varus,Wukong,Viktor,Renata Glasc,Renekton,Bard,Nocturne,Neeko,Lulu,Kennen,0
+LOLTMNT01_338397,Blue,Corki,Pantheon,Ryze,Alistar,Rumble,Jayce,Varus,Vi,Bard,Lulu,0
+LOLTMNT01_338397,Red,Yunara,Xin Zhao,Orianna,Nautilus,Ambessa,Malphite,Jarvan IV,Azir,Neeko,Akali,1
+LOLTMNT01_338416,Blue,Xayah,Jarvan IV,Azir,Rakan,Gwen,Malphite,Kennen,Gnar,Neeko,Poppy,0
+LOLTMNT01_338416,Red,Ezreal,Vi,Taliyah,Elise,Aurora,Jayce,Varus,Renekton,Bard,Sivir,1
+LOLTMNT01_338422,Blue,Aphelios,Wukong,Cassiopeia,Lulu,Aatrox,Jayce,Varus,Renekton,Nocturne,Nami,0
+LOLTMNT01_338422,Red,Lucian,Zaahen,Galio,Sona,K'Sante,Malphite,Kennen,Gnar,Yorick,Rek'Sai,1
+LOLTMNT01_338447,Blue,Ezreal,Ambessa,Akali,Neeko,Gwen,Jayce,Rumble,Varus,Poppy,Lulu,1
+LOLTMNT01_338447,Red,Corki,Vi,Azir,Nami,Renekton,Malphite,Pantheon,Orianna,Kennen,Kai'Sa,0
+LOLTMNT01_338459,Blue,Yunara,Lee Sin,Ryze,Rell,Rek'Sai,Rumble,Varus,Cassiopeia,Braum,Nautilus,1
+LOLTMNT01_338459,Red,Caitlyn,Jayce,Taliyah,Bard,Sion,Malphite,Orianna,Aphelios,Zaahen,Lulu,0
+LOLTMNT01_338589,Blue,Yunara,Jarvan IV,Ahri,Lulu,Ornn,Jayce,Varus,Orianna,Nautilus,Nami,1
+LOLTMNT01_338589,Red,Corki,Xin Zhao,Taliyah,Neeko,Rumble,Ambessa,Ryze,Azir,K'Sante,Gwen,0
+LOLTMNT01_338603,Blue,Lucian,Pantheon,Cassiopeia,Braum,Kennen,Orianna,Jayce,Varus,Ziggs,Sivir,1
+LOLTMNT01_338603,Red,Ezreal,Ambessa,Aurora,Nautilus,Sion,Azir,Vi,Ryze,Gwen,Renekton,0
+LOLTMNT01_338625,Blue,Corki,Jayce,Anivia,Nautilus,Rek'Sai,Rumble,Varus,Orianna,Bard,Neeko,0
+LOLTMNT01_338625,Red,Yunara,Jarvan IV,Ryze,Leona,Ambessa,Malphite,Vi,Azir,Nami,Renekton,1
+LOLTMNT01_338644,Blue,Ezreal,Lee Sin,Orianna,Rell,Gwen,Varus,Pantheon,Poppy,Sivir,Kalista,1
+LOLTMNT01_338644,Red,Kai'Sa,Xin Zhao,Azir,Alistar,Sion,Malphite,Neeko,Nocturne,Karma,Braum,0
+LOLTMNT01_338745,Blue,Lucian,Malphite,Orianna,Braum,Ambessa,Varus,Bard,Xin Zhao,Renekton,Dr. Mundo,0
+LOLTMNT01_338745,Red,Yunara,Pantheon,Azir,Nautilus,Gwen,Neeko,Jarvan IV,Rumble,Leona,Alistar,1
+LOLTMNT01_359784,Blue,Sivir,Nocturne,Azir,Anivia,Jayce,Karma,Rumble,Jarvan IV,Yorick,Xin Zhao,0
+LOLTMNT01_359784,Red,Ezreal,Kha'Zix,Orianna,Neeko,Sion,Varus,Bard,Pantheon,Lulu,Seraphine,1
+LOLTMNT01_359808,Blue,Varus,Lee Sin,Aurora,Nautilus,Ambessa,Rumble,Ryze,Karma,Yunara,Bard,0
+LOLTMNT01_359808,Red,Kalista,Wukong,Annie,Renata Glasc,Gnar,Pantheon,Jarvan IV,Xin Zhao,Caitlyn,Kennen,1
+LOLTMNT01_359829,Blue,Corki,Jarvan IV,Mel,Bard,Renekton,Karma,Rumble,Ryze,Gwen,K'Sante,1
+LOLTMNT01_359829,Red,Yunara,Pantheon,Viktor,Lulu,Zaahen,Kennen,Xin Zhao,Cassiopeia,Nami,Seraphine,0
+LOLTMNT01_359892,Blue,Ezreal,Jarvan IV,Azir,Karma,K'Sante,Rumble,Ashe,Nocturne,Sivir,Varus,0
+LOLTMNT01_359892,Red,Caitlyn,Pantheon,Ryze,Bard,Jayce,Nautilus,Anivia,Xin Zhao,Yorick,Sion,1
+LOLTMNT01_359914,Blue,Ziggs,Vi,Ahri,Alistar,Ambessa,Varus,Anivia,Renekton,Annie,Aurora,1
+LOLTMNT01_359914,Red,Yunara,Nocturne,Sylas,Lulu,Zaahen,Rumble,Orianna,Ashe,Leona,Nautilus,0
+LOLTMNT01_360022,Blue,Ashe,Jarvan IV,Orianna,Seraphine,Yorick,Karma,Rumble,Pantheon,Yunara,Bard,1
+LOLTMNT01_360022,Red,Ezreal,Vi,Azir,Neeko,Jayce,Anivia,Varus,Nocturne,Nautilus,Nami,0
+LOLTMNT01_360035,Blue,Corki,Kha'Zix,Annie,Nami,Gnar,Karma,Rumble,Ryze,Aurora,Galio,1
+LOLTMNT01_360035,Red,Yunara,Nocturne,Syndra,Lulu,Ambessa,Anivia,Varus,Pantheon,Lee Sin,Wukong,0
+LOLTMNT01_360054,Blue,Corki,Xin Zhao,Anivia,Bard,Sion,Rumble,Azir,Orianna,Lulu,Nautilus,1
+LOLTMNT01_360054,Red,Kalista,Jarvan IV,Ryze,Renata Glasc,Jayce,Varus,Pantheon,Ezreal,Yorick,Caitlyn,0
+LOLTMNT01_360067,Blue,Yunara,Nocturne,Annie,Neeko,Ambessa,Karma,Orianna,Azir,Sivir,Kog'Maw,1
+LOLTMNT01_360067,Red,Zeri,Pantheon,Galio,Lulu,Aurora,Varus,Ashe,Rumble,Nautilus,Yorick,0
+LOLTMNT01_361274,Blue,Lucian,Xin Zhao,Annie,Milio,Gnar,Rumble,Ryze,Ambessa,Galio,Jayce,1
+LOLTMNT01_361274,Red,Yunara,Pantheon,Aurora,Lulu,Sylas,Anivia,Varus,Renekton,Seraphine,Nami,0
+LOLTMNT01_361313,Blue,Jhin,Ambessa,Annie,Bard,Kennen,Karma,Rumble,Nocturne,Naafiri,Vi,0
+LOLTMNT01_361313,Red,Ezreal,Maokai,Hwei,Neeko,Renekton,Varus,Azir,Pantheon,Lee Sin,Gnar,1
+LOLTMNT01_361350,Blue,Lucian,Naafiri,Mel,Milio,Aurora,Varus,Pantheon,Nami,Nautilus,Alistar,0
+LOLTMNT01_361350,Red,Xayah,Vi,Ahri,Rakan,Gnar,Karma,Rumble,Yunara,Sylas,Poppy,1
+LOLTMNT01_361912,Blue,Caitlyn,Jarvan IV,Anivia,Bard,Gnar,Rumble,Orianna,Azir,Leona,Nautilus,1
+LOLTMNT01_361912,Red,Ezreal,Pantheon,Ryze,Pyke,K'Sante,Karma,Varus,LeBlanc,Sivir,Jhin,0
+LOLTMNT01_361920,Blue,Yunara,Xin Zhao,Aurora,Seraphine,Zaahen,Rumble,Orianna,Karma,Ashe,Nami,0
+LOLTMNT01_361920,Red,Kalista,Wukong,Annie,Renata Glasc,Renekton,Varus,Jayce,Azir,Lulu,Neeko,1
+LOLTMNT01_362027,Blue,Caitlyn,Nocturne,Azir,Bard,Gwen,Rumble,Ryze,Karma,Jarvan IV,Xin Zhao,0
+LOLTMNT01_362027,Red,Ezreal,Lee Sin,Orianna,Neeko,Sion,Varus,Pantheon,LeBlanc,Sivir,Ambessa,1
+LOLTMNT01_362077,Blue,Ashe,Jarvan IV,Ryze,Rell,Yorick,Varus,Nocturne,Anivia,Nami,Nautilus,0
+LOLTMNT01_362077,Red,Ziggs,Xin Zhao,Orianna,Pyke,Jayce,Karma,Rumble,Pantheon,Bard,Ezreal,1
+LOLTMNT01_362622,Blue,Ezreal,Vi,Orianna,Neeko,Yorick,Karma,Rumble,Pantheon,Sivir,Yunara,1
+LOLTMNT01_362622,Red,Jhin,Jarvan IV,Ryze,Anivia,Jayce,Bard,Varus,Nocturne,Xin Zhao,Naafiri,0
+LOLTMNT01_362650,Blue,Yunara,Poppy,Aurora,Alistar,Gnar,Karma,Varus,Azir,Caitlyn,Nami,1
+LOLTMNT01_362650,Red,Corki,Pantheon,Annie,Nautilus,Ambessa,Bard,Ashe,Rumble,Nocturne,Xin Zhao,0
+LOLTMNT01_363354,Blue,Ashe,Xin Zhao,Akali,Seraphine,Yorick,Orianna,Rumble,Ziggs,Mel,Bard,1
+LOLTMNT01_363354,Red,Jhin,Lee Sin,Azir,Rell,Ambessa,Varus,Karma,Pantheon,Jayce,Annie,0
+LOLTMNT01_364097,Blue,Xayah,Jarvan IV,Ryze,Neeko,Renekton,Varus,Pantheon,Azir,Bard,Alistar,1
+LOLTMNT01_364097,Red,Ezreal,Vi,Cassiopeia,Rakan,Zaahen,Rumble,Karma,Orianna,Kai'Sa,Jayce,0
+LOLTMNT01_364137,Blue,Ashe,Jarvan IV,Mel,Seraphine,Yorick,Rumble,Pantheon,Orianna,Nautilus,Neeko,1
+LOLTMNT01_364137,Red,Ezreal,Xin Zhao,Annie,Bard,Jayce,Azir,Karma,Ryze,Syndra,Akali,0
+LOLTMNT01_364149,Blue,Yunara,Vi,Ahri,Lulu,Gnar,Rumble,Pantheon,Varus,Nocturne,Naafiri,1
+LOLTMNT01_364149,Red,Caitlyn,Wukong,Orianna,Neeko,Renekton,Karma,Ryze,Azir,Akali,Syndra,0
+LOLTMNT01_365453,Blue,Ezreal,Xin Zhao,Akali,Neeko,K'Sante,Rumble,Varus,Orianna,Bard,Anivia,0
+LOLTMNT01_365453,Red,Yunara,Pantheon,Azir,Lulu,Jayce,Karma,Jarvan IV,Ryze,Yorick,Sion,1
+LOLTMNT01_365467,Blue,Kalista,Lee Sin,Ryze,Renata Glasc,Gnar,Varus,Nocturne,Orianna,Ambessa,Caitlyn,0
+LOLTMNT01_365467,Red,Jhin,Jarvan IV,Anivia,Bard,Sion,Karma,Ashe,Rumble,Nautilus,Lucian,1
+LOLTMNT01_365803,Blue,Yunara,Nocturne,Anivia,Alistar,Gnar,Orianna,Ashe,Rumble,Tristana,Sivir,1
+LOLTMNT01_365803,Red,Xayah,Pantheon,Ryze,Lulu,Ambessa,Bard,Varus,Karma,Nautilus,Seraphine,0
+LOLTMNT01_365830,Blue,Ashe,Pantheon,Yone,Seraphine,Annie,Orianna,Rumble,LeBlanc,Pyke,Nautilus,1
+LOLTMNT01_365830,Red,Mel,Jarvan IV,Azir,Rell,Gnar,Jayce,Karma,Ryze,Vayne,Akali,0
+LOLTMNT01_366241,Blue,Kai'Sa,Jarvan IV,Orianna,Nautilus,Gnar,Pantheon,Rumble,Jayce,Xin Zhao,Vi,1
+LOLTMNT01_366241,Red,Ezreal,Wukong,Ryze,Karma,Vayne,Nocturne,Bard,Varus,Sivir,Miss Fortune,0
+LOLTMNT01_366261,Blue,Ashe,Xin Zhao,Hwei,Seraphine,Yorick,Rumble,Bard,Vi,Yuumi,Varus,1
+LOLTMNT01_366261,Red,Ziggs,Lee Sin,Annie,Pyke,Jayce,Azir,Pantheon,Nocturne,K'Sante,Mel,0
+LOLTMNT01_366284,Blue,Yunara,Trundle,Ahri,Lulu,Naafiri,Rumble,Bard,Vi,Nami,Blitzcrank,1
+LOLTMNT01_366284,Red,Aphelios,Ambessa,Twisted Fate,Thresh,Varus,Azir,Nocturne,Pantheon,Jax,Mel,0
+LOLTMNT01_366570,Blue,Caitlyn,Jarvan IV,Akali,Neeko,Jayce,Bard,Varus,Pantheon,Lulu,Kalista,0
+LOLTMNT01_366570,Red,Ezreal,Xin Zhao,Azir,Nami,Sion,Orianna,Karma,Rumble,Elise,Seraphine,1
+LOLTMNT01_366617,Blue,Varus,Vi,Ahri,Neeko,Yorick,Orianna,Ryze,Pantheon,Jayce,Annie,0
+LOLTMNT01_366617,Red,Jhin,Xin Zhao,Aurora,Bard,Anivia,Jarvan IV,Ezreal,Rumble,Nautilus,Ambessa,1
+LOLTMNT01_366902,Blue,Mel,Jarvan IV,Aurora,Pyke,Gnar,Orianna,Varus,Yunara,Sivir,Ziggs,0
+LOLTMNT01_366902,Red,Corki,Lee Sin,Annie,Poppy,Vayne,Bard,Ashe,Nami,Nautilus,Kalista,1
+LOLTMNT01_367097,Blue,Ezreal,Xin Zhao,Aurora,Neeko,K'Sante,Rumble,Varus,Orianna,Caitlyn,Skarner,1
+LOLTMNT01_367097,Red,Yunara,Vi,Azir,Bard,Jayce,Karma,Jarvan IV,Pantheon,Yorick,Akali,0
+LOLTMNT01_367103,Blue,Kalista,Pantheon,Annie,Soraka,Renekton,Rumble,Orianna,Varus,Nocturne,Hwei,1
+LOLTMNT01_367103,Red,Caitlyn,Dr. Mundo,Mel,Karma,Gnar,Ryze,Ashe,Jarvan IV,Nautilus,Lulu,0
+LOLTMNT01_367128,Blue,Ezreal,Pantheon,Ryze,Neeko,Ambessa,Orianna,Varus,Caitlyn,Twisted Fate,Anivia,0
+LOLTMNT01_367128,Red,Jhin,Xin Zhao,Cassiopeia,Karma,Rumble,Bard,Nocturne,Azir,Yuumi,Jayce,1
+LOLTMNT01_367136,Blue,Miss Fortune,Vi,LeBlanc,Lulu,K'Sante,Bard,Orianna,Poppy,Renata Glasc,Nautilus,0
+LOLTMNT01_367136,Red,Caitlyn,Nocturne,Azir,Lux,Jayce,Varus,Jarvan IV,Sion,Ashe,Yunara,1
+LOLTMNT01_367338,Blue,Jhin,Nocturne,Ryze,Bard,Zaahen,Rumble,Ambessa,Lee Sin,Naafiri,Wukong,1
+LOLTMNT01_367338,Red,Yunara,Vi,Orianna,Lulu,K'Sante,Varus,Jayce,Xin Zhao,Caitlyn,Vayne,0
+LOLTMNT01_367468,Blue,Caitlyn,Poppy,Azir,Bard,Renekton,Rumble,Jarvan IV,Orianna,Naafiri,Ambessa,1
+LOLTMNT01_367468,Red,Jhin,Lee Sin,Ryze,Karma,K'Sante,Varus,Pantheon,Nautilus,Vi,Gnar,0
+LOLTMNT01_368128,Blue,Corki,Xin Zhao,Anivia,Bard,Jayce,Karma,Varus,Nautilus,Pyke,Akali,0
+LOLTMNT01_368128,Red,Jhin,Jarvan IV,Aurora,Rell,Yorick,Orianna,Ezreal,Rumble,Yunara,Azir,1
+LOLTMNT01_368133,Blue,Yunara,Vi,Yone,Lulu,Rumble,Varus,Ezreal,Nocturne,Ahri,Annie,1
+LOLTMNT01_368133,Red,Ashe,Pantheon,Akali,Seraphine,Ambessa,Orianna,Karma,Nautilus,Ziggs,Mel,0
+LOLTMNT01_368165,Blue,Ashe,Jarvan IV,Annie,Seraphine,Gnar,Rumble,Ryze,Varus,Jayce,Mel,0
+LOLTMNT01_368165,Red,Ezreal,Pantheon,Akali,Karma,Renekton,Nautilus,Yorick,Orianna,Azir,Aurora,1
+LOLTMNT01_368322,Blue,Ezreal,Nocturne,Aurora,Neeko,Sion,Rumble,Orianna,Jarvan IV,Azir,Annie,1
+LOLTMNT01_368322,Red,Yunara,Xin Zhao,LeBlanc,Lulu,Jayce,Varus,Karma,Pantheon,Ryze,K'Sante,0
+LOLTMNT01_368343,Blue,Ashe,Naafiri,Taliyah,Seraphine,Gnar,Orianna,Rumble,Pantheon,Nautilus,Ahri,0
+LOLTMNT01_368343,Red,Ziggs,Vi,Yone,Leona,Ambessa,Varus,Jarvan IV,Annie,Galio,Akali,1
+LOLTMNT01_368366,Blue,Jhin,Xin Zhao,Twisted Fate,Camille,Rumble,Karma,Varus,Orianna,Pantheon,Nautilus,1
+LOLTMNT01_368366,Red,Ezreal,Jarvan IV,Ryze,Anivia,K'Sante,Bard,Neeko,Azir,Caitlyn,Yunara,0
+LOLTMNT01_368375,Blue,Ashe,Pantheon,Azir,Seraphine,Vayne,Karma,Varus,Nocturne,Nautilus,Pyke,1
+LOLTMNT01_368375,Red,Yunara,Vi,Orianna,Lulu,Renekton,Bard,Jayce,Gnar,Neeko,Caitlyn,0
+LOLTMNT01_375534,Blue,Ezreal,Nocturne,Ryze,Neeko,Sion,Varus,Karma,Bard,Anivia,Gnar,0
+LOLTMNT01_375534,Red,Ashe,Xin Zhao,Cassiopeia,Seraphine,Renekton,Rumble,Orianna,Jarvan IV,Jayce,Vayne,1
+LOLTMNT01_375573,Blue,Jhin,Skarner,Mel,Karma,Gnar,Varus,Bard,Annie,Jayce,Vayne,1
+LOLTMNT01_375573,Red,Miss Fortune,Pantheon,Azir,Nautilus,Twisted Fate,Rumble,Orianna,Jarvan IV,Akali,LeBlanc,0
+LOLTMNT01_376550,Blue,Jhin,Pantheon,Ahri,Karma,Renekton,Varus,Ryze,Jarvan IV,Jayce,Annie,0
+LOLTMNT01_376550,Red,Caitlyn,Xin Zhao,Aurora,Bard,Gnar,Rumble,Orianna,Ezreal,Akali,Azir,1
+LOLTMNT01_376585,Blue,Lucian,Nocturne,Twisted Fate,Milio,Jayce,Varus,Vi,Lee Sin,Miss Fortune,Yorick,1
+LOLTMNT01_376585,Red,Senna,Naafiri,Ryze,Nautilus,K'Sante,Orianna,Rumble,Jarvan IV,Cassiopeia,Anivia,0
+LOLTMNT01_377874,Blue,Kog'Maw,Naafiri,Annie,Lulu,Shen,Varus,Bard,Nocturne,Aurora,Jayce,1
+LOLTMNT01_377874,Red,Lucian,Xin Zhao,Viktor,Milio,Renekton,Orianna,Rumble,Caitlyn,Trundle,Lee Sin,0
+LOLTMNT01_378089,Blue,Ashe,Jarvan IV,Ryze,Seraphine,Zaahen,Rumble,Lucian,Karma,Ezreal,Caitlyn,1
+LOLTMNT01_378089,Red,Jhin,Xin Zhao,Orianna,Bard,Sion,Varus,Nocturne,Nautilus,Azir,Gwen,0
+LOLTMNT01_378106,Blue,Yunara,Naafiri,Taliyah,Lulu,Yorick,Rumble,Lucian,Karma,Twisted Fate,Lee Sin,1
+LOLTMNT01_378106,Red,Caitlyn,Skarner,Viktor,Lux,Jayce,Varus,Nocturne,Nautilus,Vi,Pantheon,0
+LOLTMNT01_378144,Blue,Ezreal,Pantheon,Anivia,Bard,Renekton,Rumble,Orianna,Jarvan IV,Annie,Jayce,0
+LOLTMNT01_378144,Red,Jhin,Nocturne,Ryze,Neeko,Gnar,Varus,Lee Sin,Karma,Akali,Azir,1
+LOLTMNT01_378170,Blue,Lucian,Trundle,Aurora,Milio,Zaahen,Varus,Caitlyn,Lee Sin,Vayne,Akali,1
+LOLTMNT01_378170,Red,Ashe,Vi,Ahri,Seraphine,Ambessa,Rumble,Orianna,Jarvan IV,Jayce,Annie,0
+LOLTMNT01_378734,Blue,Ashe,Xin Zhao,Ahri,Seraphine,Jayce,Jarvan IV,Varus,Rumble,Nautilus,Pyke,1
+LOLTMNT01_378734,Red,Ziggs,Vi,Yone,Camille,K'Sante,Bard,Karma,Orianna,Annie,Aurora,0
+LOLTMNT01_378764,Blue,Sivir,Jarvan IV,Orianna,Neeko,Renekton,Rumble,Varus,Ezreal,Pantheon,Vayne,1
+LOLTMNT01_378764,Red,Jhin,Nocturne,Akali,Rakan,Gnar,Bard,Karma,Lee Sin,Kai'Sa,Caitlyn,0
+LOLTMNT01_378900,Blue,Jhin,Pantheon,Anivia,Karma,Sion,Bard,Varus,Nocturne,Nautilus,Gwen,1
+LOLTMNT01_378900,Red,Ezreal,Jarvan IV,Ryze,Seraphine,Gnar,Orianna,Rumble,Xin Zhao,Azir,Jayce,0
+LOLTMNT01_379647,Blue,Lucian,Xin Zhao,Ryze,Milio,Rumble,Orianna,Karma,Azir,Anivia,Cassiopeia,1
+LOLTMNT01_379647,Red,Caitlyn,Jarvan IV,Annie,Bard,Ambessa,Varus,Ezreal,Lee Sin,Nocturne,Vi,0
+LOLTMNT01_380497,Blue,Ashe,Xin Zhao,Taliyah,Seraphine,Jayce,Rumble,Karma,Orianna,Gnar,Vayne,0
+LOLTMNT01_380497,Red,Mel,Jarvan IV,Aurora,Skarner,Olaf,Varus,Lucian,Bard,Ryze,Azir,1
+LOLTMNT01_380553,Blue,Yunara,Vi,Ahri,Lulu,K'Sante,Varus,Nocturne,Lucian,Pantheon,Annie,0
+LOLTMNT01_380553,Red,Caitlyn,Wukong,Lissandra,Bard,Renekton,Rumble,Karma,Orianna,Ryze,Gnar,1
+LOLTMNT01_380657,Blue,Miss Fortune,Pantheon,Aurora,Nautilus,Twisted Fate,Varus,Azir,Karma,Viktor,Renekton,1
+LOLTMNT01_380657,Red,Ashe,Skarner,Taliyah,Seraphine,Gnar,Orianna,Ezreal,Nocturne,Jayce,Vayne,0
+LOLTMNT01_382057,Blue,Ashe,Xin Zhao,Twisted Fate,Lulu,Yorick,Orianna,Karma,Jarvan IV,Ezreal,Miss Fortune,1
+LOLTMNT01_382057,Red,Caitlyn,Trundle,Sylas,Seraphine,Rumble,Nocturne,Bard,Varus,Azir,Anivia,0
+LOLTMNT01_382071,Blue,Ezreal,Vi,Anivia,Neeko,Ambessa,Orianna,Karma,Lee Sin,Akali,Jayce,1
+LOLTMNT01_382071,Red,Lucian,Jarvan IV,Viktor,Milio,Sion,Nocturne,Bard,Varus,Gnar,Azir,0
+LOLTMNT01_382136,Blue,Miss Fortune,Jarvan IV,Ryze,Nautilus,Gnar,Varus,Jayce,Vayne,Caitlyn,Jhin,1
+LOLTMNT01_382136,Red,Sivir,Xin Zhao,Cassiopeia,Bard,Tristana,Orianna,Rumble,Ezreal,Yunara,Karma,0
+LOLTMNT01_382172,Blue,Lucian,Lee Sin,Annie,Nami,Anivia,Orianna,Jayce,Yone,Jhin,Caitlyn,0
+LOLTMNT01_382172,Red,Ashe,Vi,Ahri,Seraphine,Rumble,Varus,Karma,Aurora,Milio,Wukong,1
+LOLTMNT01_382190,Blue,Yunara,Pantheon,Sylas,Lulu,Jax,Orianna,Karma,Ezreal,Caitlyn,Renekton,1
+LOLTMNT01_382190,Red,Varus,Nocturne,Aurora,Poppy,K'Sante,Jayce,Vayne,Twisted Fate,Taliyah,Azir,0
+LOLTMNT01_383765,Blue,Corki,Pantheon,Viktor,Nami,Rumble,Karma,Orianna,Vi,Skarner,Lee Sin,0
+LOLTMNT01_383765,Red,Lucian,Wukong,Akali,Milio,K'Sante,Varus,Trundle,Nocturne,Caitlyn,Lulu,1
+LOLTMNT01_383870,Blue,Ashe,Skarner,Taliyah,Lulu,Gnar,Varus,Nocturne,Trundle,Jayce,Vayne,1
+LOLTMNT01_383870,Red,Ezreal,Pantheon,Ryze,Seraphine,Sylas,Rumble,Orianna,Karma,Twisted Fate,Anivia,0
+LOLTMNT01_384714,Blue,Ashe,Xin Zhao,Ryze,Seraphine,Sion,Varus,Lucian,Rumble,Azir,Akali,1
+LOLTMNT01_384714,Red,Ezreal,Jarvan IV,Twisted Fate,Neeko,Ambessa,Bard,Karma,Orianna,Gnar,Annie,0
+LOLTMNT01_384771,Blue,Caitlyn,Jarvan IV,Cassiopeia,Lux,Sion,Varus,Nocturne,Vi,Gnar,Twisted Fate,1
+LOLTMNT01_384771,Red,Lucian,Xin Zhao,Viktor,Milio,Gwen,Orianna,Rumble,Karma,Anivia,Akali,0
+LOLTMNT01_387134,Blue,Ashe,Vi,Akali,Seraphine,Renekton,Karma,Orianna,Rumble,Twisted Fate,Annie,0
+LOLTMNT01_387134,Red,Lucian,Jarvan IV,Cassiopeia,Milio,Sion,Varus,Bard,Xin Zhao,Gnar,Ahri,1
+LOLTMNT01_387204,Blue,Ezreal,Xin Zhao,Aurora,Bard,Renekton,Orianna,Rumble,Trundle,Cassiopeia,Viktor,0
+LOLTMNT01_387204,Red,Sivir,Pantheon,Annie,Karma,Jayce,Varus,Lucian,Jarvan IV,Gnar,Ryze,1
+LOLTMNT01_387218,Blue,Corki,Jarvan IV,Ryze,Nami,Gnar,Rumble,Lucian,Nocturne,Naafiri,Lee Sin,0
+LOLTMNT01_387218,Red,Yunara,Vi,Orianna,Lulu,Kennen,Varus,Ashe,Vayne,Caitlyn,Nautilus,1
+LOLTMNT01_387607,Blue,Corki,Xin Zhao,Cassiopeia,Nami,Yorick,Bard,Rumble,Vi,Pantheon,Skarner,1
+LOLTMNT01_387607,Red,Yunara,Nocturne,Twisted Fate,Lulu,Jayce,Varus,Nautilus,Lucian,Azir,Annie,0
+LOLTMNT01_387661,Blue,Corki,Vi,Cassiopeia,Nami,Ambessa,Orianna,Nocturne,Lucian,Jayce,Annie,0
+LOLTMNT01_387661,Red,Ezreal,Xin Zhao,Akali,Neeko,Zaahen,Varus,Caitlyn,Rumble,Lulu,Bard,1
+LOLTMNT01_387874,Blue,Ezreal,Skarner,Rumble,Seraphine,Renekton,Orianna,Karma,Bard,Cassiopeia,Ryze,1
+LOLTMNT01_387874,Red,Ashe,Xin Zhao,Twisted Fate,Lulu,Yorick,Varus,Lucian,Jarvan IV,Trundle,Vi,0
+LOLTMNT01_387878,Blue,Caitlyn,Lee Sin,Anivia,Lux,Ornn,Orianna,Vi,Jarvan IV,Nocturne,Cassiopeia,1
+LOLTMNT01_387878,Red,Jhin,Wukong,Annie,Karma,Sion,Varus,Bard,Lucian,Gwen,Ryze,0
+LOLTMNT01_387885,Blue,Mel,Vi,Cassiopeia,Camille,Jayce,Jarvan IV,Lucian,Varus,Nami,Akali,1
+LOLTMNT01_387885,Red,Corki,Pantheon,Taliyah,Neeko,K'Sante,Bard,Orianna,Nocturne,Kalista,Ziggs,0
+LOLTMNT01_387927,Blue,Ezreal,Jarvan IV,Azir,Nami,Sion,Orianna,Rumble,Lucian,Lee Sin,Xin Zhao,1
+LOLTMNT01_387927,Red,Caitlyn,Pantheon,Ryze,Karma,Jayce,Varus,Ashe,Vi,Cassiopeia,Twisted Fate,0
+LOLTMNT01_387933,Blue,Yunara,Naafiri,Cassiopeia,Milio,Olaf,Orianna,Rumble,Lucian,Akali,Aphelios,1
+LOLTMNT01_387933,Red,Kog'Maw,Nocturne,Galio,Lulu,Gnar,Varus,Vi,Seraphine,Xin Zhao,Vayne,0
+LOLTMNT01_388121,Blue,Yunara,Nocturne,Annie,Lulu,Gnar,Varus,Bard,Ezreal,Corki,Caitlyn,0
+LOLTMNT01_388121,Red,Jhin,Wukong,Ryze,Neeko,Vayne,Rumble,Karma,Orianna,Anivia,Twisted Fate,1
+LOLTMNT01_388206,Blue,Caitlyn,Poppy,Cassiopeia,Lux,K'Sante,Varus,Ashe,Trundle,Vayne,Ambessa,0
+LOLTMNT01_388206,Red,Jhin,Naafiri,Hwei,Neeko,Zaahen,Rumble,Lucian,Nocturne,Lee Sin,Skarner,1
+LOLTMNT01_388455,Blue,Caitlyn,Lee Sin,Orianna,Karma,Sion,Varus,Ezreal,Rumble,Gnar,Viktor,1
+LOLTMNT01_388455,Red,Ashe,Jarvan IV,Zyra,Seraphine,Irelia,Lucian,Bard,Nocturne,Xin Zhao,Naafiri,0
+LOLTMNT01_388537,Blue,Jhin,Lee Sin,Ryze,Karma,Sion,Orianna,Rumble,Lucian,Cassiopeia,Anivia,1
+LOLTMNT01_388537,Red,Ashe,Jarvan IV,Taliyah,Seraphine,Renekton,Varus,Ezreal,Caitlyn,Nocturne,Jayce,0
+LOLTMNT01_389120,Blue,Ezreal,Xin Zhao,Cassiopeia,Bard,Renekton,Orianna,Rumble,Jarvan IV,Caitlyn,Sivir,1
+LOLTMNT01_389120,Red,Miss Fortune,Lee Sin,Annie,Karma,K'Sante,Varus,Jayce,Vayne,Sion,Gnar,0
+LOLTMNT01_389127,Blue,Jhin,Jarvan IV,Taliyah,Alistar,Yorick,Rumble,Orianna,Neeko,Pantheon,Naafiri,1
+LOLTMNT01_389127,Red,Caitlyn,Poppy,Viktor,Elise,Jayce,Varus,Ashe,Skarner,Leona,Twisted Fate,0
+LOLTMNT01_390036,Blue,Sivir,Pantheon,Cassiopeia,Karma,Zaahen,Orianna,Rumble,Bard,Akali,Aurora,1
+LOLTMNT01_390036,Red,Miss Fortune,Jarvan IV,Azir,Nautilus,Sion,Varus,Ezreal,Annie,Xin Zhao,Trundle,0
+LOLTMNT01_390048,Blue,Ashe,Lee Sin,Ryze,Seraphine,K'Sante,Orianna,Rumble,Lucian,Anivia,Twisted Fate,0
+LOLTMNT01_390048,Red,Ziggs,Vi,Taliyah,Pyke,Jayce,Varus,Annie,Ezreal,Nocturne,Yorick,1
+LOLTMNT01_390055,Blue,Lucian,Skarner,Viktor,Nami,Renekton,Varus,Caitlyn,Gnar,Shen,Xin Zhao,1
+LOLTMNT01_390055,Red,Draven,Nocturne,Aurora,Milio,Olaf,Rumble,Orianna,Annie,Zoe,Akali,0
+LOLTMNT01_390098,Blue,Lucian,Nocturne,Anivia,Milio,Sion,Varus,Jayce,Ashe,Vayne,Twisted Fate,0
+LOLTMNT01_390098,Red,Yunara,Vi,Ryze,Nautilus,Gnar,Orianna,Rumble,Jarvan IV,Lulu,Caitlyn,1
+LOLTMNT02_212651,Blue,Varus,Maokai,Azir,Braum,Ambessa,Rumble,Vi,Skarner,Elise,Shen,0
+LOLTMNT02_212651,Red,Kai'Sa,Sejuani,Aurora,Nautilus,Jayce,Mel,Taliyah,Kalista,Poppy,Renata Glasc,1
+LOLTMNT02_212665,Blue,Jinx,Vi,Ahri,Leona,K'Sante,Galio,Nidalee,Skarner,Xayah,Ezreal,0
+LOLTMNT02_212665,Red,Miss Fortune,Poppy,Yone,Alistar,Rumble,Mel,Taliyah,Kalista,Ashe,Caitlyn,1
+LOLTMNT02_213066,Blue,Tristana,Nidalee,Zeri,Rell,Renekton,Ashe,Ziggs,Lee Sin,Elise,Shen,0
+LOLTMNT02_213066,Red,Ezreal,Lillia,Corki,Rakan,Ornn,Mel,Kalista,Skarner,Taliyah,Syndra,1
+LOLTMNT02_213440,Blue,Caitlyn,Viego,Ahri,Karma,Jax,Yone,Nautilus,Maokai,Ziggs,Rakan,1
+LOLTMNT02_213440,Red,Corki,Diana,Yasuo,Elise,Aatrox,Skarner,Kalista,Galio,Lee Sin,Lillia,0
+LOLTMNT02_214006,Blue,Ezreal,Xin Zhao,Azir,Alistar,Jayce,Rumble,Poppy,Galio,Rakan,Elise,1
+LOLTMNT02_214006,Red,Kai'Sa,Vi,Aurora,Pyke,Ambessa,Skarner,Kalista,Ashe,Xayah,Varus,0
+LOLTMNT02_214014,Blue,Jhin,Wukong,Viktor,Poppy,Rumble,Yone,Varus,Galio,Corki,Braum,1
+LOLTMNT02_214014,Red,Ashe,Zyra,Hwei,Leona,K'Sante,Skarner,Kalista,Nidalee,Zeri,Rakan,0
+LOLTMNT02_214018,Blue,Varus,Nidalee,Sylas,Pantheon,Gnar,Lee Sin,Corki,Galio,Jax,Camille,1
+LOLTMNT02_214018,Red,Miss Fortune,Sejuani,Mel,LeBlanc,Irelia,Kalista,Yone,Skarner,Rell,Nautilus,0
+LOLTMNT02_214059,Blue,Kalista,Amumu,Taliyah,Renata Glasc,Olaf,Lee Sin,Lillia,Galio,Orianna,Twisted Fate,1
+LOLTMNT02_214059,Red,Draven,Skarner,Zoe,Soraka,Akali,Yone,Maokai,Neeko,Nocturne,Camille,0
+LOLTMNT02_215947,Blue,Ezreal,Skarner,Ahri,Poppy,Ambessa,Aurora,Elise,Renata Glasc,Yone,Blitzcrank,1
+LOLTMNT02_215947,Red,Kalista,Maokai,Corki,Nautilus,Rumble,Mel,Vi,Ziggs,Varus,Kai'Sa,0
+LOLTMNT02_215958,Blue,Kai'Sa,Sejuani,Yone,Alistar,Gangplank,Mel,Zyra,K'Sante,Azir,Braum,0
+LOLTMNT02_215958,Red,Xayah,Lillia,Pantheon,Rakan,Jax,Aurora,Vi,Jayce,Elise,Shen,1
+LOLTMNT02_216864,Blue,Sivir,Nocturne,Galio,Shen,Kennen,K'Sante,Xin Zhao,Zyra,Taliyah,Azir,1
+LOLTMNT02_216864,Red,Ziggs,Wukong,Zilean,Camille,Aatrox,Aurora,Jayce,Vi,Gnar,Nilah,0
+LOLTMNT02_216888,Blue,Varus,Viego,LeBlanc,Leona,Gnar,Elise,Aurora,Xin Zhao,Rell,Braum,1
+LOLTMNT02_216888,Red,Aphelios,Lee Sin,Azir,Taric,Sylas,K'Sante,Jayce,Vi,Taliyah,Zyra,0
+LOLTMNT02_217358,Blue,Corki,Vi,Aurora,Alistar,K'Sante,Mel,Jayce,Poppy,Camille,Ambessa,0
+LOLTMNT02_217358,Red,Kai'Sa,Sejuani,Yone,Rakan,Gnar,Skarner,Kalista,Galio,Xayah,Ezreal,1
+LOLTMNT02_217366,Blue,Varus,Wukong,Jayce,Rell,Ornn,Mel,Poppy,Karma,Leona,Bard,1
+LOLTMNT02_217366,Red,Ezreal,Xin Zhao,Galio,Braum,Rumble,Skarner,Kalista,Nidalee,Azir,Hwei,0
+LOLTMNT02_217372,Blue,Jhin,Maokai,Azir,Pyke,Jax,Lee Sin,Ambessa,Nocturne,Renekton,Poppy,1
+LOLTMNT02_217372,Red,Miss Fortune,Lillia,Mel,Leona,Gangplank,Skarner,Kalista,Nidalee,Lulu,Elise,0
+LOLTMNT02_217385,Blue,Ashe,Karthus,Smolder,Camille,Ambessa,Nocturne,Poppy,Nautilus,Elise,Pantheon,1
+LOLTMNT02_217385,Red,Xayah,Zyra,Renekton,Shen,Fiora,Skarner,Kalista,Nidalee,Lulu,Ziggs,0
+LOLTMNT02_218314,Blue,Zeri,Nidalee,Ahri,Poppy,Aatrox,Lee Sin,Nautilus,Nocturne,Lulu,Jinx,1
+LOLTMNT02_218314,Red,Twitch,Viego,Sylas,Pantheon,Kennen,Skarner,Kalista,Caitlyn,Olaf,Anivia,0
+LOLTMNT02_221094,Blue,Ashe,Nidalee,Sylas,Renata Glasc,Aatrox,Lee Sin,Jax,Ahri,LeBlanc,Rell,1
+LOLTMNT02_221094,Red,Corki,Nocturne,Viktor,Shen,Kennen,Skarner,Kalista,Azir,Pyke,Alistar,0
+LOLTMNT02_221101,Blue,Mel,Wukong,Kled,Alistar,Gragas,Azir,Zyra,Diana,Ivern,Lee Sin,0
+LOLTMNT02_221101,Red,Miss Fortune,Jax,Ahri,Rell,Olaf,Skarner,Kalista,LeBlanc,Ziggs,Taliyah,1
+LOLTMNT02_222055,Blue,Xayah,Maokai,Yone,Nautilus,K'Sante,Rumble,Poppy,Ambessa,Ahri,Jax,1
+LOLTMNT02_222055,Red,Kai'Sa,Vi,Twisted Fate,Rakan,Gnar,Skarner,Jayce,Kalista,Alistar,Elise,0
+LOLTMNT02_222064,Blue,Varus,Lillia,Pantheon,Braum,Ambessa,Rumble,Poppy,Azir,Shen,Lulu,1
+LOLTMNT02_222064,Red,Ezreal,Xin Zhao,Galio,Karma,Camille,Skarner,Kalista,Jayce,Jax,Leona,0
+LOLTMNT02_222074,Blue,Jhin,Sejuani,Aurora,Leona,Jayce,LeBlanc,Nidalee,Ahri,Wukong,Lee Sin,0
+LOLTMNT02_222074,Red,Zeri,Viego,Ryze,Poppy,Rumble,Skarner,Kalista,Azir,Lulu,Ashe,1
+LOLTMNT02_222394,Blue,Ashe,Vi,Yone,Braum,Rumble,K'Sante,Poppy,Xayah,Ambessa,Camille,0
+LOLTMNT02_222394,Red,Ezreal,Nidalee,Sett,Leona,Galio,Skarner,Kalista,Jayce,Kai'Sa,Zeri,1
+LOLTMNT02_222398,Blue,Miss Fortune,Sejuani,Mel,Nautilus,Ambessa,K'Sante,Varus,Xayah,Karma,Sylas,0
+LOLTMNT02_222398,Red,Kai'Sa,Xin Zhao,Aurora,Poppy,Camille,Skarner,Kalista,Jayce,Lillia,Maokai,1
+LOLTMNT02_222411,Blue,Jinx,Lillia,Corki,Renata Glasc,Anivia,K'Sante,Varus,Azir,Twitch,Xayah,1
+LOLTMNT02_222411,Red,Ziggs,Wukong,Sylas,Rakan,Jax,Skarner,Kalista,Jayce,Rell,Tahm Kench,0
+LOLTMNT02_222421,Blue,Jhin,Nocturne,Viktor,Rell,Jayce,Shen,Maokai,Lulu,Ahri,Lee Sin,0
+LOLTMNT02_222421,Red,Varus,Zac,Orianna,Alistar,K'Sante,Skarner,Kalista,Zyra,Azir,Taliyah,1
+LOLTMNT02_222433,Blue,Zeri,Pantheon,Azir,Yuumi,Ornn,Lulu,Shen,Caitlyn,Taliyah,Aatrox,1
+LOLTMNT02_222433,Red,Lucian,Maokai,Smolder,Nami,Gnar,Skarner,Kalista,Zyra,Viego,Lee Sin,0
+LOLTMNT02_222826,Blue,Zeri,Xin Zhao,Galio,Rakan,Jayce,K'Sante,Poppy,Xayah,Yone,Azir,0
+LOLTMNT02_222826,Red,Ezreal,Vi,Sylas,Alistar,Rumble,Skarner,Kalista,Ambessa,Kai'Sa,Varus,1
+LOLTMNT02_222827,Blue,Kai'Sa,Sejuani,Azir,Rell,Ambessa,Nidalee,Poppy,Yone,Renata Glasc,Zyra,0
+LOLTMNT02_222827,Red,Varus,Maokai,Aurora,Braum,K'Sante,Skarner,Kalista,Lillia,Wukong,Nocturne,1
+LOLTMNT02_222830,Blue,Miss Fortune,Lillia,Ryze,Nautilus,Gnar,Lee Sin,Yone,Nocturne,Hwei,Smolder,0
+LOLTMNT02_222830,Red,Ashe,Zyra,Ahri,Poppy,Gangplank,Skarner,Kalista,Nidalee,LeBlanc,Pantheon,1
+LOLTMNT02_223033,Blue,Kai'Sa,Sejuani,Yone,Alistar,Camille,Rumble,Poppy,K'Sante,Jax,Renekton,1
+LOLTMNT02_223033,Red,Ezreal,Nidalee,Ambessa,Leona,Mordekaiser,Skarner,Kalista,Jayce,Rell,Rakan,0
+LOLTMNT02_223039,Blue,Corki,Vi,Taliyah,Nautilus,Rumble,Maokai,Galio,Varus,Xayah,Rakan,1
+LOLTMNT02_223039,Red,Ashe,Xin Zhao,Azir,Poppy,K'Sante,Skarner,Kalista,Jayce,Jinx,Lulu,0
+LOLTMNT02_223046,Blue,Miss Fortune,Maokai,Ahri,Rell,Aatrox,Aurora,Sylas,Varus,Lulu,Jax,1
+LOLTMNT02_223046,Red,Zeri,Lee Sin,Galio,Rakan,Vayne,Skarner,Kalista,Jayce,Smolder,Gnar,0
+LOLTMNT02_223059,Blue,Varus,Karthus,Viego,Bard,Sion,Nocturne,Wukong,Aurora,Pyke,Olaf,1
+LOLTMNT02_223059,Red,Jhin,Zyra,Sylas,Pantheon,Gnar,Skarner,Kalista,Jayce,Jax,Sett,0
+LOLTMNT02_223070,Blue,Caitlyn,Wukong,Viktor,Karma,Gwen,Lillia,Aurora,Jax,Kindred,Ryze,1
+LOLTMNT02_223070,Red,Jinx,Trundle,Aurelion Sol,Lulu,Ornn,Skarner,Kalista,Jayce,Anivia,Olaf,0
+LOLTMNT02_241560,Blue,Ashe,Skarner,Viktor,Braum,Aatrox,Varus,Nidalee,Rumble,Rell,Bard,0
+LOLTMNT02_241560,Red,Corki,Xin Zhao,Azir,Nautilus,Gnar,Kalista,Yone,Gwen,Taliyah,Sylas,1
+LOLTMNT02_241605,Blue,Varus,Xin Zhao,Galio,Renata Glasc,Aatrox,Ryze,Poppy,Yone,Kalista,Rakan,0
+LOLTMNT02_241605,Red,Ashe,Vi,Taliyah,Braum,Ambessa,Naafiri,Jayce,Neeko,Renekton,Camille,1
+LOLTMNT02_241948,Blue,Ezreal,Sejuani,Yone,Elise,Gwen,Ambessa,Azir,Renata Glasc,Ashe,Poppy,1
+LOLTMNT02_241948,Red,Miss Fortune,Vi,Aurora,Rakan,Jayce,Kalista,Rumble,Varus,Shen,Nautilus,0
+LOLTMNT02_241955,Blue,Varus,Naafiri,LeBlanc,Alistar,Jax,Rumble,Corki,Skarner,Shen,Gnar,0
+LOLTMNT02_241955,Red,Kai'Sa,Nocturne,Orianna,Nautilus,Gangplank,Kalista,Azir,Ambessa,Renata Glasc,Renekton,1
+LOLTMNT02_241987,Blue,Miss Fortune,Maokai,Yone,Rell,Gwen,Varus,Jayce,Skarner,Lillia,Nidalee,0
+LOLTMNT02_241987,Red,Ezreal,Ivern,Corki,Leona,Rumble,Naafiri,Vi,Sejuani,Kalista,Rakan,1
+LOLTMNT02_242547,Blue,Ezreal,Naafiri,Aurora,Alistar,Ambessa,Varus,Skarner,Rumble,Rell,Poppy,0
+LOLTMNT02_242547,Red,Miss Fortune,Vi,Ahri,Rakan,Jayce,Kalista,Yone,Gwen,Ryze,Sylas,1
+LOLTMNT02_242586,Blue,Miss Fortune,Sejuani,Corki,Rell,Gwen,Varus,Vi,Kalista,Azir,Tristana,1
+LOLTMNT02_242586,Red,Ezreal,Skarner,Aurora,Alistar,Rumble,Naafiri,Jayce,Zyra,Kai'Sa,Yone,0
+LOLTMNT02_242946,Blue,Kai'Sa,Naafiri,Aurora,Gragas,Aatrox,Nocturne,Renekton,Poppy,Rakan,Zeri,1
+LOLTMNT02_242946,Red,Ashe,Vi,Azir,Braum,K'Sante,Jayce,Ambessa,Varus,Nautilus,Alistar,0
+LOLTMNT02_243004,Blue,Kalista,Xin Zhao,Ahri,Renata Glasc,Jax,Ambessa,Varus,Jayce,Ashe,Ziggs,1
+LOLTMNT02_243004,Red,Senna,Skarner,Taliyah,Cho'Gath,Gnar,Naafiri,Vi,Sejuani,Azir,Aatrox,0
+LOLTMNT02_243218,Blue,Kai'Sa,Xin Zhao,Taliyah,Rakan,Jayce,Varus,Vi,Kalista,Miss Fortune,Nautilus,1
+LOLTMNT02_243218,Red,Ezreal,Skarner,Azir,Alistar,Rumble,Yone,Gwen,Naafiri,Ashe,Leona,0
+LOLTMNT02_243219,Blue,Ashe,Nidalee,Tristana,Neeko,Gwen,Varus,Yone,Sejuani,Maokai,Nocturne,1
+LOLTMNT02_243219,Red,Kalista,Wukong,Sylas,Renata Glasc,Ambessa,Vi,Naafiri,Corki,Poppy,Viego,0
+LOLTMNT02_243267,Blue,Ashe,Vi,Ahri,Braum,Aatrox,Poppy,Varus,Kalista,Skarner,Nocturne,0
+LOLTMNT02_243267,Red,Miss Fortune,Lee Sin,Sylas,Rakan,Ambessa,Gwen,Sejuani,Ezreal,Kai'Sa,Xayah,1
+LOLTMNT02_243459,Blue,Xayah,Wukong,Ryze,Alistar,Rumble,Yone,Aurora,Varus,Poppy,Kai'Sa,1
+LOLTMNT02_243459,Red,Zeri,Xin Zhao,Ahri,Rakan,Jayce,Kalista,Gwen,Azir,Ashe,Miss Fortune,0
+LOLTMNT02_243506,Blue,Corki,Vi,Taliyah,Rakan,Jayce,Elise,Sejuani,Aurora,Ezreal,Nautilus,0
+LOLTMNT02_243506,Red,Kai'Sa,Naafiri,Azir,Leona,Rumble,Kalista,Gwen,Varus,Renata Glasc,Xayah,1
+LOLTMNT02_243751,Blue,Tristana,Vi,Taliyah,Rakan,Gnar,Varus,Galio,Ambessa,Lulu,Alistar,0
+LOLTMNT02_243751,Red,Kai'Sa,Naafiri,Ahri,Nautilus,Aatrox,Kalista,Azir,Rumble,Xayah,K'Sante,1
+LOLTMNT02_243783,Blue,Jhin,Xin Zhao,Ahri,Alistar,Gwen,Varus,Vi,Jayce,Nautilus,Poppy,1
+LOLTMNT02_243783,Red,Miss Fortune,Skarner,Azir,Rakan,Rumble,Kalista,Naafiri,Sejuani,Ashe,Elise,0
+LOLTMNT02_243791,Blue,Caitlyn,Sejuani,Taliyah,Bard,Jax,Yone,Ashe,Jayce,Jinx,Kai'Sa,0
+LOLTMNT02_243791,Red,Xayah,Lillia,Viktor,Blitzcrank,K'Sante,Vi,Kalista,Varus,Elise,Pyke,1
+LOLTMNT02_244146,Blue,Varus,Sejuani,Ryze,Pantheon,Jax,Poppy,Ahri,Corki,Rell,Nautilus,1
+LOLTMNT02_244146,Red,Miss Fortune,Naafiri,Orianna,Leona,K'Sante,Yone,Vi,Aurora,Akali,Braum,0
+LOLTMNT02_244166,Blue,Corki,Naafiri,Aurora,Rell,Jayce,Varus,Vi,Kalista,Miss Fortune,Ashe,0
+LOLTMNT02_244166,Red,Jhin,Xin Zhao,Azir,Alistar,Rumble,Gwen,Sejuani,Taliyah,Ezreal,Kai'Sa,1
+LOLTMNT02_244356,Blue,Corki,Vi,Taliyah,Rell,Renekton,Varus,Kalista,Rumble,Azir,Poppy,1
+LOLTMNT02_244356,Red,Ezreal,Naafiri,Sylas,Elise,Ambessa,Yone,Jayce,Gwen,Kai'Sa,Miss Fortune,0
+LOLTMNT02_244383,Blue,Ashe,Ivern,Tristana,Nautilus,Gwen,Varus,Gnar,Kalista,Jax,Miss Fortune,0
+LOLTMNT02_244383,Red,Kai'Sa,Skarner,Azir,Leona,Fiora,Yone,Nocturne,Akali,Braum,Poppy,1
+LOLTMNT02_244407,Blue,Ezreal,Xin Zhao,Ahri,Rell,Aatrox,Nocturne,Sejuani,Renekton,Alistar,Lulu,0
+LOLTMNT02_244407,Red,Zeri,Skarner,Galio,Nautilus,Gnar,Kalista,Gwen,Ambessa,,Braum,1
+LOLTMNT02_244630,Blue,Jhin,Xin Zhao,Aurora,Rell,Gwen,Varus,Vi,Ambessa,Rumble,Braum,0
+LOLTMNT02_244630,Red,Ezreal,Sejuani,Ryze,Poppy,Jayce,Kalista,Azir,Naafiri,Rakan,Nautilus,1
+LOLTMNT02_244684,Blue,Ezreal,Naafiri,Galio,Nautilus,Gnar,Varus,Viktor,Sejuani,Orianna,Elise,1
+LOLTMNT02_244684,Red,Corki,Nocturne,Ryze,Poppy,Ambessa,Jayce,Vi,Kalista,Taliyah,Leona,0
+LOLTMNT02_257604,Blue,Ezreal,Naafiri,Annie,Leona,Rumble,Yone,Taliyah,Xin Zhao,Poppy,Alistar,1
+LOLTMNT02_257604,Red,Varus,Wukong,Ahri,Braum,Gwen,Vi,Ryze,Azir,Xayah,Kalista,0
+LOLTMNT02_258642,Blue,Miss Fortune,Vi,Viktor,Nautilus,Sion,Kalista,Lucian,Skarner,Shen,Rakan,1
+LOLTMNT02_258642,Red,Xayah,Xin Zhao,Taliyah,Alistar,Ambessa,Yone,Aurora,Azir,Poppy,Lulu,0
+LOLTMNT02_258663,Blue,Jinx,Skarner,Ryze,Tahm Kench,Jayce,Yone,Aurora,Ashe,Jhin,Rakan,1
+LOLTMNT02_258663,Red,Kai'Sa,Nocturne,Orianna,Neeko,Yorick,Kalista,Lucian,Azir,Lulu,Elise,0
+LOLTMNT02_258702,Blue,Miss Fortune,Pantheon,Azir,Rakan,Ambessa,Kalista,Taliyah,Gwen,Jhin,Neeko,0
+LOLTMNT02_258702,Red,Varus,Nidalee,Yone,Alistar,Rumble,Vi,Xin Zhao,Naafiri,Poppy,Ezreal,1
+LOLTMNT02_258765,Blue,Kai'Sa,Lillia,Corki,Rell,Jayce,Kalista,Nocturne,Galio,Ashe,Braum,0
+LOLTMNT02_258765,Red,Jhin,Wukong,Ryze,Leona,Gwen,Vi,Xin Zhao,Naafiri,Ezreal,Poppy,1
+LOLTMNT02_259265,Blue,Ezreal,Viego,Taliyah,Leona,Sion,Azir,Kalista,Varus,Rakan,Rell,0
+LOLTMNT02_259265,Red,Miss Fortune,Nocturne,Ahri,Nautilus,Camille,Gwen,Vi,Xin Zhao,Ambessa,Wukong,1
+LOLTMNT02_259331,Blue,Varus,Sejuani,Viktor,Elise,Yorick,Naafiri,Taliyah,Nidalee,Skarner,Nocturne,0
+LOLTMNT02_259331,Red,Kalista,Pantheon,Galio,Renata Glasc,Camille,Vi,Gwen,Yone,Sion,Renekton,1
+LOLTMNT02_259995,Blue,Xayah,Pantheon,Taliyah,Rakan,Rumble,Azir,Neeko,Xin Zhao,Varus,Nautilus,0
+LOLTMNT02_259995,Red,Ashe,Nidalee,Yone,Alistar,Jayce,Vi,Naafiri,Kalista,Ezreal,Jhin,1
+LOLTMNT02_260233,Blue,Xayah,Pantheon,Viktor,Gragas,Jayce,Taliyah,Gwen,Kalista,Varus,Miss Fortune,1
+LOLTMNT02_260233,Red,Jhin,Naafiri,Annie,Alistar,Rumble,Vi,Xin Zhao,Azir,Tahm Kench,Rakan,0
+LOLTMNT02_260299,Blue,Zeri,Poppy,Azir,Alistar,Rumble,Varus,Taliyah,Viktor,Miss Fortune,Braum,0
+LOLTMNT02_260299,Red,Ezreal,Xin Zhao,Ahri,Nautilus,Jayce,Vi,Gwen,Sejuani,Kalista,Rakan,1
+LOLTMNT02_260974,Blue,Varus,Trundle,Azir,Neeko,Ambessa,Jayce,Xin Zhao,Yone,Alistar,Rakan,0
+LOLTMNT02_260974,Red,Kalista,Pantheon,Taliyah,Renata Glasc,Gwen,Vi,Rumble,Poppy,Braum,Sejuani,1
+LOLTMNT02_260988,Blue,Miss Fortune,Naafiri,Ahri,Braum,Yorick,Xin Zhao,Jayce,Wukong,Rakan,Alistar,0
+LOLTMNT02_260988,Red,Ezreal,Sejuani,Yone,Karma,Nidalee,Vi,Rumble,Poppy,Sion,Rell,1
+LOLTMNT02_261033,Blue,Varus,Skarner,Viktor,Nautilus,Aatrox,Azir,Neeko,Gwen,Miss Fortune,Kalista,0
+LOLTMNT02_261033,Red,Jhin,Wukong,Ryze,Leona,Yorick,Vi,Naafiri,Xin Zhao,Sejuani,Lillia,1
+LOLTMNT02_261703,Blue,Varus,Wukong,Ryze,Braum,K'Sante,Kalista,Viktor,Lillia,Xayah,Lucian,0
+LOLTMNT02_261703,Red,Miss Fortune,Sejuani,Taliyah,Alistar,Camille,Vi,Xin Zhao,Jayce,Jax,Poppy,1
+LOLTMNT02_262700,Blue,Kai'Sa,Naafiri,Ahri,Leona,Rumble,Kalista,Poppy,Varus,Neeko,Alistar,0
+LOLTMNT02_262700,Red,Jhin,Pantheon,Azir,Rell,Gwen,Vi,Xin Zhao,Taliyah,Ezreal,Rakan,1
+LOLTMNT02_262780,Blue,Xayah,Pantheon,Ahri,Rakan,Jayce,Varus,Naafiri,Kalista,Skarner,Karma,1
+LOLTMNT02_262780,Red,Ezreal,Wukong,Azir,Leona,Gwen,Vi,Xin Zhao,Taliyah,Jhin,Miss Fortune,0
+LOLTMNT02_262815,Blue,Lucian,Naafiri,Sylas,Nami,Aurora,Viktor,Xin Zhao,Nidalee,Varus,Miss Fortune,0
+LOLTMNT02_262815,Red,Zeri,Zed,Galio,Lulu,Rumble,Vi,Taliyah,Kalista,Ornn,Sion,1
+LOLTMNT02_263347,Blue,Ezreal,Pantheon,Taliyah,Leona,Gwen,Rumble,Kalista,Varus,Kai'Sa,Braum,1
+LOLTMNT02_263347,Red,Miss Fortune,Sejuani,Yone,Neeko,Ambessa,Vi,Poppy,Jayce,Alistar,Elise,0
+LOLTMNT02_263369,Blue,Lucian,Wukong,Ryze,Sett,Rumble,Varus,Jayce,Azir,Elise,Aurora,1
+LOLTMNT02_263369,Red,Kai'Sa,Xin Zhao,Ahri,Nautilus,Anivia,Kalista,Vi,Xayah,Braum,Renata Glasc,0
+LOLTMNT02_263396,Blue,Jinx,Maokai,Sylas,Lulu,Jayce,Kalista,Hwei,Alistar,Orianna,Aurora,0
+LOLTMNT02_263396,Red,Xayah,Nocturne,Annie,Rakan,Sion,Vi,Azir,Varus,Poppy,Galio,1
+LOLTMNT02_263459,Blue,Varus,Poppy,Azir,Karma,Jayce,Yone,Rumble,Sylas,Sejuani,Nocturne,0
+LOLTMNT02_263459,Red,Kalista,Skarner,Viktor,Renata Glasc,Nidalee,Vi,Naafiri,Taliyah,Viego,Elise,1
+LOLTMNT02_264288,Blue,Jhin,Xin Zhao,Ahri,Rell,Gwen,Naafiri,Taliyah,Poppy,Kalista,Alistar,1
+LOLTMNT02_264288,Red,Miss Fortune,Pantheon,Ryze,Neeko,Aurora,Vi,Yone,Azir,Varus,Rakan,0
+LOLTMNT02_265983,Blue,Kai'Sa,Xin Zhao,Azir,Neeko,Rumble,Yone,Taliyah,Gwen,Elise,Alistar,1
+LOLTMNT02_265983,Red,Kalista,Pantheon,Ahri,Shen,Jayce,Vi,Sion,Varus,Xayah,Ezreal,0
+LOLTMNT02_265989,Blue,Miss Fortune,Sejuani,Yone,Elise,Aatrox,Naafiri,Ryze,Ashe,Lillia,Annie,1
+LOLTMNT02_265989,Red,Lucian,Maokai,Tristana,Milio,Sion,Vi,Gwen,Varus,Camille,Jax,0
+LOLTMNT02_265995,Blue,Jinx,Nocturne,Annie,Lulu,Gwen,Nidalee,Yorick,Taliyah,Alistar,Ezreal,0
+LOLTMNT02_265995,Red,Xayah,Poppy,Ryze,Blitzcrank,Ambessa,Vi,Naafiri,Varus,Zeri,Ashe,1
+LOLTMNT02_266810,Blue,Kai'Sa,Pantheon,Azir,Neeko,Gnar,Rumble,Poppy,Xin Zhao,Alistar,Ezreal,0
+LOLTMNT02_266810,Red,Miss Fortune,Sejuani,Yone,Fiddlesticks,Gwen,Vi,Naafiri,Aurora,Varus,Kalista,1
+LOLTMNT02_267069,Blue,Lucian,Xin Zhao,Taliyah,Braum,Sion,Rumble,Poppy,Nidalee,Varus,Alistar,1
+LOLTMNT02_267069,Red,Ezreal,Lee Sin,Annie,Rell,Jayce,Vi,Naafiri,Kalista,Rakan,Nautilus,0
+LOLTMNT02_267104,Blue,Varus,Naafiri,Galio,Alistar,Camille,Kalista,Ryze,Aurora,Jhin,Rakan,1
+LOLTMNT02_267104,Red,Xayah,Wukong,Ahri,Gragas,Rumble,Vi,Poppy,Sylas,Ambessa,Viktor,0
+LOLTMNT02_267792,Blue,Xayah,Skarner,Ryze,Nautilus,Gwen,Sejuani,Nidalee,Xin Zhao,Miss Fortune,Varus,0
+LOLTMNT02_267792,Red,Zeri,Pantheon,Azir,Alistar,Jax,Vi,Kalista,Poppy,Rakan,Jinx,1
+LOLTMNT02_267812,Blue,Zeri,Xin Zhao,Taliyah,Rakan,Ambessa,Jayce,Pantheon,Rumble,Nautilus,Ezreal,0
+LOLTMNT02_267812,Red,Xayah,Skarner,Corki,Alistar,Gwen,Vi,Sejuani,Kalista,Miss Fortune,Varus,1
+LOLTMNT02_267818,Blue,Lucian,Wukong,Azir,Braum,Sion,Jayce,Rumble,Pantheon,Nautilus,Varus,0
+LOLTMNT02_267818,Red,Ezreal,Naafiri,Ahri,Rell,Nidalee,Vi,Sejuani,Kalista,Kai'Sa,Poppy,1
+LOLTMNT02_267967,Blue,Kalista,Xin Zhao,Ahri,Renata Glasc,Yorick,Yone,Gwen,Azir,Varus,Rumble,0
+LOLTMNT02_267967,Red,Draven,Pantheon,Ryze,Elise,Jayce,Vi,Naafiri,Taliyah,Viktor,Sion,1
+LOLTMNT02_267969,Blue,Lucian,Poppy,Viktor,Braum,Gnar,Yone,Azir,Sejuani,Alistar,Orianna,1
+LOLTMNT02_267969,Red,Varus,Nocturne,Sylas,Shen,Gwen,Vi,Naafiri,Taliyah,Ezreal,Xayah,0
+LOLTMNT02_268237,Blue,Jhin,Wukong,Ahri,Leona,Gwen,Poppy,Yone,Jayce,Kalista,Alistar,0
+LOLTMNT02_268237,Red,Ezreal,Pantheon,Taliyah,Rell,Kennen,Vi,Xin Zhao,Neeko,Varus,Rakan,1
+LOLTMNT02_268242,Blue,Ashe,Nidalee,Corki,Braum,Sion,Yone,Rumble,Sejuani,Kalista,Alistar,1
+LOLTMNT02_268242,Red,Varus,Skarner,Viktor,Bard,Jayce,Vi,Azir,Xin Zhao,Miss Fortune,Rakan,0
+LOLTMNT02_268252,Blue,Lucian,Sejuani,Azir,Elise,Ambessa,Lillia,Rumble,Viego,Renata Glasc,Alistar,0
+LOLTMNT02_268252,Red,Kalista,Jarvan IV,Annie,Neeko,Yorick,Vi,Xin Zhao,Yone,Miss Fortune,Xayah,1
+LOLTMNT02_268294,Blue,Jhin,Xin Zhao,Sylas,Rell,Gwen,Taliyah,Varus,Rumble,Kai'Sa,Poppy,1
+LOLTMNT02_268294,Red,Miss Fortune,Pantheon,Viktor,Braum,Ambessa,Vi,Kalista,Azir,Xayah,Lucian,0
+LOLTMNT02_268312,Blue,Ashe,Wukong,Taliyah,Poppy,Yorick,Kalista,Varus,Annie,Lucian,Xayah,1
+LOLTMNT02_268312,Red,Ezreal,Naafiri,Ahri,Alistar,Jayce,Vi,Rumble,Sion,Nautilus,Kai'Sa,0
+LOLTMNT02_268334,Blue,Xayah,Talon,Azir,Rakan,Jax,Yone,Varus,Sion,Annie,Renekton,1
+LOLTMNT02_268334,Red,Lucian,Trundle,Zoe,Nami,Shen,Kalista,Vi,Rumble,Nocturne,Gnar,0
+LOLTMNT02_268539,Blue,Lucian,Naafiri,Ahri,Braum,Ambessa,Kalista,Azir,Pantheon,Rakan,Poppy,1
+LOLTMNT02_268539,Red,Ezreal,Wukong,Taliyah,Neeko,Rumble,Vi,Xin Zhao,Gwen,Miss Fortune,Alistar,0
+LOLTMNT02_268713,Blue,Miss Fortune,Viego,Azir,Leona,Rumble,Naafiri,Sion,Annie,Ezreal,Wukong,1
+LOLTMNT02_268713,Red,Jhin,Skarner,Taliyah,Alistar,Aurora,Vi,Yone,Sejuani,Nautilus,Rell,0
+LOLTMNT02_268769,Blue,Xayah,Wukong,Taliyah,Rakan,Rumble,Poppy,Pantheon,Yone,Alistar,Varus,1
+LOLTMNT02_268769,Red,Kalista,Xin Zhao,Ahri,Renata Glasc,Ambessa,Vi,Nidalee,Gwen,Neeko,Ashe,0
+LOLTMNT02_268811,Blue,Jhin,Nocturne,Azir,Nautilus,Sion,Nidalee,Yone,Gwen,Neeko,Yorick,1
+LOLTMNT02_268811,Red,Varus,Viego,Annie,Alistar,Gnar,Vi,Poppy,Naafiri,Sejuani,Pantheon,0
+LOLTMNT02_269084,Blue,Caitlyn,Trundle,Ryze,Leona,Jayce,Poppy,Yone,Yorick,Ezreal,Lulu,1
+LOLTMNT02_269084,Red,Miss Fortune,Pantheon,Viktor,Braum,Ornn,Vi,Gwen,Nidalee,Neeko,Ashe,0
+LOLTMNT02_269294,Blue,Jhin,Poppy,Azir,Rell,Kennen,Rumble,Kalista,Taliyah,Alistar,Varus,1
+LOLTMNT02_269294,Red,Miss Fortune,Pantheon,Ahri,Neeko,Gwen,Vi,Yone,Jayce,Rakan,Lucian,0
+LOLTMNT02_269313,Blue,Xayah,Skarner,Azir,Rakan,Jayce,Kalista,Pantheon,Gwen,Miss Fortune,Jhin,1
+LOLTMNT02_269313,Red,Varus,Xin Zhao,Ahri,Renata Glasc,Sion,Vi,Taliyah,Rumble,Ezreal,Poppy,0
+LOLTMNT02_270047,Blue,Varus,Wukong,Viktor,Renata Glasc,Sion,Yone,Nidalee,Jayce,Ambessa,Aatrox,0
+LOLTMNT02_270047,Red,Kalista,Xin Zhao,Galio,Soraka,Vladimir,Vi,Taliyah,Rumble,Annie,Orianna,1
+LOLTMNT02_270074,Blue,Ashe,Wukong,Orianna,Braum,Rumble,Yone,Taliyah,Viktor,Kai'Sa,Ezreal,0
+LOLTMNT02_270074,Red,Jhin,Pantheon,Galio,Alistar,Ornn,Vi,Kalista,Gwen,Miss Fortune,Lucian,1
+LOLTMNT02_294403,Blue,Xayah,Wukong,Orianna,Rakan,Rumble,Taliyah,Poppy,Shen,Alistar,Nautilus,1
+LOLTMNT02_294403,Red,Yunara,Xin Zhao,Annie,Lulu,Gwen,Azir,Pantheon,Varus,Kai'Sa,Lucian,0
+LOLTMNT02_294485,Blue,Varus,Maokai,Yone,Neeko,Jax,Aurora,Nocturne,Sivir,Alistar,Renekton,0
+LOLTMNT02_294485,Red,Jhin,Xin Zhao,Orianna,Bard,Ambessa,Pantheon,Gwen,Vi,Sion,K'Sante,1
+LOLTMNT02_294883,Blue,Xayah,Wukong,Aurora,Nautilus,Gwen,Orianna,Taliyah,Trundle,Alistar,Ambessa,0
+LOLTMNT02_294883,Red,Yunara,Vi,Annie,Rell,Rumble,Pantheon,Azir,Varus,Rakan,Kai'Sa,1
+LOLTMNT02_294895,Blue,Jhin,Xin Zhao,Taliyah,Alistar,Aatrox,Nocturne,Trundle,Sivir,Lucian,Lulu,1
+LOLTMNT02_294895,Red,Senna,Skarner,Azir,Bard,Sion,Pantheon,Varus,Poppy,Ambessa,Kai'Sa,0
+LOLTMNT02_294910,Blue,Kai'Sa,Jarvan IV,Galio,Neeko,Gragas,Poppy,Ryze,Varus,Jayce,Ahri,1
+LOLTMNT02_294910,Red,Sivir,Nocturne,Sylas,Lulu,Renekton,Pantheon,Trundle,Orianna,K'Sante,Jax,0
+LOLTMNT02_295361,Blue,Sivir,Nocturne,Ryze,Shen,Jayce,Yone,Vi,Trundle,Ambessa,Sion,0
+LOLTMNT02_295361,Red,Kai'Sa,Jarvan IV,Taliyah,Neeko,K'Sante,Varus,Pantheon,Azir,Poppy,Camille,1
+LOLTMNT02_295398,Blue,Lucian,Trundle,Azir,Braum,Ornn,Gwen,Varus,Nocturne,Alistar,Kai'Sa,0
+LOLTMNT02_295398,Red,Yunara,Wukong,Taliyah,Rakan,Rumble,Pantheon,Vi,Aurora,Poppy,Xayah,1
+LOLTMNT02_295940,Blue,Sivir,Wukong,Annie,Rell,Gwen,Neeko,Taliyah,Xin Zhao,Poppy,Yunara,0
+LOLTMNT02_295940,Red,Jhin,Trundle,Ryze,Bard,Aurora,Pantheon,Azir,Varus,Rakan,Alistar,1
+LOLTMNT02_295962,Blue,Yunara,Xin Zhao,Galio,Rakan,Ambessa,Neeko,Xayah,Vi,Corki,Poppy,1
+LOLTMNT02_295962,Red,Lucian,Jarvan IV,Orianna,Nami,Rumble,Pantheon,Varus,Azir,Ornn,Alistar,0
+LOLTMNT02_295986,Blue,Xayah,Nocturne,Sylas,Neeko,Jax,Taliyah,Yone,Alistar,Twisted Fate,Renekton,0
+LOLTMNT02_295986,Red,Ziggs,Vi,Corki,Nautilus,Yorick,Azir,Varus,Pantheon,Caitlyn,Miss Fortune,1
+LOLTMNT02_296408,Blue,Lucian,Xin Zhao,Azir,Braum,Gwen,Taliyah,Aurora,Ambessa,Maokai,Vi,1
+LOLTMNT02_296408,Red,Varus,Sejuani,Yone,Alistar,Rumble,Pantheon,Wukong,Poppy,Sivir,Jhin,0
+LOLTMNT02_296421,Blue,Yunara,Lee Sin,Ryze,Neeko,Ambessa,Poppy,Wukong,Orianna,Annie,Nautilus,0
+LOLTMNT02_296421,Red,Kai'Sa,Trundle,Ahri,Rell,Renekton,Pantheon,Vi,Taliyah,Nocturne,Zed,1
+LOLTMNT02_296450,Blue,Aphelios,Xin Zhao,Taliyah,Nautilus,Rumble,Aurora,Varus,Gwen,Rakan,Bard,0
+LOLTMNT02_296450,Red,Yunara,Wukong,Ryze,Alistar,Ornn,Pantheon,Poppy,Azir,Lucian,Caitlyn,1
+LOLTMNT02_296483,Blue,Jhin,Trundle,Viktor,Karma,Sion,Gwen,Ambessa,Varus,Bard,Sivir,0
+LOLTMNT02_296483,Red,Kai'Sa,Jarvan IV,Orianna,Neeko,Aatrox,Pantheon,Azir,Aurora,Rell,Rakan,1
+LOLTMNT02_296815,Blue,Yunara,Xin Zhao,Galio,Rakan,Gwen,Yone,Taliyah,Varus,Neeko,Poppy,1
+LOLTMNT02_296815,Red,Kai'Sa,Vi,Cassiopeia,Rell,Aurora,Pantheon,Azir,Wukong,Lulu,Alistar,0
+LOLTMNT02_296825,Blue,Corki,Wukong,Annie,Nautilus,Rumble,Varus,Trundle,Nocturne,Ornn,Sivir,1
+LOLTMNT02_296825,Red,Jhin,Jarvan IV,Orianna,Alistar,Ambessa,Pantheon,Azir,Taliyah,Poppy,Lucian,0
+LOLTMNT02_296837,Blue,Aphelios,Viego,Ryze,Thresh,Cho'Gath,Yone,Taliyah,Varus,Leona,Neeko,0
+LOLTMNT02_296837,Red,Sivir,Zed,Viktor,Blitzcrank,Sion,Pantheon,Trundle,Azir,Senna,Lucian,1
+LOLTMNT02_297840,Blue,Xayah,Trundle,Ryze,Lulu,Rumble,Vi,Wukong,Varus,Neeko,Bard,0
+LOLTMNT02_297840,Red,Jhin,Nocturne,Orianna,Alistar,Aurora,Pantheon,Azir,Yunara,Rakan,Nautilus,1
+LOLTMNT02_297863,Blue,Kalista,Wukong,Corki,Renata Glasc,Gwen,Taliyah,Vi,Varus,Bard,Neeko,0
+LOLTMNT02_297863,Red,Sivir,Xin Zhao,Galio,Poppy,Ambessa,Pantheon,Azir,Yunara,Shen,Nautilus,1
+LOLTMNT02_298258,Blue,Jhin,Trundle,Ryze,Rell,Ambessa,Aurora,Poppy,Varus,Sivir,Kai'Sa,0
+LOLTMNT02_298258,Red,Corki,Vi,Taliyah,Neeko,Gwen,Pantheon,Azir,Yunara,Xayah,Lucian,1
+LOLTMNT02_298318,Blue,Xayah,Jarvan IV,Galio,Rakan,Ambessa,Varus,Yunara,Renekton,Poppy,Alistar,0
+LOLTMNT02_298318,Red,Corki,Trundle,Jayce,Janna,Aurora,Pantheon,Orianna,Azir,Kai'Sa,Lulu,1
+LOLTMNT02_299237,Blue,Xayah,Xin Zhao,Annie,Rakan,Ornn,Aurora,Varus,Wukong,Sivir,Bard,0
+LOLTMNT02_299237,Red,Ezreal,Skarner,Galio,Poppy,Rumble,Pantheon,Azir,Yunara,Lucian,Kai'Sa,1
+LOLTMNT02_299274,Blue,Lucian,Vi,Ahri,Braum,Rumble,Twisted Fate,Varus,Poppy,Xayah,Alistar,0
+LOLTMNT02_299274,Red,Sivir,Wukong,Taliyah,Neeko,Gwen,Pantheon,Orianna,Yunara,Kai'Sa,Lulu,1
+LOLTMNT02_300855,Blue,Corki,Trundle,Orianna,Neeko,Aurora,Varus,Taliyah,Wukong,Bard,Annie,1
+LOLTMNT02_300855,Red,Sivir,Xin Zhao,Ryze,Karma,Gwen,Yunara,Azir,Pantheon,Alistar,Lucian,0
+LOLTMNT02_300868,Blue,Miss Fortune,Pantheon,Viktor,Nautilus,Rumble,Ambessa,Vi,Varus,Alistar,Rakan,0
+LOLTMNT02_300868,Red,Jhin,Wukong,Annie,Rell,Ornn,Azir,Yunara,Taliyah,Kai'Sa,Braum,1
+LOLTMNT02_301617,Blue,Varus,Jarvan IV,Orianna,Bard,Ambessa,Taliyah,Trundle,Wukong,Rakan,Rumble,1
+LOLTMNT02_301617,Red,Sivir,Xin Zhao,Ryze,Neeko,Sion,Pantheon,Azir,Yunara,Gwen,Aurora,0
+LOLTMNT02_301624,Blue,Corki,Trundle,Taliyah,Rell,Rumble,Aurora,Poppy,Vi,Lucian,Rakan,0
+LOLTMNT02_301624,Red,Jhin,Wukong,Annie,Blitzcrank,Gwen,Pantheon,Yunara,Azir,Xayah,Alistar,1
+LOLTMNT02_301649,Blue,Zeri,Wukong,Annie,Lulu,Gwen,Taliyah,Varus,Orianna,Alistar,Neeko,1
+LOLTMNT02_301649,Red,Lucian,Xin Zhao,Galio,Nami,Ambessa,Pantheon,Azir,Yunara,Poppy,Rakan,0
+LOLTMNT02_301669,Blue,Sivir,Pantheon,Aurora,Rell,Rumble,Taliyah,Varus,Trundle,Neeko,Alistar,1
+LOLTMNT02_301669,Red,Kai'Sa,Nocturne,Ryze,Rakan,Aatrox,Azir,Yunara,Orianna,Poppy,Bard,0
+LOLTMNT02_301689,Blue,Jhin,Lee Sin,Azir,Alistar,Sion,Varus,Vi,Jarvan IV,Corki,Cho'Gath,1
+LOLTMNT02_301689,Red,Aphelios,Trundle,Taliyah,Nautilus,K'Sante,Yunara,Poppy,Neeko,Zed,Ezreal,0
+LOLTMNT02_301984,Blue,Corki,Wukong,Annie,Neeko,Gwen,Trundle,Taliyah,Pantheon,Nautilus,Aurora,1
+LOLTMNT02_301984,Red,Jhin,Xin Zhao,Orianna,Alistar,Ambessa,Yunara,Azir,Varus,Sivir,Ezreal,0
+LOLTMNT02_301999,Blue,Sivir,Skarner,Azir,Nautilus,Rumble,Trundle,Varus,Yunara,Rell,Lucian,0
+LOLTMNT02_301999,Red,Kai'Sa,Pantheon,Aurora,Rakan,Yorick,Maokai,Taliyah,Poppy,Renekton,Sion,1
+LOLTMNT02_302238,Blue,Yunara,Maokai,Yone,Nautilus,Renekton,Neeko,Orianna,Vi,Rumble,Alistar,1
+LOLTMNT02_302238,Red,Varus,Trundle,Azir,Rell,Sion,Pantheon,Wukong,Poppy,Gwen,Ambessa,0
+LOLTMNT02_302252,Blue,Lucian,Wukong,Annie,Braum,Rumble,Poppy,Xin Zhao,Taliyah,Sivir,Kai'Sa,1
+LOLTMNT02_302252,Red,Corki,Vi,Aurora,Alistar,Gwen,Pantheon,Orianna,Ambessa,Neeko,Rakan,0
+LOLTMNT02_302264,Blue,Jhin,Skarner,Viktor,Karma,Ambessa,Orianna,Xin Zhao,Poppy,Nocturne,Jax,0
+LOLTMNT02_302264,Red,Kai'Sa,Hecarim,Ryze,Neeko,K'Sante,Pantheon,Taliyah,Jarvan IV,Cassiopeia,Galio,1
+LOLTMNT02_302301,Blue,Corki,Maokai,Yone,Blitzcrank,Rumble,Neeko,Aurora,Pantheon,Alistar,Jhin,0
+LOLTMNT02_302301,Red,Lucian,Trundle,Annie,Braum,Yorick,Azir,Yunara,Gwen,Rakan,Ezreal,1
+LOLTMNT02_302398,Blue,Sivir,Sejuani,Ryze,Bard,Ambessa,Varus,Alistar,Orianna,Kai'Sa,Lulu,1
+LOLTMNT02_302398,Red,Zeri,Vi,Cassiopeia,Karma,Sion,Yunara,Azir,Pantheon,Nocturne,Nautilus,0
+LOLTMNT02_302438,Blue,Yunara,Poppy,Ahri,Alistar,Rumble,Aurora,Varus,Pantheon,Bard,Neeko,0
+LOLTMNT02_302438,Red,Corki,Wukong,Azir,Rakan,Gwen,Yone,Maokai,Taliyah,Vi,Xin Zhao,1
+LOLTMNT02_302449,Blue,Corki,Wukong,Annie,Rell,Rumble,Varus,Poppy,Pantheon,Alistar,Lucian,1
+LOLTMNT02_302449,Red,Sivir,Trundle,Orianna,Bard,Ornn,Yunara,Azir,Vi,Kai'Sa,Rakan,0
+LOLTMNT02_302450,Blue,Ezreal,Vi,Ahri,Karma,Ambessa,Aurora,Varus,Poppy,Xayah,Ziggs,0
+LOLTMNT02_302450,Red,Lucian,Maokai,Yone,Nautilus,Renekton,Pantheon,Yunara,Gwen,Neeko,Kai'Sa,1
+LOLTMNT02_303069,Blue,Varus,Xin Zhao,Galio,Rell,Jax,Neeko,Aurora,Gwen,Jhin,Yunara,0
+LOLTMNT02_303069,Red,Sivir,Wukong,Orianna,Bard,Ambessa,Pantheon,Azir,Yone,Poppy,Renekton,1
+LOLTMNT02_303137,Blue,Aphelios,Wukong,Orianna,Nautilus,Rumble,Trundle,Taliyah,Varus,Braum,Neeko,0
+LOLTMNT02_303137,Red,Sivir,Xin Zhao,Ryze,Alistar,Ornn,Pantheon,Azir,Yunara,Kai'Sa,Senna,1
+LOLTMNT02_303138,Blue,Varus,Viego,Galio,Elise,Ambessa,Trundle,Yorick,Taliyah,Jarvan IV,Neeko,1
+LOLTMNT02_303138,Red,Jhin,Skarner,Annie,Poppy,Renekton,Pantheon,Yunara,Azir,Nocturne,Vi,0
+LOLTMNT02_303139,Blue,Ezreal,Jarvan IV,Azir,Neeko,Sion,Nocturne,Gwen,Yone,Aatrox,Jayce,1
+LOLTMNT02_303139,Red,Corki,Trundle,Taliyah,Bard,Camille,Yunara,Pantheon,Yorick,Kai'Sa,Caitlyn,0
+LOLTMNT02_303157,Blue,Xayah,Wukong,Annie,Rakan,Aurora,Varus,Taliyah,Neeko,Alistar,Bard,1
+LOLTMNT02_303157,Red,Lucian,Xin Zhao,Galio,Braum,Gwen,Pantheon,Azir,Yunara,Poppy,Nautilus,0
+LOLTMNT02_303158,Blue,Jhin,Jarvan IV,Taliyah,Rell,Rumble,Varus,Vi,Orianna,Ambessa,Ornn,1
+LOLTMNT02_303158,Red,Corki,Trundle,Ahri,Neeko,Aatrox,Yunara,Pantheon,Azir,Alistar,Karma,0
+LOLTMNT02_303218,Blue,Xayah,Vi,Aurora,Leona,Ambessa,Neeko,Pantheon,Taliyah,Bard,Sivir,1
+LOLTMNT02_303218,Red,Ezreal,Xin Zhao,Ryze,Rell,Yorick,Yone,Varus,Orianna,Kai'Sa,Jhin,0
+LOLTMNT02_303220,Blue,Lucian,Pantheon,Ziggs,Braum,Sion,Yone,Maokai,Trundle,Bard,Camille,1
+LOLTMNT02_303220,Red,Sivir,Jarvan IV,Galio,Karma,Aatrox,Neeko,Taliyah,Varus,K'Sante,Annie,0
+LOLTMNT02_351385,Blue,Corki,Wukong,Cassiopeia,Alistar,Gnar,Rumble,Varus,Pantheon,Lucian,Lulu,0
+LOLTMNT02_351385,Red,Sivir,Lee Sin,Ryze,Karma,Renekton,Neeko,K'Sante,Vi,Nami,Gwen,1
+LOLTMNT02_351402,Blue,Xayah,Pantheon,Ahri,Poppy,K'Sante,Rumble,Varus,Ziggs,Nautilus,Ashe,1
+LOLTMNT02_351402,Red,Jhin,Vi,Akali,Leona,Gwen,Lucian,Kennen,Neeko,Renata Glasc,Lulu,0
+LOLTMNT02_351807,Blue,Varus,Nocturne,Viktor,Alistar,K'Sante,Neeko,Pantheon,Vi,Rakan,Lee Sin,0
+LOLTMNT02_351807,Red,Sivir,Olaf,Ryze,Poppy,Renekton,Rumble,Gwen,Jarvan IV,Cassiopeia,Anivia,1
+LOLTMNT02_351868,Blue,Jinx,Lee Sin,Twisted Fate,Thresh,Gwen,Pantheon,Neeko,Yone,Syndra,Wukong,1
+LOLTMNT02_351868,Red,Aphelios,Sejuani,Tristana,Lulu,Rumble,Jarvan IV,Ahri,Akali,Lucian,Ezreal,0
+LOLTMNT02_352362,Blue,Yunara,Nocturne,Orianna,Rakan,Ambessa,Rumble,Varus,Pantheon,Corki,Renekton,1
+LOLTMNT02_352362,Red,Ezreal,Jarvan IV,Azir,Bard,Aurora,Neeko,K'Sante,Gwen,Lulu,Nautilus,0
+LOLTMNT02_352407,Blue,Kalista,Xin Zhao,Taliyah,Renata Glasc,Rek'Sai,Rumble,Varus,Yone,Trundle,Jax,0
+LOLTMNT02_352407,Red,Caitlyn,Dr. Mundo,Zoe,Neeko,Zaahen,Lucian,Kennen,Jayce,Galio,Twisted Fate,1
+LOLTMNT02_352429,Blue,Miss Fortune,Rammus,Smolder,Rell,Jax,Lucian,Varus,Rumble,Naafiri,Malphite,0
+LOLTMNT02_352429,Red,Aphelios,Zac,Galio,Thresh,Sion,Ziggs,Yone,Aatrox,Trundle,Jayce,1
+LOLTMNT02_352782,Blue,Jhin,Ambessa,Azir,Bard,Jayce,Varus,Nocturne,Yunara,Renekton,Gwen,0
+LOLTMNT02_352782,Red,Corki,Xin Zhao,Orianna,Nautilus,Kennen,Jarvan IV,Pantheon,Rumble,Ezreal,Sivir,1
+LOLTMNT02_352790,Blue,Ashe,Dr. Mundo,Zoe,Seraphine,Gnar,Varus,Vi,Ryze,Nocturne,Jax,1
+LOLTMNT02_352790,Red,Yunara,Zaahen,Sylas,Karma,Aurora,Rumble,Jarvan IV,Pantheon,Ahri,Gwen,0
+LOLTMNT02_352851,Blue,Ziggs,Vi,Taliyah,Rakan,Jax,Malphite,Neeko,Pantheon,Kai'Sa,Xayah,1
+LOLTMNT02_352851,Red,Kalista,Naafiri,Galio,Renata Glasc,Sion,Rumble,Gwen,Ahri,Lucian,Lulu,0
+LOLTMNT02_353283,Blue,Ashe,Dr. Mundo,Malzahar,Seraphine,Jax,Varus,Orianna,Aurora,Nautilus,Blitzcrank,0
+LOLTMNT02_353283,Red,Kalista,Pantheon,Ryze,Renata Glasc,Zaahen,Neeko,Ambessa,Anivia,Gnar,Viktor,1
+LOLTMNT02_353312,Blue,Miss Fortune,Nocturne,Aurora,Rell,Rek'Sai,Neeko,LeBlanc,Ambessa,Lee Sin,Zoe,1
+LOLTMNT02_353312,Red,Aphelios,Aatrox,Anivia,Thresh,Sion,Varus,Orianna,Gnar,Nautilus,Sivir,0
+LOLTMNT02_353559,Blue,Aphelios,Pantheon,Orianna,Lulu,Rumble,Bard,Ambessa,Vi,Corki,Miss Fortune,1
+LOLTMNT02_353559,Red,Jinx,Xin Zhao,Azir,Thresh,Ornn,Yunara,Nocturne,Varus,Lucian,Neeko,0
+LOLTMNT02_353572,Blue,Sivir,Jarvan IV,Ahri,Poppy,Renekton,Bard,Vi,Ryze,Gnar,Lee Sin,0
+LOLTMNT02_353572,Red,Varus,Ambessa,Sylas,Alistar,Rek'Sai,Wukong,Nocturne,Neeko,Lucian,Yunara,1
+LOLTMNT02_354256,Blue,Ezreal,Jarvan IV,Azir,Yuumi,Ornn,Varus,Yone,Orianna,Sivir,Nautilus,0
+LOLTMNT02_354256,Red,Jhin,Vi,Taliyah,Rakan,Rumble,Neeko,Pantheon,Yunara,Bard,Karma,1
+LOLTMNT02_354263,Blue,Yunara,Wukong,Cassiopeia,Lulu,Gwen,Aurora,Varus,Anivia,Jax,Nautilus,1
+LOLTMNT02_354263,Red,Corki,Xin Zhao,Ahri,Nami,Jayce,Ambessa,Orianna,Ryze,LeBlanc,Twisted Fate,0
+LOLTMNT02_354619,Blue,Jhin,Wukong,Anivia,Rakan,Kennen,Lucian,Yunara,Vi,Lee Sin,Aurora,0
+LOLTMNT02_354619,Red,Ashe,Maokai,Yone,Seraphine,Ryze,Bard,Neeko,Nocturne,Nautilus,Karma,1
+LOLTMNT02_354641,Blue,Lucian,Trundle,Twisted Fate,Milio,Gnar,Bard,Nocturne,Karma,Lee Sin,Taliyah,1
+LOLTMNT02_354641,Red,Yunara,Malphite,Aurora,Nautilus,Jax,Nami,Vi,Neeko,Dr. Mundo,Jayce,0
+LOLTMNT02_355443,Blue,Xayah,Jarvan IV,Ryze,Lulu,Jax,Bard,Yunara,Cassiopeia,Lucian,Corki,0
+LOLTMNT02_355443,Red,Kai'Sa,Vi,Taliyah,Neeko,Gnar,Gwen,Nocturne,Lee Sin,Kalista,Karma,1
+LOLTMNT02_355446,Blue,Yunara,Dr. Mundo,Twisted Fate,Karma,Jayce,Lee Sin,Nocturne,K'Sante,Yone,Zoe,0
+LOLTMNT02_355446,Red,Corki,Naafiri,Viktor,Rell,Renekton,Bard,Nami,Gwen,Poppy,Braum,1
+LOLTMNT02_355631,Blue,Aphelios,Jarvan IV,Ryze,Lulu,K'Sante,Orianna,Pantheon,Varus,Jhin,Ashe,1
+LOLTMNT02_355631,Red,Kalista,Sejuani,Yone,Renata Glasc,Rumble,Cassiopeia,Gnar,Yunara,Lucian,Poppy,0
+LOLTMNT02_355637,Blue,Jhin,Lee Sin,LeBlanc,Bard,Aurora,Neeko,Yorick,Ahri,Akali,Viktor,0
+LOLTMNT02_355637,Red,Varus,Wukong,Galio,Rakan,Renekton,Orianna,Kennen,Pantheon,Sivir,Gnar,1
+LOLTMNT02_355782,Blue,Ashe,Wukong,Aurora,Seraphine,Zaahen,Neeko,Yunara,Ryze,Mel,Twisted Fate,1
+LOLTMNT02_355782,Red,Lucian,Xin Zhao,Ahri,Milio,Sion,Rumble,Gwen,Orianna,Dr. Mundo,Jarvan IV,0
+LOLTMNT02_355793,Blue,Jinx,Nidalee,Zoe,Nautilus,Renekton,Renata Glasc,Neeko,Orianna,Akali,Galio,1
+LOLTMNT02_355793,Red,Aphelios,Jarvan IV,Syndra,Thresh,Ornn,Rumble,Corki,Ryze,Leona,Blitzcrank,0
+LOLTMNT02_355917,Blue,Sivir,Wukong,Cassiopeia,Alistar,Gnar,Bard,Nocturne,Aurora,Kennen,Renata Glasc,1
+LOLTMNT02_355917,Red,Varus,Zaahen,Galio,Rakan,Sylas,Vi,Ziggs,Zoe,Neeko,Poppy,0
+LOLTMNT02_356392,Blue,Ezreal,Ambessa,Azir,Nautilus,Ornn,Varus,Neeko,Corki,Kai'Sa,Sivir,0
+LOLTMNT02_356392,Red,Jhin,Pantheon,Orianna,Alistar,Rumble,Bard,Yunara,Nocturne,Lucian,Poppy,1
+LOLTMNT02_356399,Blue,Varus,Wukong,Ahri,Rakan,Yorick,Bard,Yunara,Ryze,Poppy,Karma,1
+LOLTMNT02_356399,Red,Sivir,Xin Zhao,Aurora,Leona,Kennen,Vi,Gwen,Nocturne,Neeko,K'Sante,0
+LOLTMNT02_356582,Blue,Corki,Vi,Taliyah,Nautilus,Gwen,Rumble,Varus,Orianna,Karma,Alistar,0
+LOLTMNT02_356582,Red,Ezreal,Xin Zhao,Azir,Leona,Ambessa,Neeko,Yunara,Pantheon,Renekton,Nami,1
+LOLTMNT02_356609,Blue,Yunara,Naafiri,Viktor,Neeko,Kennen,Orianna,Lucian,Pantheon,Yorick,Jayce,0
+LOLTMNT02_356609,Red,Ashe,Aatrox,Ahri,Seraphine,Sion,Nocturne,Dr. Mundo,Sylas,Akali,Yasuo,1
+LOLTMNT02_356695,Blue,Varus,Vi,Taliyah,Rakan,Rek'Sai,Neeko,Yunara,Orianna,Ezreal,Sivir,1
+LOLTMNT02_356695,Red,Jhin,Pantheon,Azir,Poppy,Ambessa,Rumble,Bard,Gwen,Renekton,Nautilus,0
+LOLTMNT02_356711,Blue,Yunara,Aatrox,Mel,Lulu,Gnar,Rumble,Orianna,Ryze,Kha'Zix,Lee Sin,0
+LOLTMNT02_356711,Red,Ezreal,Dr. Mundo,Twisted Fate,Karma,Gwen,Nocturne,Jarvan IV,Anivia,Jax,Jayce,1
+LOLTMNT02_356869,Blue,Ashe,Jarvan IV,Orianna,Seraphine,K'Sante,Bard,Nocturne,Varus,Jhin,Nami,0
+LOLTMNT02_356869,Red,Zeri,Xin Zhao,Azir,Yuumi,Rumble,Vi,Ambessa,Pantheon,Lulu,Karma,1
+LOLTMNT02_356875,Blue,Ezreal,Lee Sin,Ryze,Blitzcrank,Sion,Bard,Nocturne,Anivia,Nautilus,Kalista,0
+LOLTMNT02_356875,Red,Yunara,Pantheon,Taliyah,Karma,Jayce,Vi,Ambessa,Varus,Lulu,Leona,1
+LOLTMNT02_356881,Blue,Aphelios,Kha'Zix,Twisted Fate,Lulu,Renekton,Varus,Vi,Dr. Mundo,Aurora,Gnar,0
+LOLTMNT02_356881,Red,Lucian,Ambessa,Ahri,Nami,Olaf,Bard,Nocturne,Nautilus,Wukong,Sejuani,1
+LOLTMNT02_356890,Blue,Miss Fortune,Maokai,Tristana,Neeko,Gwen,Bard,Nocturne,Aurora,Viktor,Trundle,1
+LOLTMNT02_356890,Red,Kalista,Aatrox,Anivia,Renata Glasc,Kennen,Zoe,Vi,Yorick,Yone,Akali,0
+LOLTMNT02_360177,Blue,Ezreal,Xin Zhao,Azir,Yuumi,Sion,Renekton,Pantheon,Vi,Nautilus,Rek'Sai,0
+LOLTMNT02_360177,Red,Varus,Jarvan IV,Taliyah,Karma,Gnar,Rumble,Orianna,Ambessa,Leona,Gwen,1
+LOLTMNT02_360180,Blue,Ashe,Trundle,Ryze,Seraphine,Renekton,Ambessa,Poppy,Vi,Cassiopeia,Olaf,1
+LOLTMNT02_360180,Red,Ziggs,Wukong,Yone,Nautilus,Aurora,Orianna,Pantheon,Rumble,Dr. Mundo,Lee Sin,0
+LOLTMNT02_360183,Blue,Yunara,Nocturne,Syndra,Lulu,K'Sante,Orianna,Vi,Ambessa,Gwen,Akali,1
+LOLTMNT02_360183,Red,Corki,Pantheon,Zoe,Nami,Jax,Twisted Fate,Rumble,Lucian,Ahri,Kennen,0
+LOLTMNT02_360283,Blue,Sivir,Jarvan IV,Ryze,Bard,Gwen,Yunara,Neeko,Azir,Karma,Nautilus,1
+LOLTMNT02_360283,Red,Varus,Pantheon,Taliyah,Rakan,Gnar,Rumble,Vi,Orianna,Ezreal,Jhin,0
+LOLTMNT02_360285,Blue,Ashe,Ambessa,Galio,Seraphine,Zaahen,Rumble,Karma,Yunara,Neeko,Zeri,1
+LOLTMNT02_360285,Red,Kalista,Nocturne,Orianna,Renata Glasc,Renekton,Aurora,Vi,Nautilus,Xin Zhao,Wukong,0
+LOLTMNT02_360286,Blue,Yunara,Wukong,Annie,Neeko,Aatrox,Rumble,Lulu,Karma,Xin Zhao,K'Sante,1
+LOLTMNT02_360286,Red,Lucian,Dr. Mundo,Azir,Nami,Sion,Aurora,Vi,Yone,Rek'Sai,Ahri,0
+LOLTMNT02_374657,Blue,Ashe,Pantheon,Ryze,Seraphine,Jayce,Bard,Rumble,Karma,Yorick,Nautilus,1
+LOLTMNT02_374657,Red,Ezreal,Jarvan IV,Orianna,Anivia,Ambessa,Varus,Vi,Azir,Lulu,Nami,0
+LOLTMNT02_374671,Blue,Yunara,Nocturne,Annie,Lulu,Vayne,Bard,Rumble,Azir,Ahri,Galio,1
+LOLTMNT02_374671,Red,Corki,Vi,Taliyah,Nami,K'Sante,Aurora,Karma,Yone,Gnar,Renekton,0
+LOLTMNT02_374985,Blue,Varus,Vi,LeBlanc,Anivia,Gnar,Rumble,Ashe,Poppy,Bard,Yunara,1
+LOLTMNT02_374985,Red,Sivir,Xin Zhao,Azir,Alistar,Renekton,Pantheon,Karma,Orianna,Ziggs,Taliyah,0
+LOLTMNT02_374997,Blue,Yunara,Jarvan IV,Orianna,Nautilus,K'Sante,Rumble,Ashe,Karma,Ezreal,Nami,1
+LOLTMNT02_374997,Red,Corki,Ambessa,Ryze,Leona,Jayce,Pantheon,Nocturne,Bard,Lulu,Neeko,0
+LOLTMNT02_375568,Blue,Jhin,Jarvan IV,Cassiopeia,Neeko,Yorick,Azir,Karma,Varus,Ambessa,Xin Zhao,0
+LOLTMNT02_375568,Red,Ezreal,Pantheon,Ryze,Bard,Jayce,Orianna,Rumble,Sion,Caitlyn,K'Sante,1
+LOLTMNT02_375577,Blue,Ashe,Xin Zhao,Ziggs,Seraphine,Gnar,Orianna,Caitlyn,Poppy,Nautilus,Yunara,1
+LOLTMNT02_375577,Red,Mel,Trundle,Azir,Pyke,Renekton,Varus,Rumble,Karma,Akali,Kennen,0
+LOLTMNT02_376019,Blue,Yunara,Xin Zhao,Azir,Nautilus,Jayce,Pantheon,Vi,Karma,Sion,K'Sante,0
+LOLTMNT02_376019,Red,Ziggs,Jarvan IV,Yone,Leona,Yorick,Orianna,Rumble,Bard,Poppy,Corki,1
+LOLTMNT02_376026,Blue,Varus,Ambessa,Ryze,Anivia,Gnar,Vi,Karma,Nocturne,Wukong,Lee Sin,0
+LOLTMNT02_376026,Red,Sivir,Naafiri,Cassiopeia,Bard,Sylas,Orianna,Rumble,Pantheon,Alistar,Neeko,1
+LOLTMNT02_376203,Blue,Jhin,Pantheon,Azir,Neeko,Varus,Rumble,Yunara,Jarvan IV,Vi,Ambessa,1
+LOLTMNT02_376203,Red,Sivir,Aatrox,Ryze,Bard,Renekton,Nautilus,Anivia,Orianna,Alistar,Rakan,0
+LOLTMNT02_376207,Blue,Caitlyn,Wukong,Annie,Elise,Ambessa,Lulu,Nami,Poppy,Syndra,Cassiopeia,0
+LOLTMNT02_376207,Red,Yunara,Jarvan IV,Akali,Alistar,Zaahen,Rumble,Vi,Orianna,Rakan,Nautilus,1
+LOLTMNT02_376241,Blue,Ezreal,Pantheon,Anivia,Elise,Jayce,Azir,Rumble,Karma,K'Sante,Sivir,1
+LOLTMNT02_376241,Red,Jhin,Jarvan IV,Ryze,Bard,Yorick,Orianna,Varus,Cassiopeia,Corki,Nautilus,0
+LOLTMNT02_376401,Blue,Jhin,Pantheon,Aurora,Nautilus,Anivia,Orianna,Bard,Ryze,Yunara,Ezreal,0
+LOLTMNT02_376401,Red,Caitlyn,Xin Zhao,Azir,Neeko,Jayce,Varus,Karma,Rumble,Seraphine,Corki,1
+LOLTMNT02_376413,Blue,Lucian,Lee Sin,Annie,Nami,Gnar,Rumble,Ryze,Ashe,Galio,Kennen,1
+LOLTMNT02_376413,Red,Yunara,Jarvan IV,Taliyah,Lulu,Vayne,Bard,Karma,Orianna,Corki,Aphelios,0
+LOLTMNT02_376440,Blue,Corki,Jarvan IV,Annie,Anivia,Renekton,Varus,Pantheon,Vi,Nautilus,Lulu,1
+LOLTMNT02_376440,Red,Yunara,Ambessa,Aurora,Bard,K'Sante,Rumble,Jayce,Azir,Ashe,Nami,0
+LOLTMNT02_376564,Blue,Yunara,Pantheon,Anivia,Alistar,Sion,Rumble,Karma,Ashe,Ezreal,Corki,1
+LOLTMNT02_376564,Red,Senna,Jarvan IV,Ryze,Nautilus,Jayce,Varus,Orianna,Azir,K'Sante,Neeko,0
+LOLTMNT02_376566,Blue,Caitlyn,Skarner,Azir,Bard,Rumble,Karma,Nocturne,LeBlanc,Ornn,Akali,1
+LOLTMNT02_376566,Red,Ezreal,Xin Zhao,Mel,Seraphine,K'Sante,Orianna,Aurora,Varus,Wukong,Vi,0
+LOLTMNT02_377156,Blue,Ezreal,Xin Zhao,Zoe,Karma,Jayce,Rumble,Ryze,Orianna,Yorick,Vi,1
+LOLTMNT02_377156,Red,Ashe,Nocturne,Aurora,Seraphine,K'Sante,Nautilus,Pantheon,Azir,Annie,Mel,0
+LOLTMNT02_377199,Blue,Ashe,Wukong,Galio,Karma,Kennen,Varus,Pyke,Azir,Mel,Ambessa,0
+LOLTMNT02_377199,Red,Caitlyn,Xin Zhao,Annie,Seraphine,K'Sante,Rumble,Nocturne,Orianna,Akali,Syndra,1
+LOLTMNT02_377394,Blue,Jhin,Wukong,Orianna,Karma,Gnar,Pantheon,Varus,Azir,Bard,Nautilus,1
+LOLTMNT02_377394,Red,Ezreal,Xin Zhao,Ryze,Neeko,Kennen,Rumble,Vi,Jayce,Nocturne,Jarvan IV,0
+LOLTMNT02_377509,Blue,Jhin,Jarvan IV,Azir,Bard,Jayce,Karma,Vi,Varus,Lulu,Ezreal,1
+LOLTMNT02_377509,Red,Caitlyn,Pantheon,LeBlanc,Neeko,Yorick,Rumble,Orianna,Seraphine,Sivir,Nautilus,0
+LOLTMNT02_377512,Blue,Sivir,Lee Sin,Ryze,Anivia,Gnar,Karma,Varus,Aurora,Wukong,Yunara,1
+LOLTMNT02_377512,Red,Kai'Sa,Nocturne,Cassiopeia,Nautilus,Ambessa,Rumble,Orianna,Vi,Leona,Ashe,0
+LOLTMNT02_383295,Blue,Corki,Nocturne,Azir,Nautilus,Gnar,Karma,Rumble,Ryze,Wukong,Renekton,0
+LOLTMNT02_383295,Red,Ashe,Trundle,Orianna,Seraphine,Vayne,Bard,Varus,Jarvan IV,Jhin,Yunara,1
+LOLTMNT02_383315,Blue,Miss Fortune,Jarvan IV,Aurora,Nautilus,Jayce,Varus,Rumble,Ezreal,Xin Zhao,Sion,1
+LOLTMNT02_383315,Red,Caitlyn,Pantheon,Ryze,Karma,Yorick,Orianna,Ashe,Bard,Jhin,Ziggs,0
+LOLTMNT02_384269,Blue,Ezreal,Xin Zhao,Aurora,Neeko,Sion,Rumble,Karma,Ryze,Ashe,Yunara,0
+LOLTMNT02_384269,Red,Sivir,Pantheon,Annie,Yuumi,Jayce,Bard,Yorick,Orianna,Nautilus,Azir,1
+LOLTMNT02_384348,Blue,Sivir,Xin Zhao,Ziggs,Bard,Anivia,Varus,Ezreal,Yunara,Lucian,Kalista,0
+LOLTMNT02_384348,Red,Corki,Poppy,Azir,Nami,Gnar,Orianna,Ashe,Rumble,Vayne,Jhin,1
+LOLTMNT02_384385,Blue,Yunara,Wukong,Akali,Neeko,Ambessa,Ashe,Varus,Vi,Vayne,Mel,0
+LOLTMNT02_384385,Red,Xayah,Nocturne,Ahri,Lulu,Rek'Sai,Orianna,Rumble,Annie,LeBlanc,Renekton,1
+LOLTMNT02_388457,Blue,Ezreal,Xin Zhao,Akali,Elise,Renekton,Bard,Orianna,Karma,Caitlyn,Jayce,0
+LOLTMNT02_388457,Red,Jhin,Nocturne,Azir,Neeko,Aurora,Pantheon,Rumble,Varus,Gnar,Gwen,1
+LOLTMNT02_388485,Blue,Caitlyn,Jarvan IV,Anivia,Morgana,Sion,Orianna,Varus,Pantheon,Nautilus,Yunara,1
+LOLTMNT02_388485,Red,Miss Fortune,Vi,Annie,Leona,Rumble,Bard,Ryze,Karma,Ashe,Pyke,0
+LOLTMNT02_390173,Blue,Ezreal,Nocturne,Aurelion Sol,Neeko,Yorick,Bard,Jarvan IV,Varus,Nautilus,Pyke,0
+LOLTMNT02_390173,Red,Jhin,Xin Zhao,Orianna,Alistar,Jayce,Pantheon,Karma,Rumble,Akali,Sion,1
+LOLTMNT02_390189,Blue,Yunara,Naafiri,Akali,Lulu,K'Sante,Bard,Varus,Jarvan IV,Nautilus,Nami,0
+LOLTMNT02_390189,Red,Caitlyn,Vi,Azir,Lux,Rumble,Lucian,Karma,Pantheon,Lee Sin,Ambessa,1
+LOLTMNT02_394110,Blue,Ashe,Jarvan IV,Annie,Seraphine,Renekton,Bard,Varus,Nautilus,Jayce,Ryze,1
+LOLTMNT02_394110,Red,Ezreal,Pantheon,Aurora,Neeko,Gnar,Orianna,Rumble,Karma,Anivia,Azir,0
+LOLTMNT02_394154,Blue,Lucian,Jarvan IV,Ryze,Milio,K'Sante,Varus,Karma,Caitlyn,Nautilus,Lulu,0
+LOLTMNT02_394154,Red,Zeri,Lee Sin,Annie,Yuumi,Jayce,Rumble,Nocturne,Orianna,Yorick,Anivia,1
+LOLTMNT02_394364,Blue,Corki,Nocturne,Galio,Neeko,Ambessa,Orianna,Karma,Ashe,Bard,Xayah,1
+LOLTMNT02_394364,Red,Jhin,Vi,Ahri,Alistar,Rumble,Varus,Ezreal,Ryze,Akali,Kai'Sa,0
+LOLTMNT02_394531,Blue,Sivir,Pantheon,Orianna,Rakan,Renekton,Rumble,Azir,Nocturne,Twisted Fate,Akali,0
+LOLTMNT02_394531,Red,Ezreal,Skarner,Sylas,Karma,Nidalee,Lulu,Varus,Nautilus,Jhin,Vayne,1
+LOLTMNT02_394554,Blue,Ashe,Jarvan IV,Ryze,Seraphine,Gnar,Varus,Karma,Jayce,Xin Zhao,Azir,1
+LOLTMNT02_394554,Red,Ezreal,Lee Sin,Anivia,Neeko,Vayne,Rumble,Orianna,Bard,Yunara,Lucian,0
+LOLTMNT02_395085,Blue,Lucian,Wukong,Ryze,Milio,Rumble,Varus,Anivia,Xin Zhao,Ambessa,Azir,1
+LOLTMNT02_395085,Red,Yunara,Vi,Akali,Lulu,Jayce,Orianna,Karma,Bard,Nautilus,Nami,0
+LOLTMNT02_395093,Blue,Miss Fortune,Xin Zhao,Viktor,Nautilus,Shen,Anivia,Azir,Nocturne,Vayne,Twisted Fate,0
+LOLTMNT02_395093,Red,Jhin,Trundle,Sylas,Bard,K'Sante,Orianna,Karma,Varus,Ahri,Ambessa,1
+LOLTMNT02_395149,Blue,Ezreal,Xin Zhao,Akali,Seraphine,Ambessa,Varus,Karma,Caitlyn,Vayne,Twisted Fate,0
+LOLTMNT02_395149,Red,Ashe,Trundle,Ahri,Lulu,Gnar,Rumble,Orianna,Nocturne,Azir,Anivia,1
+LOLTMNT02_395369,Blue,Lucian,Xin Zhao,Annie,Milio,Gnar,Orianna,Karma,Lee Sin,Akali,Azir,1
+LOLTMNT02_395369,Red,Yunara,Jarvan IV,Aurora,Lulu,Renekton,Varus,Ezreal,Rumble,Jayce,Ryze,0
+LOLTMNT02_395396,Blue,Miss Fortune,Jarvan IV,Azir,Bard,Yorick,Orianna,Rumble,Ezreal,Xin Zhao,Lee Sin,1
+LOLTMNT02_395396,Red,Jhin,Nocturne,Annie,Karma,Varus,Aurora,Ashe,Akali,Caitlyn,Jax,0
+LOLTMNT02_395404,Blue,Lucian,Xin Zhao,Anivia,Alistar,Gwen,Orianna,Rumble,Caitlyn,Pantheon,Jayce,0
+LOLTMNT02_395404,Red,Aphelios,Lee Sin,Twisted Fate,Milio,Sion,Aurora,Ashe,Vi,Rell,Gnar,1
+LOLTMNT02_395414,Blue,Kai'Sa,Pantheon,Aurora,Poppy,Gragas,Orianna,Ashe,Rumble,Nami,Sivir,0
+LOLTMNT02_395414,Red,Xayah,Vi,Ahri,Rakan,Jayce,Caitlyn,Ryze,Ambessa,Lulu,Neeko,1
+LOLTMNT02_395585,Blue,Lucian,Lee Sin,Annie,Nami,Jayce,Varus,Nocturne,Anivia,Vi,Pantheon,0
+LOLTMNT02_395585,Red,Caitlyn,Xin Zhao,Ryze,Bard,Sion,Orianna,Karma,Rumble,Nautilus,Jhin,1
+LOLTMNT02_395589,Blue,Ashe,Vi,Aurora,Seraphine,Aatrox,Orianna,Karma,Rumble,Twisted Fate,Renekton,0
+LOLTMNT02_395589,Red,Mel,Jarvan IV,Ahri,Pyke,Gnar,Varus,Nocturne,Azir,Skarner,Vayne,1
+LOLTMNT02_395635,Blue,Yunara,Xin Zhao,Annie,Nautilus,Renekton,Varus,Karma,Jayce,Azir,Aurora,1
+LOLTMNT02_395635,Red,Lucian,Trundle,Hwei,Milio,Sion,Rumble,Orianna,Bard,Lulu,Corki,0
+LOLTMNT02_395698,Blue,Caitlyn,Jarvan IV,Mel,Bard,Renekton,Varus,Nocturne,Lucian,Jayce,Nautilus,0
+LOLTMNT02_395698,Red,Ezreal,Lee Sin,Annie,Elise,Gnar,Rumble,Karma,Orianna,Azir,Ryze,1
+LOLTMNT02_395710,Blue,Ashe,Xin Zhao,Aurora,Lulu,Jayce,Varus,Karma,Lucian,Ryze,Vayne,1
+LOLTMNT02_395710,Red,Jhin,Wukong,Ahri,Seraphine,Yorick,Rumble,Nocturne,Orianna,Anivia,Ambessa,0
+LOLTMNT02_395739,Blue,Lucian,Pantheon,Annie,Milio,Gnar,Orianna,Karma,Lee Sin,Azir,Akali,1
+LOLTMNT02_395739,Red,Ashe,Jarvan IV,Aurora,Seraphine,Renekton,Varus,Bard,Rumble,Jayce,Ryze,0
+LOLTMNT02_395741,Blue,Ezreal,Trundle,Azir,Neeko,Vayne,Orianna,Karma,Rumble,Akali,Zaahen,1
+LOLTMNT02_395741,Red,Yunara,Xin Zhao,Sylas,Lulu,Ambessa,Varus,Bard,Ryze,Jayce,Ahri,0
+LOLTMNT03_182705,Blue,Xayah,Xin Zhao,Viktor,Rakan,K'Sante,Rumble,Poppy,Jax,Caitlyn,Varus,1
+LOLTMNT03_182705,Red,Kai'Sa,Nocturne,Orianna,Rell,Aurora,Skarner,Vi,Corki,Ezreal,Ashe,0
+LOLTMNT03_182729,Blue,Ashe,Ivern,Smolder,Braum,Jax,Leona,Nautilus,Rumble,Gragas,Maokai,1
+LOLTMNT03_182729,Red,Ezreal,Nidalee,Corki,Blitzcrank,Sion,Skarner,Vi,Kindred,Lee Sin,Viego,0
+LOLTMNT03_183532,Blue,Miss Fortune,Skarner,Yone,Rell,K'Sante,Ashe,Varus,Aurora,Ambessa,Jax,1
+LOLTMNT03_183532,Red,Corki,Sejuani,Viktor,Leona,Jayce,Kalista,Rumble,Azir,Ziggs,Kai'Sa,0
+LOLTMNT03_183538,Blue,Kai'Sa,Wukong,Aurora,Poppy,Galio,Azir,Ashe,Varus,Nautilus,Caitlyn,1
+LOLTMNT03_183538,Red,Xayah,Viego,Taliyah,Rakan,Rumble,Nocturne,Vi,Kalista,Ornn,Ambessa,0
+LOLTMNT03_183544,Blue,Varus,Brand,Yasuo,Nautilus,Renekton,Nocturne,Lee Sin,LeBlanc,Orianna,Ornn,0
+LOLTMNT03_183544,Red,Kalista,Xin Zhao,Ambessa,Renata Glasc,Gragas,Vi,Azir,Ashe,Nidalee,Zyra,1
+LOLTMNT03_183585,Blue,Kalista,Wukong,Akali,Renata Glasc,Ambessa,Varus,Aurora,Corki,Leona,Nautilus,1
+LOLTMNT03_183585,Red,Ziggs,Sejuani,Yone,Alistar,Jayce,Skarner,Vi,K'Sante,Rumble,Maokai,0
+LOLTMNT03_183991,Blue,Zeri,Wukong,Taliyah,Rell,K'Sante,Sejuani,Ambessa,Skarner,Azir,Aurora,1
+LOLTMNT03_183991,Red,Caitlyn,Xin Zhao,Viktor,Poppy,Jayce,Kalista,Varus,Vi,Rakan,Ezreal,0
+LOLTMNT03_184086,Blue,Kai'Sa,Maokai,Corki,Leona,Rumble,K'Sante,Ambessa,Skarner,Jax,Ornn,0
+LOLTMNT03_184086,Red,Ashe,Zyra,Yone,Braum,Renekton,Kalista,Jayce,Vi,Varus,Ezreal,1
+LOLTMNT03_184105,Blue,Jinx,Sejuani,Azir,Lulu,Jax,Viego,Nocturne,Varus,Lee Sin,Sylas,1
+LOLTMNT03_184105,Red,Xayah,Jarvan IV,Akali,Rakan,Ambessa,Skarner,Vi,Kalista,Ezreal,Lucian,0
+LOLTMNT03_184583,Blue,Tristana,Vi,Aurora,Rakan,Ornn,K'Sante,Poppy,Varus,Xayah,Ezreal,0
+LOLTMNT03_184583,Red,Jinx,Xin Zhao,Galio,Lulu,Jayce,Skarner,Yone,Kalista,Miss Fortune,Jhin,1
+LOLTMNT03_184622,Blue,Kalista,Sejuani,Smolder,Elise,Rumble,K'Sante,Yone,Vi,Draven,Xin Zhao,1
+LOLTMNT03_184622,Red,Varus,Nocturne,Aurora,Renata Glasc,Ambessa,Corki,Skarner,Neeko,Blitzcrank,Jayce,0
+LOLTMNT03_184660,Blue,Ezreal,Zyra,Corki,Leona,Jax,K'Sante,Jayce,Viktor,Braum,Nautilus,0
+LOLTMNT03_184660,Red,Ashe,Maokai,Azir,Rell,Gangplank,Skarner,Vi,Renekton,Yone,Miss Fortune,1
+LOLTMNT03_185025,Blue,Ezreal,Nidalee,Jayce,Leona,Ambessa,Kalista,Sejuani,Varus,Braum,Poppy,1
+LOLTMNT03_185025,Red,Ashe,Zyra,Yone,Rell,Gragas,Vi,Skarner,K'Sante,LeBlanc,Jax,0
+LOLTMNT03_185042,Blue,Varus,Xin Zhao,Viktor,Renata Glasc,K'Sante,Maokai,Poppy,Vi,Aurora,Elise,1
+LOLTMNT03_185042,Red,Corki,Wukong,Xerath,Rakan,Rumble,Kalista,Azir,Skarner,Nocturne,Sejuani,0
+LOLTMNT03_185067,Blue,Jinx,Vi,Ahri,Braum,Sion,Kalista,Caitlyn,Aurora,Xayah,Sejuani,1
+LOLTMNT03_185067,Red,Jhin,Poppy,Azir,Bard,Jax,Maokai,Kai'Sa,Skarner,Gnar,Lulu,0
+LOLTMNT03_185467,Blue,Ashe,Nidalee,Hwei,Leona,Renekton,Yone,Varus,Vi,Rell,Poppy,1
+LOLTMNT03_185467,Red,Caitlyn,Zyra,Corki,Bard,Ambessa,K'Sante,Skarner,Kalista,Jayce,Azir,0
+LOLTMNT03_186192,Blue,Varus,Lillia,Sett,Poppy,Jayce,Kalista,Nocturne,K'Sante,Ziggs,Kai'Sa,1
+LOLTMNT03_186192,Red,Miss Fortune,Sejuani,Corki,Leona,Ambessa,Skarner,Vi,Nidalee,Renekton,Rell,0
+LOLTMNT03_186260,Blue,Ezreal,Vi,Taliyah,Poppy,Ambessa,Sejuani,Caitlyn,Aurora,Renata Glasc,Varus,0
+LOLTMNT03_186260,Red,Xayah,Xin Zhao,Galio,Rakan,Jayce,Kalista,K'Sante,Skarner,Leona,Kai'Sa,1
+LOLTMNT03_187100,Blue,Ashe,Vi,Taliyah,Nautilus,Gnar,LeBlanc,Nidalee,K'Sante,Sylas,Rell,0
+LOLTMNT03_187100,Red,Ezreal,Pantheon,Zilean,Elise,Rumble,Kalista,Skarner,Yone,Braum,Ahri,1
+LOLTMNT03_187132,Blue,Corki,Wukong,Viktor,Leona,Ornn,Sejuani,Varus,Kalista,Nocturne,Braum,0
+LOLTMNT03_187132,Red,Caitlyn,Lee Sin,Aurora,Elise,Rumble,Skarner,Yone,K'Sante,Jax,Akali,1
+LOLTMNT03_187435,Blue,Kai'Sa,Vi,Galio,Leona,Rumble,Yone,Varus,K'Sante,Poppy,Caitlyn,0
+LOLTMNT03_187435,Red,Xayah,Xin Zhao,Azir,Rakan,Jayce,Skarner,Kalista,Ashe,Miss Fortune,Jinx,1
+LOLTMNT03_187440,Blue,Ziggs,Viego,Yone,Alistar,Ambessa,Varus,Corki,Poppy,Wukong,Nocturne,0
+LOLTMNT03_187440,Red,Ashe,Lee Sin,Akali,Rell,K'Sante,Skarner,Kalista,Sejuani,Maokai,Zyra,1
+LOLTMNT03_187470,Blue,Ezreal,Zyra,Corki,Alistar,K'Sante,Jayce,Galio,Rumble,Jax,Renekton,0
+LOLTMNT03_187470,Red,Varus,Nidalee,Yone,Leona,Aurora,Skarner,Vi,Kalista,LeBlanc,Rell,1
+LOLTMNT03_187471,Blue,Jinx,Wukong,Galio,Tahm Kench,Jayce,Ashe,Azir,Rumble,Xayah,Lulu,0
+LOLTMNT03_187471,Red,Miss Fortune,Xin Zhao,Sylas,Rell,Ambessa,Skarner,Vi,Kalista,Rakan,Poppy,1
+LOLTMNT03_188641,Blue,Ziggs,Skarner,Ahri,Leona,Ambessa,Kalista,Zyra,K'Sante,Poppy,Akali,1
+LOLTMNT03_188641,Red,Varus,Vi,Yone,Renata Glasc,Rumble,Jayce,Pantheon,Ezreal,Sylas,LeBlanc,0
+LOLTMNT03_188645,Blue,Zeri,Wukong,Azir,Alistar,K'Sante,Nidalee,Lillia,Corki,Braum,Taliyah,1
+LOLTMNT03_188645,Red,Ezreal,Sejuani,Viktor,Pantheon,Jayce,Zyra,Kalista,Poppy,Kai'Sa,Rakan,0
+LOLTMNT03_188655,Blue,Ashe,Viego,Zoe,Braum,Sion,Zyra,Nocturne,Corki,Jax,Gnar,1
+LOLTMNT03_188655,Red,Kalista,Xin Zhao,Galio,Neeko,Renekton,Nidalee,Lillia,Maokai,Gragas,Taliyah,0
+LOLTMNT03_188679,Blue,Kai'Sa,Vi,Taliyah,Rell,Ambessa,Varus,Corki,Poppy,Xayah,Ezreal,1
+LOLTMNT03_188679,Red,Miss Fortune,Pantheon,Aurora,Leona,Jayce,Skarner,Kalista,K'Sante,Caitlyn,Ashe,0
+LOLTMNT03_188722,Blue,Kalista,Xin Zhao,Orianna,Neeko,Gragas,LeBlanc,Poppy,Elise,Viktor,Akali,0
+LOLTMNT03_188722,Red,Varus,Sejuani,Sylas,Nautilus,Jax,Skarner,Nocturne,Renata Glasc,Gnar,Azir,1
+LOLTMNT03_189517,Blue,Ezreal,Nidalee,Yone,Braum,K'Sante,Nocturne,Caitlyn,Varus,Sejuani,Xin Zhao,1
+LOLTMNT03_189517,Red,Ashe,Maokai,Corki,Seraphine,Rumble,Skarner,Kalista,Poppy,Viktor,Azir,0
+LOLTMNT03_189773,Blue,Kai'Sa,Vi,Aurora,Alistar,K'Sante,Varus,Nidalee,Ashe,Miss Fortune,Ezreal,1
+LOLTMNT03_189773,Red,Jhin,Zyra,Yone,Leona,Jayce,Skarner,Kalista,Corki,Rakan,Rell,0
+LOLTMNT03_189783,Blue,Varus,Xin Zhao,Galio,Lulu,Urgot,Ambessa,Renekton,Renata Glasc,Sejuani,Wukong,0
+LOLTMNT03_189783,Red,Ashe,Lee Sin,Azir,Rell,Jax,Skarner,Kalista,Nidalee,Poppy,Gnar,1
+LOLTMNT03_190012,Blue,Xayah,Maokai,Yone,Poppy,K'Sante,Rumble,Sejuani,Varus,Leona,Jinx,1
+LOLTMNT03_190012,Red,Kai'Sa,Vi,Ambessa,Nautilus,Aurora,Skarner,Kalista,Ashe,Ezreal,Ziggs,0
+LOLTMNT03_190023,Blue,Lucian,Sejuani,Corki,Nami,Rumble,Zyra,Jayce,Ashe,Ezreal,Jinx,0
+LOLTMNT03_190023,Red,Caitlyn,Xin Zhao,Azir,Lux,Galio,Skarner,Kalista,Varus,Leona,Miss Fortune,1
+LOLTMNT03_190264,Blue,Kai'Sa,Skarner,Viktor,Poppy,Gnar,Ashe,Yone,Ambessa,Taliyah,Renata Glasc,1
+LOLTMNT03_190264,Red,Varus,Vi,Sylas,Rell,K'Sante,Kalista,Azir,Lillia,Xayah,Elise,0
+LOLTMNT03_190416,Blue,Ziggs,Kindred,Galio,Rell,Ambessa,Zyra,Nocturne,Corki,Ivern,Viktor,1
+LOLTMNT03_190416,Red,Jinx,Viego,Sylas,Braum,K'Sante,Skarner,Vi,Ashe,Lucian,Rakan,0
+LOLTMNT03_190434,Blue,Corki,Lee Sin,Azir,Rakan,K'Sante,Varus,Vi,Jayce,Taliyah,Orianna,1
+LOLTMNT03_190434,Red,Ashe,Wukong,Viktor,Braum,Gnar,Nidalee,Kalista,Skarner,Xin Zhao,Sejuani,0
+LOLTMNT03_190436,Blue,Kai'Sa,Xin Zhao,Aurora,Nautilus,Ambessa,Nidalee,Jayce,Rumble,Jinx,Leona,0
+LOLTMNT03_190436,Red,Ezreal,Vi,Galio,Rell,Poppy,Skarner,Kalista,Varus,Xayah,Miss Fortune,1
+LOLTMNT03_190508,Blue,Jhin,Vi,Taliyah,Leona,Jax,Ashe,Rumble,Gnar,Nocturne,Sejuani,0
+LOLTMNT03_190508,Red,Caitlyn,Zyra,Yone,Elise,Renekton,Kalista,Skarner,K'Sante,Rell,Kai'Sa,1
+LOLTMNT03_191023,Blue,Kai'Sa,Nidalee,Jayce,Rell,Ambessa,Zyra,Kalista,Rumble,Sejuani,Azir,1
+LOLTMNT03_191023,Red,Ezreal,Wukong,Taliyah,Leona,Jax,Skarner,K'Sante,Vi,Lillia,Viktor,0
+LOLTMNT03_191028,Blue,Varus,Xin Zhao,Azir,Elise,Renekton,Rumble,Zyra,Aurora,Ahri,Akali,1
+LOLTMNT03_191028,Red,Miss Fortune,Vi,Xerath,Rakan,Gnar,Kalista,Skarner,K'Sante,Poppy,Renata Glasc,0
+LOLTMNT03_191030,Blue,Ashe,Lillia,Lee Sin,Braum,Rumble,Zyra,Galio,Kalista,Lulu,Bard,1
+LOLTMNT03_191030,Red,Zeri,Sejuani,Corki,Yuumi,Aurora,Skarner,K'Sante,Yone,Nocturne,Viego,0
+LOLTMNT03_191065,Blue,Jinx,Wukong,Ahri,Leona,Jayce,Azir,Ambessa,Rumble,Braum,Corki,1
+LOLTMNT03_191065,Red,Ezreal,Nidalee,Galio,Karma,Jax,Yone,Ashe,Kalista,Zyra,Sejuani,0
+LOLTMNT03_191077,Blue,Xayah,Pantheon,Aurora,Rakan,Rumble,Yone,Ashe,Caitlyn,Alistar,Taliyah,1
+LOLTMNT03_191077,Red,Ziggs,Xin Zhao,Swain,Nautilus,Ambessa,Azir,Kalista,Zyra,Nocturne,Lee Sin,0
+LOLTMNT03_191178,Blue,Ezreal,Xin Zhao,Azir,Poppy,Jayce,Vi,Ambessa,K'Sante,Elise,Leona,0
+LOLTMNT03_191178,Red,Varus,Nidalee,Yone,Maokai,Rumble,Skarner,Zyra,Kalista,Sejuani,Wukong,1
+LOLTMNT03_191179,Blue,Kalista,Sejuani,Taliyah,Neeko,Gnar,Vi,Ambessa,Lillia,Ashe,Miss Fortune,1
+LOLTMNT03_191179,Red,Kog'Maw,Wukong,Ahri,Renata Glasc,Jax,Skarner,K'Sante,Zyra,Sylas,Akali,0
+LOLTMNT03_191289,Blue,Caitlyn,Xin Zhao,Viktor,Elise,Jayce,Rumble,Yone,Ambessa,Akali,Kai'Sa,1
+LOLTMNT03_191289,Red,Ezreal,Vi,Hwei,Nautilus,Aurora,Skarner,Kalista,K'Sante,Renata Glasc,Xayah,0
+LOLTMNT03_191291,Blue,Xayah,Sejuani,Akali,Rell,Renekton,Poppy,Kalista,Azir,Renata Glasc,Varus,0
+LOLTMNT03_191291,Red,Jinx,Lillia,Ambessa,Lulu,K'Sante,Skarner,Rumble,Leona,Alistar,Ashe,1
+LOLTMNT03_191298,Blue,Ezreal,Xin Zhao,Azir,Poppy,Jayce,Ashe,Vi,Rumble,Braum,Wukong,1
+LOLTMNT03_191298,Red,Varus,Lee Sin,Aurora,Nautilus,Ambessa,Skarner,Kalista,K'Sante,Nidalee,Leona,0
+LOLTMNT03_217087,Blue,Zeri,Vi,Akali,Alistar,Aurora,Ashe,Skarner,Varus,Nocturne,Lee Sin,1
+LOLTMNT03_217087,Red,Miss Fortune,Wukong,Orianna,Taric,Rumble,Yone,Sylas,Kalista,Jhin,Galio,0
+LOLTMNT03_218043,Blue,Corki,Naafiri,Ahri,Rakan,Gwen,Varus,Yone,Kalista,Ezreal,Alistar,0
+LOLTMNT03_218043,Red,Kai'Sa,Xin Zhao,Azir,Poppy,Jayce,Taliyah,Sejuani,Vi,Miss Fortune,Ashe,1
+LOLTMNT03_218051,Blue,Tristana,Sejuani,Taliyah,Nautilus,Ambessa,Varus,Yone,Renekton,Skarner,Leona,1
+LOLTMNT03_218051,Red,Ezreal,Nidalee,Ryze,Rell,Gnar,Vi,Rumble,Kalista,Miss Fortune,Ashe,0
+LOLTMNT03_218101,Blue,Ezreal,Naafiri,Ahri,Alistar,Rumble,Azir,Sejuani,Kalista,Rakan,Poppy,1
+LOLTMNT03_218101,Red,Kai'Sa,Skarner,Yone,Elise,Aurora,Gwen,Vi,Varus,LeBlanc,Ryze,0
+LOLTMNT03_218134,Blue,Corki,Poppy,Azir,Rell,Ambessa,Varus,Jayce,Sejuani,Nautilus,Leona,0
+LOLTMNT03_218134,Red,Miss Fortune,Xin Zhao,Taliyah,Maokai,Renekton,Kalista,Vi,Gwen,Ashe,Rakan,1
+LOLTMNT03_218624,Blue,Xayah,Naafiri,Taliyah,Rakan,Jayce,Aurora,Ambessa,Gwen,Varus,Ezreal,1
+LOLTMNT03_218624,Red,Kai'Sa,Xin Zhao,Azir,Pantheon,Sion,Kalista,Vi,Rumble,Alistar,Miss Fortune,0
+LOLTMNT03_218633,Blue,Miss Fortune,Zyra,Corki,Rell,Ambessa,Varus,Kalista,Rumble,Alistar,Skarner,0
+LOLTMNT03_218633,Red,Ezreal,Viego,Ahri,Leona,Renekton,Vi,Aurora,Gwen,Lillia,Ivern,1
+LOLTMNT03_218683,Blue,Ashe,Viego,Taliyah,Leona,Renekton,Varus,Sejuani,Jayce,Poppy,Nidalee,0
+LOLTMNT03_218683,Red,Miss Fortune,Nocturne,Viktor,Rakan,Ambessa,Kalista,Gwen,Azir,Braum,Rell,1
+LOLTMNT03_219187,Blue,Kai'Sa,Vi,Ahri,Gragas,Galio,Varus,Taliyah,Jayce,Sylas,Poppy,1
+LOLTMNT03_219187,Red,Ezreal,Xin Zhao,Corki,Alistar,Rumble,Kalista,Azir,Gwen,Ambessa,Rakan,0
+LOLTMNT03_219798,Blue,Varus,Wukong,Taliyah,Alistar,Renekton,Sejuani,Ezreal,Nocturne,Poppy,Gnar,1
+LOLTMNT03_219798,Red,Corki,Naafiri,Ahri,Rell,Aatrox,Gwen,Vi,Yone,Nautilus,Jayce,0
+LOLTMNT03_219847,Blue,Miss Fortune,Xin Zhao,Azir,Braum,Gwen,Varus,Sejuani,Rumble,Alistar,Jax,1
+LOLTMNT03_219847,Red,Kai'Sa,Naafiri,Ahri,Nautilus,Diana,Kalista,Vi,Jayce,Xayah,Poppy,0
+LOLTMNT03_220261,Blue,Kalista,Xin Zhao,Aurora,Renata Glasc,Ambessa,Sejuani,Ezreal,Varus,Neeko,Rakan,0
+LOLTMNT03_220261,Red,Caitlyn,Skarner,Azir,Karma,Rumble,Gwen,Vi,Yone,Ahri,Taliyah,1
+LOLTMNT03_220286,Blue,Kai'Sa,Sejuani,Viktor,Nautilus,Yorick,Yone,Nocturne,Lillia,Elise,Leona,0
+LOLTMNT03_220286,Red,Ezreal,Pantheon,Sylas,Poppy,Fiora,Gwen,Vi,Jayce,Jax,Gnar,1
+LOLTMNT03_220342,Blue,Zeri,Wukong,Aurora,Rakan,Jayce,Varus,Galio,Poppy,Leona,Rumble,0
+LOLTMNT03_220342,Red,Ezreal,Skarner,Viktor,Alistar,Sion,Vi,Sejuani,Kalista,Lillia,Nocturne,1
+LOLTMNT03_221513,Blue,Miss Fortune,Sejuani,Yone,Rell,Jayce,Varus,Xin Zhao,Azir,Poppy,Ezreal,1
+LOLTMNT03_221513,Red,Corki,Naafiri,Ahri,Pantheon,Rumble,Gwen,Vi,Kalista,Kai'Sa,Alistar,0
+LOLTMNT03_221558,Blue,Kalista,Jarvan IV,Viktor,Ashe,Ambessa,Varus,Skarner,Taliyah,Akali,Xayah,0
+LOLTMNT03_221558,Red,Caitlyn,Xin Zhao,Sylas,Renata Glasc,Jax,Gwen,Vi,Azir,Poppy,Nocturne,1
+LOLTMNT03_221610,Blue,Ezreal,Zyra,Azir,Leona,K'Sante,Yone,Corki,Rumble,Sejuani,Ambessa,1
+LOLTMNT03_221610,Red,Varus,Viego,Viktor,Alistar,Gnar,Vi,Gwen,Naafiri,Nocturne,Skarner,0
+LOLTMNT03_221634,Blue,Ashe,Pantheon,Ahri,Elise,Aatrox,Naafiri,Rumble,Vi,Ryze,Renekton,1
+LOLTMNT03_221634,Red,Miss Fortune,Lillia,Galio,Rell,Ambessa,Yone,Gwen,Corki,Braum,Nocturne,0
+LOLTMNT03_222019,Blue,Kalista,Nidalee,Sylas,Neeko,Jayce,Varus,Vi,Gwen,Karma,Ashe,1
+LOLTMNT03_222019,Red,Xayah,Xin Zhao,Taliyah,Rakan,Sion,Azir,Yone,Rumble,Sejuani,Skarner,0
+LOLTMNT03_222610,Blue,Xayah,Skarner,Ryze,Rakan,Jayce,Azir,Viktor,Sylas,Varus,Nautilus,1
+LOLTMNT03_222610,Red,Ezreal,Xin Zhao,Ahri,Alistar,Sion,Vi,Kalista,Gwen,Elise,Braum,0
+LOLTMNT03_222628,Blue,Jhin,Lillia,Corki,Leona,Gwen,Varus,Caitlyn,Kalista,Taliyah,Yone,1
+LOLTMNT03_222628,Red,Miss Fortune,Sejuani,Cho'Gath,Poppy,Ambessa,Azir,Vi,Viktor,Nautilus,Braum,0
+LOLTMNT03_222659,Blue,Varus,Naafiri,Vex,Neeko,K'Sante,Azir,Viktor,Aurora,Nidalee,Lee Sin,0
+LOLTMNT03_222659,Red,Kalista,Zed,Sylas,Renata Glasc,Camille,Vi,Nocturne,Rumble,Zoe,Taliyah,1
+LOLTMNT03_222719,Blue,Varus,Naafiri,Viktor,Braum,Renekton,Sejuani,Rumble,Ahri,Elise,Neeko,1
+LOLTMNT03_222719,Red,Kalista,Skarner,Yone,Nautilus,K'Sante,Vi,Jayce,Taliyah,Alistar,Aatrox,0
+LOLTMNT03_223223,Blue,Ashe,Poppy,Aurora,Renata Glasc,Gwen,Naafiri,Jayce,Taliyah,Braum,Lulu,1
+LOLTMNT03_223223,Red,Miss Fortune,Xin Zhao,Azir,Rakan,Ambessa,Sejuani,Vi,Kalista,Elise,Nautilus,0
+LOLTMNT03_223254,Blue,Zeri,Nocturne,Orianna,Alistar,Jayce,Taliyah,Sion,Ryze,Ezreal,Xayah,1
+LOLTMNT03_223254,Red,Kai'Sa,Lillia,Corki,Rell,Rumble,Ahri,Vi,Sejuani,Elise,Ziggs,0
+LOLTMNT03_229082,Blue,Ashe,Xin Zhao,Galio,Elise,Sylas,Kalista,Viktor,Ambessa,Ezreal,Rakan,1
+LOLTMNT03_229082,Red,Miss Fortune,Sejuani,Ryze,Neeko,Gnar,Yone,Rumble,Vi,Braum,Nautilus,0
+LOLTMNT03_229092,Blue,Jinx,Viego,Viktor,Tahm Kench,Sion,Yone,Rumble,Corki,Nautilus,Blitzcrank,1
+LOLTMNT03_229092,Red,Kai'Sa,Nocturne,Ahri,Rakan,Gangplank,Vi,Kalista,Xayah,Renata Glasc,Ezreal,0
+LOLTMNT03_229121,Blue,Varus,Naafiri,Taliyah,Nautilus,Jax,Gwen,Xin Zhao,Jayce,Rakan,Ambessa,1
+LOLTMNT03_229121,Red,Miss Fortune,Sejuani,Azir,Braum,Gnar,Vi,Kalista,Rumble,Alistar,Renekton,0
+LOLTMNT03_229164,Blue,Ashe,Xin Zhao,Viktor,Renata Glasc,Ambessa,Ezreal,Rumble,Jayce,Corki,Skarner,1
+LOLTMNT03_229164,Red,Xayah,Viego,Sylas,Rakan,Renekton,Gwen,Vi,Kalista,Lulu,Poppy,0
+LOLTMNT03_229200,Blue,Zeri,Zyra,Corki,Lulu,K'Sante,Gwen,Jayce,Rumble,Yone,Ahri,0
+LOLTMNT03_229200,Red,Jhin,Nidalee,Ryze,Alistar,Poppy,Vi,Kalista,Ezreal,Leona,Pantheon,1
+LOLTMNT03_229500,Blue,Ezreal,Skarner,Viktor,Braum,Sion,Yone,Sejuani,Kalista,Elise,Ambessa,0
+LOLTMNT03_229500,Red,Varus,Maokai,Azir,Blitzcrank,Nidalee,Gwen,Vi,Corki,Karma,Renekton,1
+LOLTMNT03_229541,Blue,Varus,Wukong,Ahri,Rell,Yorick,Jayce,Xin Zhao,Nidalee,Renekton,Poppy,1
+LOLTMNT03_229541,Red,Ezreal,Zyra,Taliyah,Leona,Aatrox,Gwen,Vi,Kalista,Braum,Gnar,0
+LOLTMNT03_229809,Blue,Varus,Naafiri,Taliyah,Poppy,Jax,Rumble,Sion,Gwen,Alistar,Ambessa,0
+LOLTMNT03_229809,Red,Ezreal,Xin Zhao,Azir,Rakan,Gragas,Vi,Kalista,Jayce,Nautilus,Renata Glasc,1
+LOLTMNT03_229822,Blue,Miss Fortune,Skarner,Ryze,Rell,Jayce,Viktor,Rumble,Sion,Alistar,Nautilus,1
+LOLTMNT03_229822,Red,Ashe,Sejuani,Corki,Renata Glasc,Gwen,Vi,Kalista,Yone,Xayah,Zeri,0
+LOLTMNT03_230058,Blue,Zeri,Skarner,Taliyah,Lulu,Gwen,Sejuani,Rumble,Xin Zhao,Nautilus,Rakan,1
+LOLTMNT03_230058,Red,Varus,Poppy,Azir,Alistar,Jayce,Kalista,Vi,Ryze,Renata Glasc,Ezreal,0
+LOLTMNT03_230485,Blue,Xayah,Naafiri,Taliyah,Nautilus,Jayce,Yone,Sejuani,Kalista,Ashe,Rakan,0
+LOLTMNT03_230485,Red,Kai'Sa,Xin Zhao,Ahri,Alistar,Rumble,Gwen,Vi,Varus,Ezreal,Poppy,1
+LOLTMNT03_230518,Blue,Xayah,Sejuani,Azir,Rakan,Ambessa,Varus,Jayce,Taliyah,Ashe,Poppy,0
+LOLTMNT03_230518,Red,Miss Fortune,Lillia,Yone,Alistar,Rumble,Kalista,Gwen,Vi,Ezreal,Jhin,1
+LOLTMNT03_230548,Blue,Kai'Sa,Xin Zhao,Galio,Elise,Jayce,Skarner,Vi,Kalista,Nautilus,Jhin,0
+LOLTMNT03_230548,Red,Draven,Naafiri,Sylas,Poppy,Sion,Nidalee,Gwen,Ashe,Ryze,Aurora,1
+LOLTMNT03_230810,Blue,Jinx,Lee Sin,Viktor,Lulu,Yorick,Yone,Zyra,Ambessa,Kai'Sa,Nautilus,0
+LOLTMNT03_230810,Red,Zeri,Viego,Ahri,Alistar,Sion,Vi,Rumble,Kalista,Caitlyn,Jhin,1
+LOLTMNT03_230842,Blue,Varus,Viego,Taliyah,Rell,Ambessa,Naafiri,Ezreal,Sejuani,Miss Fortune,Corki,0
+LOLTMNT03_230842,Red,Jhin,Xin Zhao,Ahri,Alistar,Gwen,Kalista,Vi,Skarner,Poppy,Nautilus,1
+LOLTMNT03_230854,Blue,Caitlyn,Skarner,Azir,Elise,K'Sante,Naafiri,Ezreal,Lillia,Maokai,Nidalee,0
+LOLTMNT03_230854,Red,Miss Fortune,Ivern,Jayce,Leona,Rumble,Kalista,Vi,Sejuani,Ashe,Kai'Sa,1
+LOLTMNT03_231043,Blue,Jhin,Vi,Ahri,Rakan,Aurora,Varus,Azir,Ambessa,Xayah,Ezreal,1
+LOLTMNT03_231043,Red,Zeri,Wukong,Taliyah,Alistar,Rumble,Kalista,Gwen,Jayce,Kai'Sa,Braum,0
+LOLTMNT03_231086,Blue,Kalista,Naafiri,Sylas,Elise,Jayce,Yone,Varus,Gwen,Ashe,Caitlyn,0
+LOLTMNT03_231086,Red,Draven,Xin Zhao,Azir,Rakan,Rumble,Vi,Sejuani,Taliyah,Ahri,Corki,1
+LOLTMNT03_231270,Blue,Kai'Sa,Skarner,Ahri,Neeko,Jayce,Azir,Kalista,Poppy,Viktor,Karma,0
+LOLTMNT03_231270,Red,Ezreal,Naafiri,Aurora,Rell,Rumble,Vi,Gwen,Varus,Rakan,Alistar,1
+LOLTMNT03_231299,Blue,Kalista,Xin Zhao,Ahri,Neeko,Galio,Varus,Naafiri,Jayce,Caitlyn,Ashe,1
+LOLTMNT03_231299,Red,Xayah,Skarner,Taliyah,Rakan,Rumble,Azir,Gwen,Vi,Sejuani,Yone,0
+LOLTMNT03_231301,Blue,Jhin,Naafiri,Ryze,Leona,Ambessa,Azir,Yone,Sejuani,Viego,Alistar,0
+LOLTMNT03_231301,Red,Ezreal,Fiddlesticks,Aurora,Poppy,Jayce,Gwen,Vi,Varus,Ashe,Miss Fortune,1
+LOLTMNT03_232041,Blue,Ashe,Lillia,Yone,Rell,Sion,Varus,Jayce,Ezreal,Gnar,Ambessa,0
+LOLTMNT03_232041,Red,Miss Fortune,Xin Zhao,Viktor,Nautilus,Aatrox,Kalista,Gwen,Azir,Renekton,Braum,1
+LOLTMNT03_232068,Blue,Ashe,Maokai,Yone,Blitzcrank,Anivia,Varus,Akali,Ambessa,Ezreal,Alistar,0
+LOLTMNT03_232068,Red,Jhin,Skarner,Aurora,Leona,Jax,Vi,Sejuani,Gwen,Gangplank,Nautilus,1
+LOLTMNT03_232248,Blue,Miss Fortune,Xin Zhao,Taliyah,Leona,Renekton,Azir,Kalista,Poppy,Ashe,Rakan,1
+LOLTMNT03_232248,Red,Jhin,Sejuani,Viktor,Elise,Ambessa,Gwen,Vi,Varus,Alistar,Nautilus,0
+LOLTMNT03_232256,Blue,Varus,Maokai,Yone,Braum,Sion,Corki,Ashe,Sylas,Alistar,Rakan,0
+LOLTMNT03_232256,Red,Zeri,Pantheon,Azir,Poppy,Jax,Gwen,Kalista,Vi,Nautilus,Renata Glasc,1
+LOLTMNT03_240814,Blue,Ezreal,Pantheon,Azir,Neeko,Sion,Yone,Rumble,Ahri,Nocturne,Viktor,1
+LOLTMNT03_240814,Red,Kalista,Trundle,Hwei,Renata Glasc,Ambessa,Vi,Naafiri,Poppy,Renekton,Varus,0
+LOLTMNT03_241129,Blue,Lucian,Skarner,Azir,Braum,Nidalee,Kalista,Yone,Taliyah,Jhin,Ezreal,1
+LOLTMNT03_241129,Red,Senna,Xin Zhao,Ahri,Alistar,Gwen,Vi,Pantheon,Rumble,Poppy,Xayah,0
+LOLTMNT03_241144,Blue,Ezreal,Sejuani,Taliyah,Rell,Jayce,Viktor,Corki,Pantheon,Varus,Jhin,1
+LOLTMNT03_241144,Red,Miss Fortune,Naafiri,Hwei,Nautilus,Ornn,Vi,Kalista,Yone,Kai'Sa,Rakan,0
+LOLTMNT03_241162,Blue,Varus,Vi,Renekton,Renata Glasc,Aurora,Yone,Maokai,Kalista,Jax,Kennen,1
+LOLTMNT03_241162,Red,Xayah,Pantheon,Galio,Rakan,Gnar,Rumble,Viktor,Lulu,Sion,Sylas,0
+LOLTMNT03_241226,Blue,Lucian,Wukong,Taliyah,Braum,Gwen,Naafiri,Rumble,Pantheon,Varus,Neeko,0
+LOLTMNT03_241226,Red,Senna,Xin Zhao,Ryze,Alistar,Jayce,Vi,Yone,Kalista,Rakan,Poppy,1
+LOLTMNT03_241674,Blue,Kalista,Nocturne,Viktor,Renata Glasc,Yorick,Taliyah,Rumble,Pantheon,Sion,Galio,1
+LOLTMNT03_241674,Red,Ezreal,Xin Zhao,Annie,Neeko,Olaf,Vi,Gwen,Azir,Skarner,Sejuani,0
+LOLTMNT03_242206,Blue,Varus,Sejuani,Yone,Poppy,Rumble,Xin Zhao,Gwen,Pantheon,Alistar,Xayah,1
+LOLTMNT03_242206,Red,Miss Fortune,Naafiri,Taliyah,Nautilus,Ambessa,Vi,Kalista,Azir,Rakan,Braum,0
+LOLTMNT03_242218,Blue,Lucian,Skarner,Azir,Rakan,Aatrox,Kalista,Viktor,Yorick,Alistar,Kai'Sa,0
+LOLTMNT03_242218,Red,Ezreal,Wukong,Ahri,Rell,Sion,Vi,Gwen,Pantheon,Xayah,Braum,1
+LOLTMNT03_242254,Blue,Lucian,Poppy,Azir,Braum,Jayce,Taliyah,Gwen,Varus,Jhin,Miss Fortune,0
+LOLTMNT03_242254,Red,Senna,Skarner,Smolder,Nautilus,Rumble,Vi,Pantheon,Wukong,Alistar,Xayah,1
+LOLTMNT03_242638,Blue,Senna,Poppy,Viktor,Gragas,Gnar,Rumble,Azir,Taliyah,Jhin,Rakan,0
+LOLTMNT03_242638,Red,Tristana,Nocturne,Galio,Alistar,Gwen,Vi,Kalista,Pantheon,Ezreal,Kai'Sa,1
+LOLTMNT03_242726,Blue,Jinx,Trundle,Ryze,Lulu,Yorick,Poppy,Gwen,Yone,Rakan,Blitzcrank,1
+LOLTMNT03_242726,Red,Xayah,Viego,Orianna,Braum,Aurora,Vi,Kalista,Jayce,Ashe,Neeko,0
+LOLTMNT03_243096,Blue,Lucian,Xin Zhao,Ahri,Braum,Jayce,Pantheon,Taliyah,Kalista,Ezreal,Rakan,1
+LOLTMNT03_243096,Red,Varus,Trundle,Ryze,Rell,Yorick,Vi,Azir,Viktor,Jhin,Alistar,0
+LOLTMNT03_243145,Blue,Ezreal,Pantheon,Galio,Leona,Nidalee,Neeko,Kalista,Yone,Braum,Varus,0
+LOLTMNT03_243145,Red,Jhin,Xin Zhao,Taliyah,Alistar,Rumble,Vi,Poppy,Gwen,Elise,Xayah,1
+LOLTMNT03_243166,Blue,Varus,Sejuani,Azir,Shen,Camille,Neeko,Yone,Kalista,Rakan,Ashe,1
+LOLTMNT03_243166,Red,Miss Fortune,Wukong,Ahri,Rell,Sion,Vi,Gwen,Poppy,Elise,Renata Glasc,0
+LOLTMNT03_243654,Blue,Jhin,Wukong,Taliyah,Leona,Sion,Rumble,Naafiri,Kalista,Alistar,Braum,1
+LOLTMNT03_243654,Red,Ezreal,Pantheon,Ryze,Neeko,Cho'Gath,Vi,Yone,Poppy,Xayah,Miss Fortune,0
+LOLTMNT03_243679,Blue,Xayah,Nidalee,Corki,Rakan,K'Sante,Annie,Naafiri,Rumble,Miss Fortune,Ashe,0
+LOLTMNT03_243679,Red,Jinx,Kindred,Viktor,Alistar,Yorick,Vi,Yone,Kalista,Braum,Poppy,1
+LOLTMNT03_243757,Blue,Ezreal,Trundle,Viktor,Braum,Sion,Pantheon,Ahri,Kalista,Varus,Jhin,0
+LOLTMNT03_243757,Red,Lucian,Nocturne,Orianna,Bard,Nidalee,Vi,Azir,Xin Zhao,Xayah,Alistar,1
+LOLTMNT03_244183,Blue,Varus,Sejuani,Azir,Rell,Jayce,Pantheon,Rumble,Taliyah,Kalista,Alistar,0
+LOLTMNT03_244183,Red,Senna,Xin Zhao,Ahri,Nautilus,Gwen,Vi,Yone,Poppy,Braum,Rakan,1
+LOLTMNT03_244289,Blue,Senna,Sejuani,Yone,Nautilus,Rumble,Pantheon,Ahri,Varus,Alistar,Xayah,0
+LOLTMNT03_244289,Red,Miss Fortune,Skarner,Taliyah,Rell,Gwen,Vi,Kalista,Azir,Neeko,Braum,1
+LOLTMNT03_244865,Blue,Kalista,Xin Zhao,Akali,Rakan,Camille,Yorick,Trundle,Poppy,Skarner,Pantheon,1
+LOLTMNT03_244865,Red,Ezreal,Naafiri,Viktor,Alistar,Sion,Elise,Gwen,Vi,Shen,Renata Glasc,0
+LOLTMNT03_244928,Blue,Varus,Naafiri,Ahri,Nautilus,Rumble,Yone,Gwen,Taliyah,Alistar,Leona,1
+LOLTMNT03_244928,Red,Jhin,Nidalee,Azir,Rell,Jayce,Vi,Kalista,Pantheon,Xin Zhao,Wukong,0
+LOLTMNT03_244951,Blue,Ashe,Trundle,Ryze,Poppy,Jax,Kalista,Sion,Vi,Ezreal,Alistar,1
+LOLTMNT03_244951,Red,Kai'Sa,Xin Zhao,Akali,Leona,Yorick,Yone,Taliyah,Gwen,Rakan,Braum,0
+LOLTMNT03_244968,Blue,Lucian,Pantheon,Taliyah,Braum,K'Sante,Yone,Sion,Gwen,Miss Fortune,Senna,0
+LOLTMNT03_244968,Red,Ezreal,Wukong,Syndra,Alistar,Renekton,Vi,Kalista,Neeko,Lulu,Xayah,1
+LOLTMNT03_245295,Blue,Jhin,Wukong,Taliyah,Rell,Rumble,Elise,Gwen,Pantheon,Shen,Alistar,1
+LOLTMNT03_245295,Red,Varus,Sejuani,Azir,Nautilus,Jayce,Vi,Yorick,Trundle,Braum,Poppy,0
+LOLTMNT03_245333,Blue,Miss Fortune,Lillia,Yone,Poppy,Aatrox,Elise,Pantheon,Gwen,Ashe,Nocturne,0
+LOLTMNT03_245333,Red,Senna,Nidalee,Corki,Leona,Renekton,Vi,Yorick,Braum,Tristana,Ornn,1
+LOLTMNT03_247772,Blue,Varus,Naafiri,Annie,Rell,K'Sante,Yone,Sion,Viktor,Trundle,Nocturne,1
+LOLTMNT03_247772,Red,Lucian,Kindred,Galio,Braum,Jayce,Kalista,Gwen,Taliyah,Neeko,Nautilus,0
+LOLTMNT03_248140,Blue,Kai'Sa,Xin Zhao,Ahri,Alistar,Rumble,Yone,Gwen,Taliyah,Braum,Senna,1
+LOLTMNT03_248140,Red,Miss Fortune,Pantheon,Azir,Gragas,Ambessa,Vi,Kalista,Varus,Neeko,Rakan,0
+LOLTMNT03_248153,Blue,Ashe,Vi,Orianna,Renata Glasc,Jax,Kalista,Gwen,Varus,Ezreal,Xayah,1
+LOLTMNT03_248153,Red,Jhin,Wukong,Ryze,Rakan,Yorick,Taliyah,Sion,Viktor,Senna,Neeko,0
+LOLTMNT03_248249,Blue,Miss Fortune,Pantheon,Viktor,Neeko,Yorick,Taliyah,Yone,Gwen,Elise,Rell,0
+LOLTMNT03_248249,Red,Kalista,Xin Zhao,Sylas,Leona,Jax,Vi,Azir,Rumble,Poppy,Sion,1
+LOLTMNT03_250029,Blue,Senna,Kindred,Galio,Alistar,Rumble,Taliyah,Yone,Jayce,Lucian,Rakan,0
+LOLTMNT03_250029,Red,Smolder,Naafiri,Ahri,Poppy,Ornn,Vi,Azir,Gwen,Wukong,Trundle,1
+LOLTMNT03_250487,Blue,Kai'Sa,Wukong,Taliyah,Neeko,Sion,Yone,Rumble,Ahri,Alistar,Varus,1
+LOLTMNT03_250487,Red,Kalista,Xin Zhao,Azir,Renata Glasc,Yorick,Vi,Pantheon,Gwen,Senna,Braum,0
+LOLTMNT03_250553,Blue,Senna,Nocturne,Ahri,Nautilus,Ambessa,Yone,Annie,Orianna,Alistar,Aurora,1
+LOLTMNT03_250553,Red,Draven,Sejuani,Corki,Poppy,Gwen,Vi,Ryze,Pantheon,Gnar,Jax,0
+LOLTMNT03_250721,Blue,Lucian,Skarner,Viktor,Alistar,Renekton,Kalista,Taliyah,Orianna,Braum,Lulu,1
+LOLTMNT03_250721,Red,Varus,Wukong,Sylas,Renata Glasc,Yorick,Vi,Gwen,Azir,Jax,Senna,0
+LOLTMNT03_251392,Blue,Varus,Zed,Viktor,Rell,Rumble,Pantheon,Ryze,Poppy,Alistar,Senna,1
+LOLTMNT03_251392,Red,Ezreal,Trundle,Sylas,Leona,Jayce,Vi,Yone,Ahri,Nocturne,Braum,0
+LOLTMNT03_251520,Blue,Xayah,Nidalee,Yone,Rakan,Ornn,Pantheon,Azir,Gwen,Alistar,Braum,0
+LOLTMNT03_251520,Red,Jhin,Xin Zhao,Ahri,Rell,Rumble,Vi,Kalista,Poppy,Kai'Sa,Ezreal,1
+LOLTMNT03_251552,Blue,Ezreal,Trundle,Ryze,Neeko,Sion,Pantheon,Azir,Gwen,Alistar,Renata Glasc,1
+LOLTMNT03_251552,Red,Kai'Sa,Sejuani,Corki,Nautilus,Jayce,Vi,Kalista,Taliyah,Senna,Braum,0
+LOLTMNT03_251983,Blue,Xayah,Sejuani,Yone,Rakan,Rumble,Kalista,Taliyah,Viktor,Renata Glasc,Neeko,1
+LOLTMNT03_251983,Red,Jhin,Pantheon,Akali,Alistar,Ornn,Vi,Azir,Gwen,Elise,Nautilus,0
+LOLTMNT03_251998,Blue,Lucian,Skarner,Viktor,Braum,Gwen,Elise,Taliyah,Sion,Senna,Lulu,0
+LOLTMNT03_251998,Red,Varus,Poppy,Ryze,Nautilus,Jayce,Kalista,Azir,Vi,Neeko,Renata Glasc,1
+LOLTMNT03_252111,Blue,Kai'Sa,Trundle,Taliyah,Nautilus,Sion,Xin Zhao,Naafiri,Pantheon,Ezreal,Alistar,1
+LOLTMNT03_252111,Red,Miss Fortune,Wukong,Ahri,Leona,Yorick,Vi,Kalista,Rumble,Xayah,Renata Glasc,0
+LOLTMNT03_252143,Blue,Varus,Skarner,Ryze,Renata Glasc,Jayce,Kalista,Ornn,Pantheon,Orianna,Viktor,1
+LOLTMNT03_252143,Red,Zeri,Xin Zhao,Hwei,Alistar,K'Sante,Vi,Rumble,Sylas,Xayah,Ezreal,0
+LOLTMNT03_252517,Blue,Zeri,Poppy,Viktor,Nautilus,Sion,Ryze,Rumble,Nidalee,Lulu,Alistar,0
+LOLTMNT03_252517,Red,Senna,Wukong,Ahri,Rakan,Ornn,Vi,Kalista,Neeko,Xayah,Braum,1
+LOLTMNT03_252540,Blue,Varus,Sejuani,Yone,Poppy,Rumble,Pantheon,Xin Zhao,Skarner,Alistar,Senna,0
+LOLTMNT03_252540,Red,Ezreal,Nidalee,Sett,Rell,K'Sante,Vi,Kalista,Wukong,Rakan,Braum,1
+LOLTMNT03_252905,Blue,Kalista,Xin Zhao,Taliyah,Renata Glasc,Ornn,Poppy,Yone,Pantheon,Varus,Alistar,1
+LOLTMNT03_252905,Red,Senna,Wukong,Sylas,Nautilus,Rumble,Vi,Gwen,Braum,Ezreal,Xayah,0
+LOLTMNT03_252965,Blue,Lucian,Pantheon,Annie,Braum,Gnar,Poppy,Camille,Yone,Ezreal,Ziggs,1
+LOLTMNT03_252965,Red,Nilah,Nidalee,Corki,Alistar,Renekton,Vi,Gwen,Sion,Ryze,Jax,0
+LOLTMNT03_253051,Blue,Senna,Sejuani,Yone,Braum,Gwen,Kalista,Taliyah,Pantheon,Xayah,Alistar,1
+LOLTMNT03_253051,Red,Lucian,Poppy,Azir,Rell,Ambessa,Vi,Xin Zhao,Naafiri,Miss Fortune,Ezreal,0
+LOLTMNT03_253463,Blue,Jhin,Xin Zhao,Taliyah,Leona,Gwen,Neeko,Poppy,Pantheon,Alistar,Senna,1
+LOLTMNT03_253463,Red,Varus,Trundle,Azir,Rell,Gnar,Vi,Rumble,Jayce,Rakan,Kalista,0
+LOLTMNT03_253497,Blue,Lucian,Nocturne,Taliyah,Nautilus,Jax,Pantheon,Xin Zhao,Azir,Xayah,Senna,0
+LOLTMNT03_253497,Red,Kai'Sa,Wukong,Ahri,Neeko,Gwen,Vi,Kalista,Trundle,Miss Fortune,Alistar,1
+LOLTMNT03_253707,Blue,Lucian,Trundle,Azir,Braum,Sion,Rumble,Taliyah,Kalista,Neeko,Alistar,1
+LOLTMNT03_253707,Red,Varus,Xin Zhao,Ahri,Renata Glasc,Ambessa,Vi,Yone,Gwen,Senna,Jhin,0
+LOLTMNT03_253709,Blue,Kai'Sa,Wukong,Galio,Alistar,Rumble,Yone,Poppy,Sylas,Rakan,Senna,0
+LOLTMNT03_253709,Red,Xayah,Pantheon,Viktor,Shen,Gwen,Vi,Kalista,Taliyah,Akali,Annie,1
+LOLTMNT03_253750,Blue,Miss Fortune,Sejuani,Azir,Morgana,Jayce,Sion,Pantheon,Alistar,Braum,Varus,1
+LOLTMNT03_253750,Red,Kai'Sa,Trundle,Ahri,Rakan,Yorick,Vi,Gwen,Poppy,Elise,Shen,0
+LOLTMNT03_254398,Blue,Senna,Nocturne,Annie,Nautilus,Gwen,Yone,Yorick,Kalista,Sejuani,Skarner,0
+LOLTMNT03_254398,Red,Caitlyn,Jarvan IV,Viktor,Tahm Kench,Jayce,Vi,Xin Zhao,Pantheon,Lillia,Lee Sin,1
+LOLTMNT03_255081,Blue,Kai'Sa,Poppy,Taliyah,Neeko,Ambessa,Yone,Trundle,Rumble,Rakan,Senna,1
+LOLTMNT03_255081,Red,Ezreal,Wukong,Ryze,Alistar,Sion,Vi,Xin Zhao,Gwen,Lucian,Kalista,0
+LOLTMNT03_255086,Blue,Varus,Trundle,Azir,Leona,Rumble,Kalista,Xin Zhao,Pantheon,Senna,Lucian,1
+LOLTMNT03_255086,Red,Jhin,Naafiri,Ahri,Rell,Ornn,Vi,Yone,Gwen,Xayah,Braum,0
+LOLTMNT03_284103,Blue,Lucian,Xin Zhao,Galio,Braum,Aurora,Varus,Taliyah,Azir,Neeko,Sivir,1
+LOLTMNT03_284103,Red,Jhin,Nocturne,Orianna,Alistar,Rumble,Pantheon,Wukong,Yunara,Xayah,Bard,0
+LOLTMNT03_284115,Blue,Kai'Sa,Wukong,Taliyah,Rell,Sion,Poppy,Annie,Azir,Neeko,Bard,0
+LOLTMNT03_284115,Red,Sivir,Pantheon,Ryze,Leona,Ambessa,Yunara,Gwen,Varus,Karma,Rakan,1
+LOLTMNT03_284142,Blue,Corki,Skarner,Azir,Bard,Gwen,Rumble,Xin Zhao,Varus,Sivir,Kai'Sa,1
+LOLTMNT03_284142,Red,Jhin,Wukong,Taliyah,Alistar,Aurora,Yunara,Galio,Pantheon,Poppy,Lucian,0
+LOLTMNT03_284170,Blue,Ezreal,Poppy,Ryze,Elise,Ambessa,Orianna,Varus,Trundle,Sivir,Kai'Sa,0
+LOLTMNT03_284170,Red,Caitlyn,Vi,Galio,Neeko,Renekton,Rumble,Yunara,Pantheon,Xayah,Nautilus,1
+LOLTMNT03_284605,Blue,Corki,Pantheon,Ryze,Nautilus,Gwen,Aurora,Poppy,Varus,Sivir,Neeko,1
+LOLTMNT03_284605,Red,Jhin,Wukong,Galio,Bard,Rumble,Azir,Yunara,Taliyah,Rakan,Alistar,0
+LOLTMNT03_284666,Blue,Sivir,Wukong,Ahri,Rell,Gwen,Varus,Neeko,Yunara,Lucian,Alistar,0
+LOLTMNT03_284666,Red,Kai'Sa,Xin Zhao,Taliyah,Rakan,Rumble,Pantheon,Yone,Annie,Corki,Poppy,1
+LOLTMNT03_284695,Blue,Corki,Trundle,Orianna,Neeko,Sion,Varus,Nocturne,Ambessa,Aurora,Annie,1
+LOLTMNT03_284695,Red,Jhin,Vi,Viktor,Alistar,Renekton,Yunara,Pantheon,Azir,Poppy,Braum,0
+LOLTMNT03_284713,Blue,Kalista,Jarvan IV,Azir,Renata Glasc,K'Sante,Yone,Aurora,Ambessa,Annie,Jax,1
+LOLTMNT03_284713,Red,Lucian,Pantheon,LeBlanc,Braum,Yorick,Yunara,Varus,Lulu,Karma,Bard,0
+LOLTMNT03_285537,Blue,Zeri,Jarvan IV,Aurora,Alistar,Ambessa,Neeko,Taliyah,Poppy,Rakan,Lulu,1
+LOLTMNT03_285537,Red,Sivir,Xin Zhao,Orianna,Braum,Renekton,Vi,Azir,Yunara,Kai'Sa,Varus,0
+LOLTMNT03_285549,Blue,Aphelios,Trundle,Ahri,Lulu,Sion,Vi,Varus,Akali,Nocturne,Camille,0
+LOLTMNT03_285549,Red,Kai'Sa,Ivern,Taliyah,Neeko,Aatrox,Azir,Yunara,Yone,Xayah,Karma,1
+LOLTMNT03_286183,Blue,Corki,Wukong,Orianna,Leona,Ornn,Aurora,Taliyah,Poppy,Braum,Alistar,0
+LOLTMNT03_286183,Red,Kai'Sa,Pantheon,Annie,Rell,Rumble,Yunara,Azir,Gwen,Rakan,Neeko,1
+LOLTMNT03_286208,Blue,Jhin,Jarvan IV,Cassiopeia,Bard,Aurora,Ambessa,Poppy,Taliyah,Braum,Rakan,1
+LOLTMNT03_286208,Red,Ezreal,Xin Zhao,Ryze,Alistar,Gwen,Yunara,Vi,Azir,Varus,Neeko,0
+LOLTMNT03_286241,Blue,Sivir,Viego,Taliyah,Nautilus,K'Sante,Ambessa,Yone,Neeko,Braum,Varus,0
+LOLTMNT03_286241,Red,Jinx,Trundle,Ahri,Tahm Kench,Yorick,Yunara,Vi,Azir,Jax,Renekton,1
+LOLTMNT03_286946,Blue,Yunara,Vi,Taliyah,Rell,Gwen,Aurora,Annie,Azir,Galio,Kai'Sa,0
+LOLTMNT03_286946,Red,Corki,Wukong,Orianna,Neeko,Rumble,Yone,Maokai,Pantheon,Ambessa,Rakan,1
+LOLTMNT03_286952,Blue,Lucian,Poppy,Azir,Braum,Ambessa,Bard,Varus,Aurora,Xayah,Sivir,1
+LOLTMNT03_286952,Red,Jhin,Pantheon,Ziggs,Rakan,Yorick,Yone,Maokai,Ahri,Sion,Xin Zhao,0
+LOLTMNT03_286994,Blue,Jhin,Poppy,Azir,Bard,Aurora,Neeko,Taliyah,Varus,Kai'Sa,Nautilus,0
+LOLTMNT03_286994,Red,Corki,Vi,Ziggs,Rakan,Rumble,Pantheon,Wukong,Yunara,Sivir,Lucian,1
+LOLTMNT03_287069,Blue,Sivir,Wukong,Orianna,Alistar,Ornn,Aurora,Varus,Neeko,Bard,Braum,0
+LOLTMNT03_287069,Red,Jhin,Xin Zhao,Galio,Poppy,Rumble,Azir,Yunara,Pantheon,Nautilus,Kai'Sa,1
+LOLTMNT03_287081,Blue,Ziggs,Pantheon,Taliyah,Leona,Ambessa,Neeko,Xayah,Yorick,Ryze,Nocturne,1
+LOLTMNT03_287081,Red,Varus,Jarvan IV,Ahri,Bard,Aurora,Azir,Yunara,Yone,Nautilus,Kai'Sa,0
+LOLTMNT03_287101,Blue,Lucian,Zed,Ryze,Braum,Jax,Yone,Vi,Cassiopeia,Lulu,Renekton,1
+LOLTMNT03_287101,Red,Jinx,Trundle,Annie,Milio,Yorick,Azir,Yunara,Gwen,Nocturne,Lee Sin,0
+LOLTMNT03_287529,Blue,Tristana,Xin Zhao,Ryze,Blitzcrank,Renekton,Yone,Sivir,Jarvan IV,Annie,Ahri,1
+LOLTMNT03_287529,Red,Kai'Sa,Trundle,Cassiopeia,Alistar,Gragas,Bard,Aurora,Varus,Lulu,Renata Glasc,0
+LOLTMNT03_287593,Blue,Varus,Maokai,Yone,Braum,Yorick,Neeko,Orianna,Gwen,Sivir,Kai'Sa,1
+LOLTMNT03_287593,Red,Lucian,Jarvan IV,Taliyah,Rell,Ambessa,Pantheon,Wukong,Yunara,Renekton,Sion,0
+LOLTMNT03_287634,Blue,Kai'Sa,Lee Sin,Orianna,Alistar,K'Sante,Renekton,Gwen,Galio,Ryze,Xin Zhao,1
+LOLTMNT03_287634,Red,Sivir,Zed,Annie,Neeko,Sion,Pantheon,Yunara,Wukong,Nocturne,Trundle,0
+LOLTMNT03_288407,Blue,Varus,Pantheon,Galio,Alistar,Rumble,Taliyah,Aurora,Ambessa,Bard,Poppy,0
+LOLTMNT03_288407,Red,Jhin,Xin Zhao,Annie,Rakan,Gwen,Azir,Yunara,Wukong,Orianna,Neeko,1
+LOLTMNT03_288421,Blue,Kai'Sa,Nocturne,Taliyah,Neeko,K'Sante,Orianna,Ambessa,Vi,Lucian,Sivir,0
+LOLTMNT03_288421,Red,Zeri,Jarvan IV,Ahri,Lulu,Sion,Yunara,Wukong,Azir,Poppy,Trundle,1
+LOLTMNT03_288450,Blue,Corki,Trundle,Taliyah,Leona,Rumble,Neeko,Poppy,Wukong,Bard,Varus,1
+LOLTMNT03_288450,Red,Jhin,Xin Zhao,Orianna,Rakan,Aurora,Azir,Yunara,Pantheon,Sivir,Alistar,0
+LOLTMNT03_288467,Blue,Lucian,Pantheon,Galio,Braum,Gwen,Ryze,Jarvan IV,Sivir,Neeko,Alistar,0
+LOLTMNT03_288467,Red,Ziggs,Wukong,Annie,Nautilus,Ambessa,Azir,Yunara,Varus,Bard,Poppy,1
+LOLTMNT03_291552,Blue,Lucian,Nocturne,Orianna,Bard,Renekton,Yone,Kai'Sa,Aurora,Neeko,Leona,1
+LOLTMNT03_291552,Red,Jhin,Jarvan IV,Akali,Rell,Ornn,Azir,Yunara,Pantheon,Sion,K'Sante,0
+LOLTMNT03_291596,Blue,Corki,Wukong,Aurora,Neeko,Ambessa,Rumble,Azir,Poppy,Bard,Rell,0
+LOLTMNT03_291596,Red,Yunara,Xin Zhao,Annie,Lulu,Renekton,Pantheon,Taliyah,Orianna,Kai'Sa,Gwen,1
+LOLTMNT03_291623,Blue,Zeri,Nocturne,Orianna,Alistar,K'Sante,Azir,Gwen,Galio,Xayah,Renata Glasc,0
+LOLTMNT03_291623,Red,Sivir,Jarvan IV,Ryze,Rakan,Sion,Pantheon,Rumble,Taliyah,Lucian,Kai'Sa,1
+LOLTMNT03_292093,Blue,Sivir,Wukong,Galio,Poppy,Rumble,Taliyah,Yone,Aurora,Neeko,Alistar,1
+LOLTMNT03_292093,Red,Varus,Vi,Annie,Nautilus,Ambessa,Azir,Yunara,Pantheon,Bard,Xayah,0
+LOLTMNT03_292099,Blue,Ezreal,Xin Zhao,Taliyah,Alistar,Gwen,Neeko,Bard,Aurora,Jarvan IV,Trundle,1
+LOLTMNT03_292099,Red,Corki,Skarner,Ryze,Rakan,Jax,Azir,Yunara,Pantheon,Lucian,Rell,0
+LOLTMNT03_293104,Blue,Corki,Jarvan IV,Annie,Bard,Aurora,Yone,Taliyah,Rumble,Nautilus,Poppy,1
+LOLTMNT03_293104,Red,Sivir,Pantheon,Orianna,Rell,Ambessa,Yunara,Azir,Wukong,Neeko,Alistar,0
+LOLTMNT03_293145,Blue,Jhin,Wukong,Orianna,Pyke,Aurora,Neeko,Taliyah,Annie,Corki,Sivir,1
+LOLTMNT03_293145,Red,Ezreal,Trundle,Ryze,Bard,Rumble,Yunara,Azir,Pantheon,Rakan,Kai'Sa,0
+LOLTMNT03_293167,Blue,Yunara,Jarvan IV,Ahri,Alistar,K'Sante,Gwen,Ambessa,Vi,Aatrox,Yorick,0
+LOLTMNT03_293167,Red,Corki,Xin Zhao,Taliyah,Rakan,Sion,Neeko,Pantheon,Azir,Poppy,Renekton,1
+LOLTMNT03_293371,Blue,Sivir,Wukong,Ryze,Neeko,Rumble,Taliyah,Annie,Aurora,Lucian,Alistar,0
+LOLTMNT03_293371,Red,Corki,Xin Zhao,Orianna,Bard,Gwen,Azir,Yunara,Pantheon,Kai'Sa,Varus,1
+LOLTMNT03_293376,Blue,Xayah,Pantheon,Akali,Rakan,Jax,Aurora,Poppy,Annie,Lulu,Alistar,1
+LOLTMNT03_293376,Red,Lucian,Jarvan IV,Taliyah,Braum,Ambessa,Yunara,Azir,Renekton,Ahri,Galio,0
+LOLTMNT03_293418,Blue,Corki,Wukong,Aurora,Rakan,Rumble,Taliyah,Shen,Annie,Elise,Leona,1
+LOLTMNT03_293418,Red,Jhin,Xin Zhao,Orianna,Maokai,Gwen,Azir,Yunara,Pantheon,Sivir,Poppy,0
+LOLTMNT03_293580,Blue,Corki,Xin Zhao,Orianna,Poppy,Renekton,Taliyah,Yunara,Rumble,Ambessa,Gwen,1
+LOLTMNT03_293580,Red,Kai'Sa,Vi,Aurora,Neeko,Sion,Pantheon,Wukong,Azir,Bard,Alistar,0
+LOLTMNT03_293583,Blue,Zeri,Pantheon,Galio,Rell,Gwen,Bard,Jarvan IV,Ambessa,Lucian,Rakan,1
+LOLTMNT03_293583,Red,Sivir,Trundle,Ryze,Renata Glasc,Rumble,Azir,Yunara,Taliyah,Alistar,Jhin,0
+LOLTMNT03_293648,Blue,Lucian,Vi,Ahri,Braum,Renekton,Aurora,Pantheon,Ziggs,Nautilus,Poppy,1
+LOLTMNT03_293648,Red,Corki,Kindred,Ryze,Rell,K'Sante,Gwen,Sion,Azir,Varus,Ezreal,0
+LOLTMNT03_293923,Blue,Kai'Sa,Wukong,Aurora,Poppy,Jax,Yone,Renekton,Sion,Renata Glasc,Rell,0
+LOLTMNT03_293923,Red,Jhin,Trundle,Ryze,Maokai,Yorick,Yunara,Taliyah,Neeko,Cassiopeia,Alistar,1
+LOLTMNT03_294111,Blue,Zeri,Wukong,Taliyah,Rakan,Yorick,Neeko,Poppy,Gwen,Varus,Xayah,0
+LOLTMNT03_294111,Red,Jhin,Trundle,Ahri,Nautilus,Rumble,Yone,Yunara,Azir,Kai'Sa,Lucian,1
+LOLTMNT03_294392,Blue,Jhin,Lee Sin,Azir,Alistar,K'Sante,Renekton,Kai'Sa,Vi,Varus,Leona,0
+LOLTMNT03_294392,Red,Kalista,Sylas,Yone,Renata Glasc,Sion,Poppy,Yunara,Trundle,Aatrox,Skarner,1
+LOLTMNT03_294428,Blue,Varus,Vi,Akali,Elise,Aatrox,Poppy,Trundle,Renekton,Jarvan IV,Alistar,0
+LOLTMNT03_294428,Red,Sivir,Sejuani,Taliyah,Leona,Ambessa,Yunara,Pantheon,Azir,Ahri,Annie,1
+LOLTMNT03_294600,Blue,Yunara,Skarner,Viktor,Tahm Kench,Yorick,Taliyah,Ambessa,Alistar,Ziggs,Xayah,0
+LOLTMNT03_294600,Red,Jhin,Wukong,Annie,Rakan,K'Sante,Bard,Azir,Lucian,Lulu,Nautilus,1
+LOLTMNT03_294648,Blue,Sivir,Wukong,Taliyah,Karma,Rumble,Vi,Pantheon,Poppy,Corki,Bard,0
+LOLTMNT03_294648,Red,Kai'Sa,Jarvan IV,Orianna,Neeko,Ornn,Azir,Yunara,Annie,Lucian,Rakan,1
+LOLTMNT03_294664,Blue,Yunara,Lee Sin,Galio,Alistar,Aatrox,Vi,Trundle,Gwen,Corki,Poppy,1
+LOLTMNT03_294664,Red,Jhin,Xin Zhao,Annie,Bard,Ambessa,Azir,Pantheon,Aurora,Renekton,K'Sante,0
+LOLTMNT03_294914,Blue,Jhin,Wukong,Galio,Poppy,Aurora,Neeko,Taliyah,Trundle,Corki,Sivir,0
+LOLTMNT03_294914,Red,Ezreal,Jarvan IV,Ryze,Alistar,Rumble,Pantheon,Azir,Yunara,Rakan,Elise,1
+LOLTMNT03_294918,Blue,Sivir,Nocturne,Orianna,Maokai,Gwen,Neeko,Trundle,Taliyah,Tahm Kench,Corki,0
+LOLTMNT03_294918,Red,Kai'Sa,Xin Zhao,Annie,Rakan,Ambessa,Pantheon,Yunara,Azir,Elise,Shen,1
+LOLTMNT03_294949,Blue,Lucian,Pantheon,Annie,Braum,Gwen,Yone,Taliyah,Rumble,Poppy,Alistar,0
+LOLTMNT03_294949,Red,Corki,Jarvan IV,Orianna,Rakan,Ambessa,Yunara,Azir,Wukong,Bard,Neeko,1
+LOLTMNT03_294951,Blue,Zeri,Vi,Ahri,Nautilus,Rumble,Neeko,Poppy,Aurora,Alistar,Bard,0
+LOLTMNT03_294951,Red,Sivir,Xin Zhao,Azir,Leona,Galio,Yone,Yunara,Taliyah,Rell,Kai'Sa,1
+LOLTMNT03_336084,Blue,Sivir,Pantheon,LeBlanc,Bard,Rumble,Azir,Jayce,Vi,Rakan,Nautilus,1
+LOLTMNT03_336084,Red,Jhin,Nocturne,Orianna,Elise,K'Sante,Qiyana,Malphite,Akali,Lucian,Kalista,0
+LOLTMNT03_336244,Blue,Yunara,Xin Zhao,Orianna,Alistar,Kennen,Rumble,Jayce,Poppy,K'Sante,Sion,0
+LOLTMNT03_336244,Red,Corki,Pantheon,Azir,Nami,Renekton,Neeko,Malphite,Varus,Lulu,Bard,1
+LOLTMNT03_336246,Blue,Ezreal,Wukong,Ryze,Leona,Ambessa,Neeko,Sylas,Vi,Varus,Sivir,1
+LOLTMNT03_336246,Red,Jhin,Jarvan IV,Cassiopeia,Bard,Sion,Rumble,Jayce,Malphite,Nautilus,Rakan,0
+LOLTMNT03_336495,Blue,Yunara,Ambessa,Ryze,Lulu,K'Sante,Azir,Orianna,Neeko,Varus,Jhin,1
+LOLTMNT03_336495,Red,Corki,Wukong,Taliyah,Nami,Rumble,Qiyana,Jayce,Cassiopeia,Jarvan IV,Nautilus,0
+LOLTMNT03_336502,Blue,Varus,Xin Zhao,Ekko,Rakan,Gwen,Orianna,Azir,Akali,Ezreal,Sivir,1
+LOLTMNT03_336502,Red,Ashe,Jarvan IV,Syndra,Braum,Sion,Qiyana,Jayce,LeBlanc,Bard,Neeko,0
+LOLTMNT03_336511,Blue,Ziggs,Wukong,Aurora,Rakan,Gnar,Malphite,Orianna,Yunara,Galio,Sion,0
+LOLTMNT03_336511,Red,Aphelios,Xin Zhao,Sylas,Lulu,K'Sante,Jayce,Azir,Varus,Yone,Gwen,1
+LOLTMNT03_336667,Blue,Xayah,Pantheon,Azir,Rakan,Renekton,Neeko,Malphite,Gwen,Poppy,Yunara,1
+LOLTMNT03_336667,Red,Ezreal,Vi,Taliyah,Leona,Gnar,Jayce,Rumble,Sion,Bard,Lucian,0
+LOLTMNT03_336695,Blue,Ezreal,Vi,Taliyah,Alistar,K'Sante,Jayce,Azir,Ambessa,Bard,Poppy,0
+LOLTMNT03_336695,Red,Varus,Xin Zhao,Yone,Rakan,Rumble,Neeko,Malphite,Orianna,Sivir,Ziggs,1
+LOLTMNT03_336834,Blue,Aphelios,Aatrox,Azir,Lulu,Sion,Rumble,Jayce,Varus,Gwen,Miss Fortune,0
+LOLTMNT03_336834,Red,Corki,Pantheon,Orianna,Neeko,Zaahen,Ambessa,Malphite,Yunara,Xin Zhao,Jarvan IV,1
+LOLTMNT03_336842,Blue,Yunara,Jarvan IV,Taliyah,Nautilus,Gwen,Jayce,Rumble,Yone,Rakan,Rell,1
+LOLTMNT03_336842,Red,Varus,Xin Zhao,Ryze,Braum,Ambessa,Malphite,Vi,Poppy,Alistar,Renekton,0
+LOLTMNT03_336867,Blue,Lucian,Vi,Syndra,Braum,Gragas,Malphite,Pantheon,Wukong,Xayah,Zeri,0
+LOLTMNT03_336867,Red,Kalista,Jarvan IV,Aurora,Renata Glasc,Gwen,Jayce,Rumble,Akali,K'Sante,Kennen,1
+LOLTMNT03_337058,Blue,Corki,Wukong,Ahri,Pantheon,Rumble,Jayce,Azir,Orianna,Ambessa,Nautilus,1
+LOLTMNT03_337058,Red,Yunara,Malphite,Taliyah,Alistar,K'Sante,Neeko,Vi,Sylas,Rakan,Aphelios,0
+LOLTMNT03_337069,Blue,Ashe,Dr. Mundo,Viktor,Soraka,Sion,Jayce,Azir,Orianna,Jarvan IV,Nocturne,0
+LOLTMNT03_337069,Red,Lucian,Sylas,Ryze,Braum,Renekton,Neeko,Vi,Cassiopeia,Renata Glasc,Lulu,1
+LOLTMNT03_337081,Blue,Aphelios,Jarvan IV,Zoe,Thresh,Rek'Sai,Vi,Neeko,Orianna,Nautilus,Leona,1
+LOLTMNT03_337081,Red,Ziggs,Nocturne,Aurora,Rell,Ambessa,Poppy,Jayce,Azir,Akali,Mel,0
+LOLTMNT03_337109,Blue,Ezreal,Jarvan IV,Ryze,Karma,Ambessa,Azir,Jayce,Orianna,Renekton,Kai'Sa,1
+LOLTMNT03_337109,Red,Yunara,Xin Zhao,Taliyah,Neeko,Rek'Sai,Qiyana,Malphite,Rumble,Bard,Lucian,0
+LOLTMNT03_337298,Blue,Aphelios,Malphite,Taliyah,Karma,Sion,Vi,Azir,Sylas,Ambessa,Dr. Mundo,0
+LOLTMNT03_337298,Red,Yunara,Nautilus,Ahri,Lulu,Rek'Sai,Rumble,Orianna,Jayce,Alistar,Neeko,1
+LOLTMNT03_337304,Blue,Ezreal,Pantheon,Sylas,Neeko,Kennen,Rumble,Jayce,Jarvan IV,Nocturne,Xin Zhao,1
+LOLTMNT03_337304,Red,Varus,Wukong,Orianna,Alistar,Renekton,Vi,Azir,Ambessa,LeBlanc,Gnar,0
+LOLTMNT03_337590,Blue,Lucian,Pantheon,Ryze,Milio,Ambessa,Jayce,Azir,Varus,Rell,Nautilus,0
+LOLTMNT03_337590,Red,Corki,Vi,Taliyah,Alistar,Rumble,Malphite,Orianna,Yunara,Bard,Aphelios,1
+LOLTMNT03_337603,Blue,Sivir,Nocturne,Orianna,Bard,Akali,Jayce,Varus,Rell,Renata Glasc,Ashe,1
+LOLTMNT03_337603,Red,Jhin,Jarvan IV,Azir,Nautilus,Rek'Sai,Malphite,Poppy,Yunara,Ezreal,Gwen,0
+LOLTMNT03_337754,Blue,Yunara,Xin Zhao,Galio,Lulu,Aatrox,Rumble,Orianna,Jayce,Corki,Aphelios,0
+LOLTMNT03_337754,Red,Varus,Trundle,Ryze,Nautilus,Ambessa,Neeko,Jarvan IV,Malphite,Cassiopeia,Syndra,1
+LOLTMNT03_337756,Blue,Lucian,Poppy,Syndra,Braum,Sion,Jayce,Rumble,Neeko,Kalista,Aphelios,0
+LOLTMNT03_337756,Red,Kai'Sa,Wukong,Orianna,Alistar,Rek'Sai,Malphite,Jarvan IV,Gwen,Akali,LeBlanc,1
+LOLTMNT03_337782,Blue,Yunara,Ambessa,Anivia,Rell,Sion,Azir,Orianna,Malphite,Aphelios,Corki,1
+LOLTMNT03_337782,Red,Ziggs,Wukong,Ryze,Nautilus,Renekton,Neeko,Jayce,Cassiopeia,Lulu,Poppy,0
+LOLTMNT03_337890,Blue,Aphelios,Nocturne,Azir,Thresh,Zaahen,Jayce,Varus,Jarvan IV,Renekton,Rek'Sai,1
+LOLTMNT03_337890,Red,Yunara,Xin Zhao,Orianna,Bard,Jax,Malphite,Pantheon,Rumble,Lulu,Ambessa,0
+LOLTMNT03_337894,Blue,Kai'Sa,Sylas,Ryze,Neeko,Gnar,Varus,Malphite,Vi,Nami,Karma,0
+LOLTMNT03_337894,Red,Corki,Ambessa,Taliyah,Alistar,Renekton,Rumble,Jayce,Pantheon,Jarvan IV,Wukong,1
+LOLTMNT03_338494,Blue,Sivir,Jarvan IV,Ryze,Bard,K'Sante,Orianna,Azir,Jayce,Nautilus,Varus,1
+LOLTMNT03_338494,Red,Ezreal,Pantheon,Taliyah,Neeko,Rumble,Malphite,Yunara,Vi,Lucian,Karma,0
+LOLTMNT03_338498,Blue,Lucian,Vi,Twisted Fate,Nami,Zaahen,Orianna,Azir,Lulu,Xin Zhao,Wukong,1
+LOLTMNT03_338498,Red,Kalista,Jayce,Akali,Renata Glasc,Gnar,Malphite,Poppy,Sion,Ahri,LeBlanc,0
+LOLTMNT03_338517,Blue,Yunara,Xin Zhao,Azir,Alistar,Rek'Sai,Jayce,Ambessa,Bard,Poppy,Rakan,0
+LOLTMNT03_338517,Red,Corki,Nocturne,Orianna,Braum,Renekton,Malphite,Neeko,Rumble,Gnar,K'Sante,1
+LOLTMNT03_338532,Blue,Sivir,Pantheon,Taliyah,Leona,Gnar,Malphite,Vi,K'Sante,Jarvan IV,Wukong,0
+LOLTMNT03_338532,Red,Aphelios,Lee Sin,Ryze,Neeko,Kennen,Jayce,Ambessa,Rumble,Bard,Nautilus,1
+LOLTMNT03_338544,Blue,Kalista,Jayce,Zoe,Renata Glasc,K'Sante,Malphite,Bard,Ambessa,Miss Fortune,Ashe,1
+LOLTMNT03_338544,Red,Lucian,Jarvan IV,Aurora,Nami,Gwen,Rumble,Varus,Vi,Nautilus,Rell,0
+LOLTMNT03_339373,Blue,Varus,Qiyana,Zoe,Nautilus,Gwen,Orianna,Azir,Jayce,Braum,Alistar,0
+LOLTMNT03_339373,Red,Yunara,Nocturne,Aurora,Leona,Ambessa,Malphite,Vi,Renekton,Ahri,LeBlanc,1
+LOLTMNT03_339583,Blue,Varus,Jarvan IV,Azir,Rakan,Gnar,Jayce,Rumble,Poppy,Bard,Neeko,1
+LOLTMNT03_339583,Red,Jhin,Nocturne,Orianna,Pantheon,Renekton,Malphite,Ambessa,Aurora,Alistar,Nautilus,0
+LOLTMNT03_339592,Blue,Yunara,Aatrox,Aurora,Poppy,Zaahen,Jayce,Rumble,Vi,Nautilus,Neeko,0
+LOLTMNT03_339592,Red,Corki,Xin Zhao,Taliyah,Elise,Ambessa,Malphite,Aphelios,Ryze,Lulu,Alistar,1
+LOLTMNT03_339605,Blue,Lucian,Wukong,Ryze,Braum,K'Sante,Rumble,Jayce,Aphelios,Anivia,Galio,0
+LOLTMNT03_339605,Red,Sivir,Vi,Akali,Alistar,Gwen,Malphite,Neeko,Cassiopeia,Trundle,Kennen,1
+LOLTMNT03_339627,Blue,Corki,Jarvan IV,Azir,Nami,Renekton,Neeko,Malphite,Varus,Taliyah,Sion,1
+LOLTMNT03_339627,Red,Yunara,Pantheon,Akali,Lulu,K'Sante,Jayce,Rumble,Xin Zhao,Nautilus,Gwen,0
+LOLTMNT03_340003,Blue,Jhin,Xin Zhao,Ryze,Rakan,Gwen,Rumble,Jayce,Neeko,Jax,Aurora,1
+LOLTMNT03_340003,Red,Ezreal,Qiyana,Orianna,Leona,Ambessa,Malphite,Varus,Vi,Lucian,Poppy,0
+LOLTMNT03_340138,Blue,Kai'Sa,Vi,Ryze,Neeko,Gnar,Rumble,Orianna,Pantheon,Nautilus,Poppy,1
+LOLTMNT03_340138,Red,Yunara,Jayce,Taliyah,Alistar,Renekton,Malphite,Azir,Corki,Rakan,Sion,0
+LOLTMNT03_340145,Blue,Corki,Pantheon,Akali,Poppy,Gwen,Rumble,Orianna,Ambessa,Ezreal,Lucian,0
+LOLTMNT03_340145,Red,Kalista,Jarvan IV,Aurora,Renata Glasc,Zaahen,Malphite,Azir,Varus,Ahri,Bard,1
+LOLTMNT03_340232,Blue,Ezreal,Wukong,Ahri,Neeko,K'Sante,Jayce,Ambessa,Rumble,Nautilus,Gnar,1
+LOLTMNT03_340232,Red,Corki,Vi,Taliyah,Bard,Aurora,Malphite,Renekton,Pantheon,Yunara,Jax,0
+LOLTMNT03_340339,Blue,Aphelios,Xin Zhao,Yone,Thresh,Aurora,Malphite,Yunara,Pantheon,Akali,Rek'Sai,0
+LOLTMNT03_340339,Red,Lucian,Jarvan IV,Syndra,Milio,Sion,Azir,Orianna,Ambessa,Gwen,Gnar,1
+LOLTMNT03_340341,Blue,Ezreal,Qiyana,Ahri,Rell,Gnar,Azir,Orianna,Yunara,Sivir,Sylas,0
+LOLTMNT03_340341,Red,Kai'Sa,Pantheon,Galio,Bard,K'Sante,Malphite,Ambessa,Nautilus,Leona,Akali,1
+LOLTMNT03_341143,Blue,Ezreal,Vi,Ryze,Lissandra,Gnar,Jayce,Rumble,Orianna,Nautilus,Malphite,1
+LOLTMNT03_341143,Red,Varus,Wukong,Taliyah,Rakan,Renekton,Bard,Neeko,Azir,Yunara,Poppy,0
+LOLTMNT03_341150,Blue,Aphelios,Dr. Mundo,Azir,Lulu,Zaahen,Malphite,Nocturne,Rumble,Jarvan IV,Pantheon,1
+LOLTMNT03_341150,Red,Yunara,Sejuani,Akali,Neeko,Rek'Sai,Bard,Jayce,Ambessa,Poppy,Xin Zhao,0
+LOLTMNT03_341173,Blue,Caitlyn,Xin Zhao,Azir,Braum,Sion,Rumble,Malphite,Nocturne,Lucian,Karma,0
+LOLTMNT03_341173,Red,Jhin,Jax,Orianna,Bard,K'Sante,Sylas,Varus,Ambessa,Leona,Nautilus,1
+LOLTMNT03_341253,Blue,Sivir,Jarvan IV,Orianna,Alistar,Rek'Sai,Jayce,Ambessa,Rumble,Poppy,Gnar,0
+LOLTMNT03_341253,Red,Varus,Xin Zhao,Azir,Rakan,Sion,Malphite,Akali,Nocturne,Bard,Gwen,1
+LOLTMNT03_341276,Blue,Aphelios,Hecarim,Cassiopeia,Rell,Aatrox,Jayce,Ambessa,Rumble,Gnar,Qiyana,0
+LOLTMNT03_341276,Red,Ziggs,Trundle,Ryze,Nautilus,Renekton,Malphite,Yunara,Pantheon,Lee Sin,Nocturne,1
+LOLTMNT03_341342,Blue,Corki,Jarvan IV,Ryze,Nami,Ambessa,Malphite,Azir,Yunara,Renekton,Poppy,0
+LOLTMNT03_341342,Red,Varus,Xin Zhao,Anivia,Bard,Gwen,Jayce,Rumble,Orianna,Nautilus,Neeko,1
+LOLTMNT03_341348,Blue,Ashe,Wukong,Galio,Seraphine,Rumble,Neeko,Malphite,Orianna,K'Sante,Ornn,1
+LOLTMNT03_341348,Red,Yunara,Vi,Syndra,Lulu,Sion,Azir,Jayce,Aurora,Nautilus,Blitzcrank,0
+LOLTMNT03_341399,Blue,Varus,Nocturne,Taliyah,Neeko,Rumble,Azir,Orianna,Bard,Alistar,Karma,0
+LOLTMNT03_341399,Red,Corki,Vi,Ryze,Nami,Jayce,Malphite,Yunara,Akali,Ambessa,Pantheon,1
+LOLTMNT03_341439,Blue,Corki,Pantheon,Orianna,Rakan,Gwen,Rumble,Jayce,Ambessa,Alistar,Yunara,1
+LOLTMNT03_341439,Red,Lucian,Xin Zhao,Azir,Braum,K'Sante,Malphite,Neeko,Renekton,Varus,Nocturne,0
+LOLTMNT03_341446,Blue,Varus,Ambessa,Ryze,Karma,Renekton,Malphite,Jarvan IV,Vi,Nocturne,Trundle,0
+LOLTMNT03_341446,Red,Yunara,Dr. Mundo,Taliyah,Neeko,Gnar,Jayce,Rumble,Wukong,Aphelios,Nautilus,1
+LOLTMNT03_341450,Blue,Kai'Sa,Wukong,Zoe,Nautilus,Kennen,Jayce,Rumble,Nocturne,Ahri,Alistar,1
+LOLTMNT03_341450,Red,Miss Fortune,Vi,Ziggs,Leona,Zaahen,Malphite,Akali,Aurora,Sivir,Ezreal,0
+LOLTMNT05_185400,Blue,Caitlyn,Xin Zhao,Anivia,Bard,Renekton,Varus,Orianna,Rumble,Azir,Jayce,0
+LOLTMNT05_185400,Red,Jhin,Trundle,Ryze,Karma,K'Sante,Ezreal,Jarvan IV,Pantheon,Annie,Gnar,1
+LOLTMNT05_185401,Blue,Ezreal,Lee Sin,Hwei,Neeko,Sion,Varus,Rumble,Orianna,Lulu,Seraphine,0
+LOLTMNT05_185401,Red,Sivir,Jarvan IV,Annie,Yuumi,Jayce,Nocturne,Vi,Pantheon,Akali,Azir,1
+LOLTMNT05_185414,Blue,Miss Fortune,Naafiri,Annie,Rell,Gnar,Orianna,Rumble,Ezreal,Aurora,Vi,1
+LOLTMNT05_185414,Red,Jhin,Poppy,Mel,Karma,Ambessa,Jarvan IV,Varus,Azir,Ashe,Corki,0
+LOLTMNT05_185498,Blue,Sivir,Pantheon,Twisted Fate,Karma,Illaoi,Rumble,Nocturne,Xin Zhao,Yunara,Jhin,1
+LOLTMNT05_185498,Red,Corki,Lee Sin,Orianna,Nautilus,Renekton,Jarvan IV,Ryze,Varus,LeBlanc,Jayce,0
+LOLTMNT05_185506,Blue,Yunara,Sejuani,Yone,Lulu,Rumble,Nocturne,Varus,Ambessa,Ashe,Caitlyn,1
+LOLTMNT05_185506,Red,Ezreal,Xin Zhao,Azir,Neeko,K'Sante,Jarvan IV,Jayce,Bard,Vi,LeBlanc,0
+LOLTMNT05_185559,Blue,Yunara,Nocturne,Azir,Nautilus,Jayce,Varus,Ezreal,Pantheon,LeBlanc,Aurora,0
+LOLTMNT05_185559,Red,Jhin,Jarvan IV,Annie,Bard,Sion,Rumble,Karma,Orianna,Xin Zhao,Poppy,1
+LOLTMNT05_185563,Blue,Corki,Xin Zhao,Aurora,Nami,Gnar,Orianna,Ezreal,Rumble,Ryze,Vayne,0
+LOLTMNT05_185563,Red,Caitlyn,Trundle,Mel,Karma,Twisted Fate,Vi,Varus,Pantheon,Ziggs,Ashe,1
+LOLTMNT05_185757,Blue,Ezreal,Jarvan IV,Azir,Neeko,Sion,Rumble,Bard,Orianna,Caitlyn,Sivir,0
+LOLTMNT05_185757,Red,Jhin,Xin Zhao,Akali,Karma,Anivia,Pantheon,Nautilus,Varus,Jayce,Leona,1
+LOLTMNT05_185758,Blue,Kog'Maw,Nocturne,Twisted Fate,Lulu,Ambessa,Nautilus,Orianna,Annie,Lucian,Yunara,1
+LOLTMNT05_185758,Red,Kalista,Pantheon,Aurora,Renata Glasc,Rumble,Bard,Varus,Ryze,Caitlyn,Ashe,0
+LOLTMNT05_185774,Blue,Ezreal,Pantheon,Annie,Nautilus,Jayce,Bard,Varus,Jarvan IV,Xin Zhao,Nocturne,0
+LOLTMNT05_185774,Red,Ashe,Vi,Aurora,Seraphine,Yorick,Rumble,Karma,Orianna,Ziggs,Yuumi,1
+LOLTMNT05_185776,Blue,Lucian,Jarvan IV,Ahri,Milio,Jax,Ryze,Karma,Varus,Akali,Mel,1
+LOLTMNT05_185776,Red,Yunara,Xin Zhao,Anivia,Lulu,Renekton,Orianna,Bard,Rumble,Gnar,Azir,0
+LOLTMNT05_186248,Blue,Ezreal,Pantheon,Aurora,Neeko,Anivia,Rumble,Orianna,Karma,Ashe,Lulu,0
+LOLTMNT05_186248,Red,Jhin,Lee Sin,Annie,Bard,Varus,Nocturne,Ryze,Nautilus,Azir,Jax,1
+LOLTMNT05_186249,Blue,Aphelios,Jarvan IV,Ahri,Thresh,Jayce,Orianna,Nocturne,Ashe,Xin Zhao,Poppy,1
+LOLTMNT05_186249,Red,Yunara,Sejuani,Yone,Lulu,Rumble,Vi,Ryze,Karma,Nami,Nautilus,0
+LOLTMNT05_186273,Blue,Ashe,Xin Zhao,Aurora,Seraphine,Renekton,Bard,Pantheon,Varus,Jayce,Jhin,0
+LOLTMNT05_186273,Red,Ziggs,Jarvan IV,Azir,Nautilus,Gnar,Rumble,Karma,Orianna,Akali,LeBlanc,1
+LOLTMNT05_186277,Blue,Yunara,Maokai,Akali,Lulu,Naafiri,Karma,Rumble,Orianna,Nami,Neeko,1
+LOLTMNT05_186277,Red,Lucian,Wukong,Annie,Milio,Varus,Bard,Pantheon,Ryze,Jayce,Hwei,0
+LOLTMNT05_186436,Blue,Yunara,Xin Zhao,Cassiopeia,Nautilus,Jayce,Varus,Karma,Jarvan IV,Azir,Yorick,0
+LOLTMNT05_186436,Red,Caitlyn,Pantheon,Ryze,Bard,Vayne,Orianna,Rumble,Ezreal,LeBlanc,Anivia,1

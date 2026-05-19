@@ -1,0 +1,11 @@
+# Skip raw data files
+data/raw/
+
+# Skip python cache and environment files
+__pycache__/
+*.pyc
+.env
+
+# Skip OS specific files
+.DS_Store
+Thumbs.db
